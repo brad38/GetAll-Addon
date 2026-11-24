@@ -1,5 +1,11 @@
 # Rodada 18 — missão contínua de conclusão (24/11/2026)
 
+SDK 1.5.9 / Desktop 3.0.0. Privado ce3edac8dea0b1d73e2568293a914358bb2d451f; receitas 714cec7f6bfa176ae69986be77c1b8aa23c175f8. 130/145 projetos, 131 receitas, 15 sem receita. SSX/Pinyon/GTA Stories/DOAX: pipelines integrados, preflights reais aprovados. GT5 ISO9660 legível e packs Render96 integrados. 395 PASS C#, parser 131/131, JS PASS e Release x64 limpo. Sem novos builds integrais, instalações jogáveis ou boots homologados. Executável publish-r18-continued/AllFix.exe; hash e pendências executáveis em [RODADA-18.md](RODADA-18.md). Retomar God of War, RyGT, SpartanPort, Odyssey, MKW e restantes viáveis, sem nova rodada.
+
+---
+
+# Rodada 18 — missão contínua de conclusão (24/11/2026)
+
 SDK 1.5.9 / Desktop 3.0.0. Receitas 714cec7f6bfa176ae69986be77c1b8aa23c175f8; privado b09abdce69b213a40ecaaa777492357974c6d7b7. 130/145 projetos (89,66%), 131 receitas, 15 sem receita e 15 kits v9. TotK CLI integrada com rejeição real de chave sintética; GT5/Burnout pipelines implementados e runtimes reais compilados; Bananza retenção da fase de dados/limpeza e testes negativos. 368 PASS C#, parser 131/131, 44 Python, JS, Release x64 de clone limpo. Zero novos jogos integralmente compilados, instalações completas ou boots. Executável e próximos comandos em [RODADA-18.md](RODADA-18.md); [matriz](COBERTURA-R18.md). LAS pipeline nativo e fixture ABI Zig aprovados. Retomar diretamente SSX/Pinyon e demais kits, sem nova rodada e sem repetir preparação. CI fixado às receitas. Sem release/merge/DownloadAll.
 
 ---
