@@ -9,6 +9,7 @@ on:
       - feat/sm64plus-handoff
       - work/official-install-scope-20261127
       - work/getall-release-index
+      - work/getall-catalog-additions-20261128
   workflow_dispatch:
 
 permissions:

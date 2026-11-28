@@ -1,0 +1,118 @@
+{
+  "recorded_at_utc": "2026-11-28T21:14:02.367300+00:00",
+  "minimum_sdk": "1.5.73",
+  "projects": [
+    {
+      "game_id": "naruto-rise-of-a-ninja",
+      "project_id": "naruto-rise-recomp",
+      "upstream_repository": "jorjbarbosa/naruto-rise-recomp",
+      "upstream_commit": "421bd5500059cf2d00f37276949d51db767f76b8",
+      "release_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
+      "tag": "v0.4.2-beta",
+      "asset": {
+        "name": "naruto-rise-recomp-win-amd64.zip",
+        "size": 53428102,
+        "digest": "sha256:197f61e10f5a28a2b9c0fca6dfc73ab0dfdff4748c2971c423ccd4e1ee87dfaf",
+        "browser_download_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/download/v0.4.2-beta/naruto-rise-recomp-win-amd64.zip"
+      },
+      "archive_files": 59,
+      "expanded_bytes": 146553509,
+      "compiled_manifest_sha256": "5fb762f96761d8144a002f452a739bf40a2ab807f8cd2e285e11e26018daa1c5",
+      "recipe_path": "recipes/naruto-rise-of-a-ninja/naruto-rise-recomp/v0.4.2-beta.json",
+      "recipe_sha256": "d6509a41b5d4bdf1eac97e1ba65aa88b390c48710788752d85276b79ff55d69a",
+      "status": "experimental",
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-the-broken-bond",
+      "project_id": "broken-bond-recomp",
+      "upstream_repository": "jorjbarbosa/broken-bond-recomp",
+      "upstream_commit": "9ba129837be8066658e27ed9089b90fdff9b6c37",
+      "release_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
+      "tag": "v0.2.0-beta",
+      "asset": {
+        "name": "broken-bond-recomp-win-amd64.zip",
+        "size": 64201503,
+        "digest": "sha256:39d17750c86315978c04f7757176e61038b57d1bdb8a41ba9b35f20304a7dd2c",
+        "browser_download_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/download/v0.2.0-beta/broken-bond-recomp-win-amd64.zip"
+      },
+      "archive_files": 47,
+      "expanded_bytes": 111696652,
+      "compiled_manifest_sha256": "7cf5242197b474cac680a8897cc8d09edf0bea952893e1ec3357e4d53ed72248",
+      "recipe_path": "recipes/naruto-the-broken-bond/broken-bond-recomp/v0.2.0-beta.json",
+      "recipe_sha256": "3eb1c96b393a6d56c8ecec4ab2c31dfe7fd2ef2b87d1b521a0f4a4166b185d11",
+      "status": "experimental",
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-shippuden-ultimate-ninja-storm-generations",
+      "project_id": "naruto-storm-generations-port-nativo",
+      "upstream_repository": "Masterllgod/naruto-storm-generations-port-nativo",
+      "upstream_commit": "56722ead9fcd1220b918c26852c64f55857cb796",
+      "release_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
+      "tag": "v0.3.5",
+      "asset": {
+        "name": "NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip",
+        "size": 13515301,
+        "digest": "sha256:49932226864c4ec82999e4354ad7d27a11293768152777e41a7724554b9fdfc0",
+        "browser_download_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/download/v0.3.5/NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip"
+      },
+      "archive_files": 4,
+      "expanded_bytes": 40062831,
+      "compiled_manifest_sha256": "a215098391db43c68762b9edfedf13fed52a2a3e8621a321e9788db2a7b1e0e3",
+      "recipe_path": "recipes/naruto-shippuden-ultimate-ninja-storm-generations/naruto-storm-generations-port-nativo/v0.3.5.json",
+      "recipe_sha256": "907a6626ad234a35a80f8ad9329854093c04323698ba65823d180e5a2ff06ff3",
+      "status": "experimental",
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-clash-of-ninja-2",
+      "project_id": "clashofninja-recomp-naruto2",
+      "upstream_repository": "mapleleafjack/ClashOfNinja-recomp",
+      "upstream_commit": "6f112e0292ed6ac010852c73803b7f134c51e686",
+      "release_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
+      "tag": "v1.7.2",
+      "asset": {
+        "name": "NarutoLauncher-Windows-x64-v1.7.2.zip",
+        "size": 3076127,
+        "digest": "sha256:95b16797a9b503e62f3e70480365aac5568a098de9bac50b342152d32b450212",
+        "browser_download_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/download/v1.7.2/NarutoLauncher-Windows-x64-v1.7.2.zip"
+      },
+      "archive_files": 142,
+      "expanded_bytes": 7701179,
+      "compiled_manifest_sha256": "18175c44e243d8211c16697daca0dff5ccc45154507f67b5dc2012f2908a0cd0",
+      "recipe_path": "recipes/naruto-clash-of-ninja-2/clashofninja-recomp-naruto2/v1.7.2.json",
+      "recipe_sha256": "077858d782786af501d2acb01da3892b3e9657a8d36b0a1ae50db74f01e1823b",
+      "status": "experimental",
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    }
+  ],
+  "original_media_supplied": false,
+  "catalog_gameplay_evidence": "Catalog audit docs/audits/ports-20261128/AVALIACAO.md (separate upstream evidence; this run does not establish gameplay)",
+  "clash_tools": {
+    "repository": "mapleleafjack/ClashOfNinja-recomp",
+    "tag": "v1.7.2",
+    "filename": "NarutoLauncher-tools-windows-x64-v1.7.2.zip",
+    "size": 164972090,
+    "sha256": "b50d9e2f91e1e85791fab7e334537632bc7c03bf8dfa723332ebd246e614af9a",
+    "entries": 10100,
+    "expanded_bytes": 584328756
+  },
+  "microsoft_runtime": {
+    "url": "https://download.visualstudio.microsoft.com/download/pr/e9604e21-4b79-4096-a4b3-1b63d4b55b4d/CC0FF0EB1DC3F5188AE6300FAEF32BF5BEEBA4BDD6E8E445A9184072096B713B/VC_redist.x64.exe",
+    "size": 25635768,
+    "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+    "version": "14.44.35211",
+    "method": "Verified CAB extraction and private app-local DLLs with official licenses; installer never executed",
+    "import_export_groups_checked": 43,
+    "missing_exports": 0
+  }
+}

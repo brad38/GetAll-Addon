@@ -1,0 +1,26 @@
+{
+  "schema_version": 9,
+  "project_id": "clashofninja-recomp-naruto2",
+  "tag": "v1.7.2",
+  "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
+  "operations": [],
+  "required_files": [
+    "NarutoLauncher.exe",
+    "gcn-recomp/CMakeLists.txt",
+    "tools/extract_disc.py"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou GCM original de Clash of Ninja 2 (GNUEDA). O All-Fix usa o launcher, extrator, mapa de símbolos e compilador oficiais v1.7.2. Escolha uma pasta de instalação sem espaços, conforme o requisito oficial do compilador Windows.",
+  "build_profile": "clash-ninja2-1.7.2-prepare",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso",
+        ".gcm"
+      ],
+      "version": "Disco original americano de Naruto: Clash of Ninja 2 para GameCube (GNUEDA), em ISO ou GCM."
+    }
+  ]
+}

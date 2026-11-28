@@ -1,0 +1,49 @@
+{
+  "tests": [
+    {
+      "test": "bc-official-python-rejects-wrong-disc",
+      "passed": true,
+      "details": {
+        "code": 0,
+        "stdout": "NotReady: This is OTHER0000 (), not God of War: Ascension BCES01741 (Europe) or BCUS98232 (USA).\n",
+        "stderr": ""
+      }
+    },
+    {
+      "test": "gow2-official-dependency-contract",
+      "passed": true,
+      "details": {
+        "code": 0,
+        "tools": [
+          {
+            "name": "llvm-mingw",
+            "version": "20260922 ucrt x86_64",
+            "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20260922/llvm-mingw-20260922-ucrt-x86_64.zip",
+            "sha256": "e3ad77d117a4bea19a7a3b333341824d79a5a371004a10e25b8504e7b3047666",
+            "size": 190725905,
+            "extract-to": "llvm-mingw"
+          },
+          {
+            "name": "ffmpeg",
+            "version": "N-127021-ge0c94b2d1c win64 LGPL shared (BtbN autobuild-2026-09-30-13-08)",
+            "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-09-30-13-08/ffmpeg-N-127021-ge0c94b2d1c-win64-lgpl-shared.zip",
+            "sha256": "2cc3dd0baf74ebd68a3fceaf771df8351a7a6d69694d05f43b16bb0c966ec909",
+            "size": 78636802,
+            "extract-to": "ffmpeg"
+          }
+        ],
+        "stderr": ""
+      }
+    },
+    {
+      "test": "tobiichi-real-stdin-wrapper",
+      "passed": true,
+      "details": {
+        "code": 0,
+        "stdout": "ARG=D:\\A folder\\game's & final.iso\n\nCOMPLETED\n",
+        "stderr": ""
+      }
+    }
+  ],
+  "all_passed": true
+}

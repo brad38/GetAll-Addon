@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "min_sdk_version": "1.5.73",
+  "contracts": [
+    {
+      "game_id": "dragon-ball-z-budokai-3-hd",
+      "repository": "novapowers0/DBZ-Budokai-3-HD-Collection",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "dbz-budokai-3-hd-collection",
+        "tag": "v1.5.7.1",
+        "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1",
+        "operations": [],
+        "required_files": [
+          "dbz3.exe",
+          "rexruntime.dll",
+          "rexgpu-xenos.dll",
+          "nvngx_dlss.dll",
+          "NVIDIA_DLSS_LICENSE.txt",
+          "baserom.md",
+          "RELEASE_README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione a ISO original de Dragon Ball Z: Budokai HD Collection para Xbox 360 ou sua pasta DBZ3 completa. O All-Fix identifica o executável de Budokai 3, verifica os dados da mesma região e prepara o launcher oficial. Aceita as edições americana e europeia. Nenhum jogo está incluído.",
+        "build_profile": "budokai3hd-1.5.7.1-original-import",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso",
+              ".xiso"
+            ],
+            "version": "Xbox 360: ISO completa de Budokai HD Collection ou pasta DBZ3 com executável e dados US/EU correspondentes."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "repository": "z3xox/BT3-Recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "bt3-recomp",
+        "tag": "build-e22a34b",
+        "source_url": "https://github.com/z3xox/BT3-Recomp/commit/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc",
+        "operations": [],
+        "required_files": [
+          "source.zip",
+          "README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione a ISO original americana de Budokai Tenkaichi 3 para PS2 (SLUS-21678). O All-Fix verifica o disco, prepara as ferramentas e executa a compilação oficial com ClangCL. Depois importa os dados com o conversor do próprio projeto. A primeira instalação pode demorar. Nenhum jogo está incluído.",
+        "build_profile": "bt3-recomp-e22a34b-official-build",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "ISO original PS2 USA, Budokai Tenkaichi 3 (SLUS-21678)."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "repository": "z3xox/Tenkaichi3Decomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "tenkaichi3decomp",
+        "tag": "v0.1.39.6",
+        "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6",
+        "operations": [],
+        "required_files": [
+          "Tenkaichi3Decomp/Tenkaichi3Decomp-setup.exe",
+          "Tenkaichi3Decomp/Tenkaichi3Decomp.exe",
+          "Tenkaichi3Decomp/Tenkaichi3Decomp.dat",
+          "Tenkaichi3Decomp/SDL3.dll",
+          "Tenkaichi3Decomp/README.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO original americana de Dragon Ball Z: Budokai Tenkaichi 3 para PS2 (SLUS-21678). O instalador oficial verifica o disco, extrai os dados e executa seu teste interno. Ao concluir, use Jogar. Nenhum jogo está incluído.",
+        "build_profile": "tenkaichi3decomp-0.1.39.6-official-installer",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "ISO original americana de Budokai Tenkaichi 3 para PS2, SLUS-21678."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "repository": "otavix010/god-of-war-pc",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "god-of-war-pc-otavix",
+        "tag": "build-e8b4637",
+        "source_url": "https://github.com/otavix010/god-of-war-pc/commit/e8b46370ec196c27c459d06c0f01db8809bccf4b",
+        "operations": [],
+        "required_files": [
+          "source.zip",
+          "README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO original americana SCUS-97399. O All-Fix executa gerar.ps1 e usa jogar.cmd do próprio projeto. Escolha uma pasta sem espaços. A ISO permanece no local original e precisa continuar disponível para jogar.",
+        "build_profile": "gow-otavix-e8b4637-official",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "ISO original americana de God of War PS2, SCUS-97399."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "repository": "Vnnc1/gow-native-pc",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow-native-pc-vnnc1",
+        "tag": "v0.6.1",
+        "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1",
+        "operations": [],
+        "required_files": [
+          "gow-native-pc/README.md",
+          "gow-native-pc/launcher/bin/gow-launcher.exe",
+          "gow-native-pc/tools/pipeline/build.ps1"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua mídia americana SCUS-97399. O All-Fix executa o pipeline oficial Vnnc1, incluindo as otimizações padrão e o launcher completo. Escolha uma raiz curta de instalação (por exemplo C:\\Jogos): o BuildRoot oficial aceita até 40 caracteres. Nenhum jogo está incluído.",
+        "build_profile": "gow-vnnc-0.6.1-official",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso",
+              ".chd"
+            ],
+            "version": "God of War PS2 americano SCUS-97399; a edição e o ELF são conferidos pelo importador oficial."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "repository": "YYOzcan/Tobiichi-Port",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "tobiichi-port",
+        "tag": "build-471c831",
+        "source_url": "https://github.com/YYOzcan/Tobiichi-Port/commit/471c83180a8df575cff4abd3fae6c043b5096925",
+        "operations": [],
+        "required_files": [
+          "source.zip",
+          "README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO SCUS-97399. O instalador oficial Tobiichi extrai, recompila, prepara Qt, executa a otimização inicial e cria os atalhos. Requer Python 3 com pip; as ferramentas Microsoft usam o aceite de termos do All-Fix. Nenhum jogo está incluído.",
+        "build_profile": "gow-tobiichi-471c831-official",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "ISO original americana de God of War PS2, SCUS-97399."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-ascension",
+      "repository": "otavix010/gow-ascension-pc",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow-ascension-pc-otavix",
+        "tag": "build-1202db2",
+        "source_url": "https://github.com/otavix010/gow-ascension-pc/commit/1202db2426704810adcb1226122583b4e3c4ce6b",
+        "operations": [],
+        "required_files": [
+          "source.zip",
+          "README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione seu disco decriptado BCUS98232, BCES01741 ou BCES01742. O gerador oficial obtém o update 1.04 da região correta e o firmware da Sony, verifica os hashes e compila o port. Escolha uma pasta sem espaços. Uma pasta original selecionada permanece no local e precisa continuar disponível.",
+        "build_profile": "gowa-otavix-1202db2-official",
+        "preparation_media": [
+          {
+            "id": "original-game",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "Pasta ou ISO decriptada do disco de God of War: Ascension BCUS98232, BCES01741 ou BCES01742. O gerador obtém o update 1.04 da mesma região e o firmware oficial."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-ascension",
+      "repository": "bc160201983/GoW-Ascension-Recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow-ascension-recomp",
+        "tag": "v0.2.0",
+        "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0",
+        "operations": [],
+        "required_files": [
+          "God of War Ascension Launcher.exe",
+          "runtime/python/python.exe",
+          "ascension-recomp/ascension/launcher/app/gamefiles.py",
+          "ascension-recomp/ascension/build/win/AscensionRecomp.exe"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua pasta ou ISO decriptada BCES01741/BCUS98232 v1.00. A preparação usa os módulos oficiais da release 0.2.0 e abre o launcher completo, preservando suas configurações. O jogo continua lendo a mídia original; não a mova após instalar.",
+        "build_profile": "gowa-bc-0.2.0-official",
+        "preparation_media": [
+          {
+            "id": "original-game",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "Pasta ou ISO decriptada do disco de God of War: Ascension BCES01741 ou BCUS98232, versão 1.00. Mantenha a mídia disponível para jogar."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-chains-of-olympus",
+      "repository": "DrummingBird1/gow-psp-recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow-psp-recomp-chains-of-olympus",
+        "tag": "v1.6.0",
+        "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+        "operations": [],
+        "required_files": [
+          "GoW_PSP/GoWLauncher.exe",
+          "GoW_PSP/README.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO ou CHD original PSP USA UCUS98653. O AllFix verifica o launcher oficial 1.6.0, prepara as ferramentas portateis e executa o build oficial somente deste jogo. A midia e copiada sem alterar o original; jogos e saves ficam separados. As edicoes europeias ainda sao preview upstream e nao fazem parte deste perfil.",
+        "build_profile": "gow-psp-coo-1.6.0-official",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso",
+              ".chd"
+            ],
+            "version": "PSP USA UCUS98653"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-ghost-of-sparta",
+      "repository": "DrummingBird1/gow-psp-recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow-psp-recomp-ghost-of-sparta",
+        "tag": "v1.6.0",
+        "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+        "operations": [],
+        "required_files": [
+          "GoW_PSP/GoWLauncher.exe",
+          "GoW_PSP/README.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO ou CHD original PSP USA UCUS98737. O AllFix verifica o launcher oficial 1.6.0, prepara as ferramentas portateis e executa o build oficial somente deste jogo. A midia e copiada sem alterar o original; jogos e saves ficam separados. As edicoes europeias ainda sao preview upstream e nao fazem parte deste perfil.",
+        "build_profile": "gow-psp-gos-1.6.0-official",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso",
+              ".chd"
+            ],
+            "version": "PSP USA UCUS98737"
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "god-of-war-ii-hd",
+      "repository": "sethlikepie/Gow2HD-Windows",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "gow2hd-windows",
+        "tag": "build-2da08f3",
+        "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/commit/2da08f3ccda5b7437d32db316171b75adba8a22c",
+        "operations": [],
+        "required_files": [
+          "source.zip",
+          "README.md"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua pasta ou PKG completo NPUA80491 v01.00 e sua licença RAP ou EBOOT.ELF. O build.py oficial baixa ferramentas verificadas e compila o jogo localmente. Se usar uma pasta, mantenha-a disponível para jogar. Nenhum jogo ou licença está incluído.",
+        "build_profile": "gow2hd-2da08f3-official",
+        "preparation_media": [
+          {
+            "id": "original-game",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".pkg"
+            ],
+            "version": "God of War II HD PS3 NPUA80491 v01.00: pasta com PARAM.SFO/USRDIR ou PKG completo UP9000-NPUA80491_00-GODOFWARIIHDUS00."
+          },
+          {
+            "id": "game-license",
+            "kind": "file",
+            "extensions": [
+              ".rap",
+              ".elf"
+            ],
+            "version": "Sua licença RAP de 16 bytes ou seu EBOOT.ELF decriptado da mesma edição NPUA80491 v01.00."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "naruto-clash-of-ninja-2",
+      "repository": "mapleleafjack/ClashOfNinja-recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "clashofninja-recomp-naruto2",
+        "tag": "v1.7.2",
+        "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
+        "operations": [],
+        "required_files": [
+          "NarutoLauncher.exe",
+          "gcn-recomp/CMakeLists.txt",
+          "tools/extract_disc.py"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO ou GCM original de Clash of Ninja 2 (GNUEDA). O All-Fix usa o launcher, extrator, mapa de símbolos e compilador oficiais v1.7.2. Escolha uma pasta de instalação sem espaços, conforme o requisito oficial do compilador Windows.",
+        "build_profile": "clash-ninja2-1.7.2-prepare",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file",
+            "extensions": [
+              ".iso",
+              ".gcm"
+            ],
+            "version": "Disco original americano de Naruto: Clash of Ninja 2 para GameCube (GNUEDA), em ISO ou GCM."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "naruto-rise-of-a-ninja",
+      "repository": "jorjbarbosa/naruto-rise-recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "naruto-rise-recomp",
+        "tag": "v0.4.2-beta",
+        "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
+        "operations": [],
+        "required_files": [
+          "narutorise.exe",
+          "defaults/narutorise.toml",
+          "README.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO ou pasta original completa de Naruto: Rise of a Ninja para Xbox 360. O All-Fix confere todos os arquivos pelo manifesto oficial e prepara o runtime portátil; configurações, saves e DLC permanecem no menu oficial.",
+        "build_profile": "naruto-rise-0.4.2-xbox-import",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "Naruto: Rise of a Ninja para Xbox 360, disco USA/Europe US-2021: ISO ou pasta original completa."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "naruto-shippuden-ultimate-ninja-storm-generations",
+      "repository": "Masterllgod/naruto-storm-generations-port-nativo",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "naruto-storm-generations-port-nativo",
+        "tag": "v0.3.5",
+        "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
+        "operations": [],
+        "required_files": [
+          "Naruto Storm Generations - Port Nativo/NarutoStormGenerations.exe",
+          "Naruto Storm Generations - Port Nativo/libffmpeg.dll",
+          "Naruto Storm Generations - Port Nativo/LEIA-ME.txt",
+          "Naruto Storm Generations - Port Nativo/LICENSES.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua mídia original NTSC-U de Naruto Storm Generations. O All-Fix verifica o SHA-1 oficial do default.xex e importa a pasta completa. Na primeira abertura, use ESCOLHER PASTA no launcher oficial e selecione game nesta instalação.",
+        "build_profile": "storm-generations-0.3.5-xbox-import",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "Naruto Storm Generations para Xbox 360, disco NTSC-U, Title ID 4E4D0842, Media ID 05438F06: ISO ou pasta completa com default.xex original."
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "naruto-the-broken-bond",
+      "repository": "jorjbarbosa/broken-bond-recomp",
+      "recipe": {
+        "schema_version": 9,
+        "project_id": "broken-bond-recomp",
+        "tag": "v0.2.0-beta",
+        "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
+        "operations": [],
+        "required_files": [
+          "broken_bond.exe",
+          "defaults/broken_bond.toml",
+          "README.txt"
+        ],
+        "inputs": [],
+        "manual_steps": "Selecione sua ISO ou pasta original completa de Naruto: The Broken Bond para Xbox 360. O All-Fix verifica a revisão oficial do default.xex, importa os dados e usa a entrada de mídia documentada pelo runtime portátil.",
+        "build_profile": "broken-bond-0.2.0-xbox-import",
+        "preparation_media": [
+          {
+            "id": "original-disc",
+            "kind": "file_or_directory",
+            "extensions": [
+              ".iso"
+            ],
+            "version": "Naruto: The Broken Bond para Xbox 360, Title ID 55530825, Media ID 09FFE047, versão 0.0.0.3: ISO ou pasta original completa."
+          }
+        ]
+      }
+    }
+  ]
+}

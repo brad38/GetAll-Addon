@@ -1,5 +1,60 @@
 # Checkpoint do GetAll-Addon
 
+## Quinze integrações novas / SDK 1.5.73 — 28/11/2026
+
+A rodada acrescenta seis projetos God of War PS2/PS3, duas edições PSP,
+três Dragon Ball e quatro Naruto. O catálogo contém **122 jogos e
+152 projetos elegíveis**. O índice tem **162 receitas: 151 experimentais,
+uma validated histórica e 10 disabled**; 152 projetos têm automação
+implementada e contrato ativo. Os 15 contratos novos usam schema 9,
+status experimental e SDK mínimo 1.5.73. A prévia prevista é **1.5.79**.
+
+A matriz registra 152 implementadas; 69 sintéticos atuais aprovados,
+13 históricos e 70 desconhecidos. Instalação com mídia original e
+primeiro boot mantêm um relato histórico e 151 desconhecidos cada;
+gameplay segue desconhecido nos 152 projetos. Não houve nova instalação
+ou compilação de jogo com mídia original, primeiro boot ou gameplay.
+
+Os perfis usam os procedimentos oficiais, identidade de mídia e arquivos
+fixados por hash. Cinco novos downloads de fontes resolvem o mesmo perfil
+fechado também quando falta a receita remota, com verificação integral do
+recibo antes da preparação. MSVC/Clang, ferramentas privadas e dependências
+seguem os contratos específicos. Storm Generations mantém a seleção de
+pasta publicada pelo launcher fechado.
+
+Verificações concluídas nesta rodada: regressão C# com 2.525 linhas PASS e
+exit 0; parser 162/162; 86 testes GetAll; 18 testes catálogo; seis kits GOW
+com os quatro casos de fallback de fontes e três provas upstream; 40
+checks PSP mais preflight nativo; três pacotes Dragon Ball com conversor
+AFS autoral/gitlinks; e kits, ferramentas e runtime Microsoft Naruto.
+O build do harness após o fallback terminou sem erros nem avisos.
+Esses resultados são sintéticos ou de ferramentas, separados da execução
+de um jogo com mídia original.
+
+O catálogo foi commitado e enviado como
+f4fd64adc33f0ccf59a5a9b1b8444582699723bb; seis documentos brutos foram
+conferidos por GET e o
+[CI Catalog 46191841964](https://github.com/brad38/AllFix-Repo/actions/runs/46191841964)
+passou. A revisão local GetAll/SDK e a documentação estão preparadas;
+commit final GetAll, pin do CI Desktop, entrega Desktop e empacotamento
+1.5.79 devem ser registrados ao serem concluídos.
+
+Veja a [cobertura atual](INSTALLATION-COVERAGE.md), a
+[revisão e os logs](validations/catalog-additions-20261128/README.md) e a
+[matriz JSON desta rodada](validations/catalog-additions-20261128/catalog-coverage.json).
+A cobertura SDK 1.5.72 foi
+[arquivada byte a byte](validations/official-scope/coverage-sdk172-20261128.md).
+Os 137 registros anteriores do ledger e as evidências históricas foram
+preservados; as 15 entradas novas vinculam tag, SHA da receita e provas.
+
+Com o SHA GetAll final verificado:
+
+```text
+python scripts/package_preview.py <commit-getall> f4fd64adc33f0ccf59a5a9b1b8444582699723bb 1.5.79 <saida.zip> --min-sdk 1.5.73
+```
+
+---
+
 ## Preparação Vandal Hearts + REDRIVER2 / SDK 1.5.72 — 28/11/2026
 
 Os dois contratos passam a experimental no checkout de trabalho para a prévia

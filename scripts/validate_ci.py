@@ -13,10 +13,10 @@ from typing import Any, Mapping
 
 PUBLIC_CATALOG = "https://raw.githubusercontent.com/brad38/AllFix-Repo/main/catalog.json"
 # Catalog, eligibility and exclusion companions are fetched at one revision.
-# Reviewed eligibility scope committed on 2026-11-28 (137 projects, 11 exclusions).
+# Reviewed catalog committed on 2026-11-28 (152 projects, 11 exclusions).
 PREVIEW_CATALOG = (
     "https://raw.githubusercontent.com/brad38/AllFix-Repo/"
-    "3178d107837474bb3184b916f94284b9b39e09b8/catalog.json"
+    "f4fd64adc33f0ccf59a5a9b1b8444582699723bb/catalog.json"
 )
 
 

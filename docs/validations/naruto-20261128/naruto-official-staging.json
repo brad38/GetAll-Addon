@@ -1,0 +1,50 @@
+[
+  {
+    "project_id": "naruto-rise-recomp",
+    "tag": "v0.4.2-beta",
+    "profile": "naruto-rise-0.4.2-xbox-import",
+    "recipe_sha256": "d6509a41b5d4bdf1eac97e1ba65aa88b390c48710788752d85276b79ff55d69a",
+    "package_sha256": "197f61e10f5a28a2b9c0fca6dfc73ab0dfdff4748c2971c423ccd4e1ee87dfaf",
+    "synthetic_validation": "passed",
+    "original_media_installation": "not_performed",
+    "first_boot": "not_performed",
+    "gameplay": "not_performed",
+    "observed": "Official package parsed and staged; cancellation, invalid media and altered package rejected."
+  },
+  {
+    "project_id": "broken-bond-recomp",
+    "tag": "v0.2.0-beta",
+    "profile": "broken-bond-0.2.0-xbox-import",
+    "recipe_sha256": "3eb1c96b393a6d56c8ecec4ab2c31dfe7fd2ef2b87d1b521a0f4a4166b185d11",
+    "package_sha256": "39d17750c86315978c04f7757176e61038b57d1bdb8a41ba9b35f20304a7dd2c",
+    "synthetic_validation": "passed",
+    "original_media_installation": "not_performed",
+    "first_boot": "not_performed",
+    "gameplay": "not_performed",
+    "observed": "Official package parsed and staged; cancellation, invalid media and altered package rejected."
+  },
+  {
+    "project_id": "naruto-storm-generations-port-nativo",
+    "tag": "v0.3.5",
+    "profile": "storm-generations-0.3.5-xbox-import",
+    "recipe_sha256": "907a6626ad234a35a80f8ad9329854093c04323698ba65823d180e5a2ff06ff3",
+    "package_sha256": "49932226864c4ec82999e4354ad7d27a11293768152777e41a7724554b9fdfc0",
+    "synthetic_validation": "passed",
+    "original_media_installation": "not_performed",
+    "first_boot": "not_performed",
+    "gameplay": "not_performed",
+    "observed": "Official package parsed and staged; cancellation, invalid media and altered package rejected."
+  },
+  {
+    "project_id": "clashofninja-recomp-naruto2",
+    "tag": "v1.7.2",
+    "profile": "clash-ninja2-1.7.2-prepare",
+    "recipe_sha256": "077858d782786af501d2acb01da3892b3e9657a8d36b0a1ae50db74f01e1823b",
+    "package_sha256": "95b16797a9b503e62f3e70480365aac5568a098de9bac50b342152d32b450212",
+    "synthetic_validation": "passed",
+    "original_media_installation": "not_performed",
+    "first_boot": "not_performed",
+    "gameplay": "not_performed",
+    "observed": "Official package parsed and staged; cancellation, invalid media and altered package rejected."
+  }
+]

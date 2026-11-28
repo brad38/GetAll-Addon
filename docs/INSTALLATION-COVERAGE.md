@@ -1,105 +1,121 @@
-# Cobertura de instalação e elegibilidade — 28/11/2026
+# Cobertura de instalação e elegibilidade — SDK 1.5.73 / 28/11/2026
 
-A revisão preserva **108 jogos e 137 projetos elegíveis**.
-Os **11 IDs arquivados** continuam em AllFix-Repo/excluded-projects.json, com
-metadados, motivo e condições de reavaliação. Somente VandalHearts-PcPort e
-REDRIVER2 tiveram suas entradas de automação atualizadas nesta continuação.
+O catálogo contém **122 jogos e 152 projetos elegíveis**. A rodada acrescenta
+15 projetos aos 137 anteriores, mantendo os 11 IDs excluídos no registro de
+reavaliação. Os contratos aposentados e as receitas desativadas continuam
+preservados.
 
-Esta é a preparação da **prévia TESTE 1.5.78 / SDK mínimo 1.5.72**.
-O catálogo está fixado em **6407730f9708de995175cd757ec41e871c3ebc62**, com catalog.json,
-eligibility.json e excluded-projects.json conferidos por GET público no mesmo
-commit. O CI Catalog [46115153161](https://github.com/brad38/AllFix-Repo/actions/runs/46115153161) passou.
-O pin PREVIEW_CATALOG foi atualizado depois dessa verificação. GetAll ainda
-aguarda seu commit; nenhuma instalação pública foi alterada.
+A prévia desta rodada é **1.5.79**, com **SDK mínimo 1.5.73**. O catálogo foi
+publicado no commit
+[`f4fd64adc33f0ccf59a5a9b1b8444582699723bb`](https://github.com/brad38/AllFix-Repo/commit/f4fd64adc33f0ccf59a5a9b1b8444582699723bb):
+os seis documentos brutos foram conferidos por GET e o
+[CI Catalog 46191841964](https://github.com/brad38/AllFix-Repo/actions/runs/46191841964)
+passou. Este documento registra a revisão local GetAll/SDK; não declara
+concluídos o commit final GetAll, o envio do Desktop ou a distribuição do addon.
 
 ## Receitas e projetos
 
-O índice contém **147 receitas: 136 experimentais,
-uma validada histórica e 10 desativadas**.
-São **137 receitas ativas para 137 projetos elegíveis**.
-Isso mede disponibilidade de contratos de instalação; não significa
-137 jogos testados ou 137 primeiros boots.
+O índice contém **162 receitas: 151 experimentais, uma validada histórica
+e 10 desativadas**. São **152 receitas ativas para 152 projetos**, com
+automação implementada. Isso mede contratos disponíveis e implementação;
+não equivale a 152 instalações ou primeiros boots testados.
 
-As dez receitas desativadas correspondem a **cinco IDs arquivados**
+As dez receitas desativadas continuam correspondendo a cinco IDs arquivados
 (GGA64, Burnout 3, o agregado Sonic 1 Forever/Sonic 2 Absolute, Dr. Mario 64 base
-e Metaforce) e **cinco variantes antigas com outra receita ativa no mesmo
-projeto** (SM64Plus, SSX, CTR, MKW e VandalHearts v2.1.0).
-Nenhum ID arquivado foi reincluído. O contrato REDRIVER2 anterior foi preservado
-byte a byte em retired-recipes antes da substituição por um novo perfil exato.
+e Metaforce) e cinco variantes antigas que têm outra receita ativa no mesmo
+projeto (SM64Plus, SSX, CTR, MKW e VandalHearts v2.1.0). Nenhum deles foi
+reativado por esta rodada.
 
-## Novas rotas experimentais
+Há **49 projetos ativos com perfis fechados schema 9**. O campo legado
+`preparation_only` da matriz significa `uses_closed_preparation_profiles`;
+não significa que a automação esteja incompleta.
 
-| Projeto | Contrato e entradas | Limites materiais |
-|---|---|---|
-| VandalHearts-PcPort | build-14552ff, perfil vandal-14552fff-official-wsl; discos originais US SLUS-00447 e JP SLPM-86007 em BIN MODE2/2352; BIOS/KROM compatível. | Ubuntu x64 no WSL2, Python 3.12+, glibc 2.38+, CMake, Ninja, Make, GCC, dpkg-deb, Bash e libzstd. Dependências de compilação Windows privadas; fonte upstream intacta; WebP/HD video ligados. |
-| REDRIVER2 | 7.4-rc2, perfil redriver2-7.4-rc2-official-media; dois discos originais PAL ou NTSC-U da mesma região/revisão; Java 21 privado preparado pelo SDK. | Download direto do publisher fixado por hash; preserva 93 arquivos do kit e todos os 76 extras. A revisão documenta origens mistas sem declarar licença MIT integral dos componentes de terceiros. |
+## Quinze novas integrações
 
-VandalHearts é compilado localmente a partir da fonte oficial com os dados
-do usuário. O binário precompilado v2.1.0 continua desativado.
-REDRIVER2 usa o pacote oficial integral e seus conversores, com os dados dos
-dois discos do usuário. O addon não hospeda, espelha nem reempacota os recursos
-do jogo ou do publisher. Ambos os perfis antigos permanecem aposentados.
+| Família | Projetos | Contrato e limite principal |
+| --- | ---: | --- |
+| God of War PS2/PS3 | 6 | Vnnc1, Tobiichi, God of War Otavix, Ascension Otavix, Ascension bc160201983 e Gow2HD. Procedimentos oficiais, mídia específica e dependências dos autores; quatro usam fonte fixada por commit. |
+| God of War PSP | 2 | Chains of Olympus USA UCUS98653 e Ghost of Sparta USA UCUS98737. Launcher v1.6.0, ferramentas fixadas, build oficial e dados separados por edição. |
+| Dragon Ball | 3 | Tenkaichi3Decomp, BT3-Recomp e Budokai 3 HD. Importadores e conversores oficiais; BT3-Recomp utiliza fonte fixada e ClangCL. |
+| Naruto | 4 | Rise of a Ninja, Broken Bond, Storm Generations e Clash of Ninja 2. Identidade oficial da mídia; Microsoft privado nos dois primeiros; gerador/toolchain oficiais no Clash. |
 
-A [revisão desta ativação](validations/official-scope/vandal-redriver2-sdk172-review-20261128.json)
-fixa as receitas e preserva os registros anteriores. A procedência específica
-do REDRIVER2 está [documentada por grupo e commit](validations/official-scope/redriver2-provenance-20261128.md).
-O silêncio na issue 234 não foi interpretado como ilegalidade nem como uma
-licença; as conclusões descrevem a origem e o uso direto do pacote oficial.
+As 15 receitas são `experimental` e exigem SDK 1.5.73. Os cinco novos
+downloads de fontes também resolvem o mesmo perfil fechado quando a receita
+remota não está disponível; o recibo completo é validado antes da preparação.
+Isso preserva as rotas oficiais e evita o caminho legado de compilação genérica.
+
+Storm Generations conserva a ação publicada pelo launcher fechado:
+na primeira abertura, **ESCOLHER PASTA → game → JOGAR**. Não foi inventado
+um argumento ou arquivo de configuração para substituir essa seleção.
+As demais escolhas de renderer, recursos, otimização, saves e configuração
+seguem os procedimentos dos projetos.
+
+A [revisão de implementação](validations/catalog-additions-20261128/implementation-review.json)
+vincula cada projeto à tag, aos bytes da receita e às fontes revisadas.
+A [documentação da rodada](validations/catalog-additions-20261128/README.md)
+detalha os testes e aponta as provas de cada família.
 
 ## Seis dimensões independentes
 
 | Dimensão | Resultado registrado | Alcance da evidência |
-|---|---:|---|
-| Upstream funcional | 137 com evidência específica | Evidência externa do catálogo; não é teste local GetAll. |
-| Automação implementada | 137 implementadas; 0 parciais; 0 bloqueadas | Perfis, preparação, publicação e lançamento revisados; não atesta conclusão com mídia original. |
-| Validação sintética | 54 atuais passaram; 13 históricos; 0 falhas atuais; 70 desconhecidos | Somente as operações atribuídas nos recibos: kits, recusas, ferramentas, configuração ou builds sem mídia original. |
-| Instalação com mídia original | 1 relato histórico; 136 desconhecidas | SM64 Coop Deluxe v1.5.1; sem nova reprodução nesta rodada. |
-| Primeiro boot pelo GetAll | 1 relato histórico; 136 desconhecidos | O mesmo relato anterior de importação e execução. |
-| Gameplay pelo GetAll | 137 desconhecidos | Nenhuma sessão específica GetAll atribuível foi acrescentada. |
+| --- | ---: | --- |
+| Upstream funcional | 152 com evidência no catálogo | Evidência externa dos projetos; não é execução local GetAll. |
+| Automação implementada | 152 implementadas; 0 parciais; 0 bloqueadas | Perfis, preparação, validação, publicação do resultado e lançamento revisados. |
+| Validação sintética | 69 atuais passaram; 13 históricos; 0 falhas atuais; 70 desconhecidos | Pacotes reais, recusas, ferramentas e fixtures atribuídas a receitas específicas. |
+| Instalação com mídia original | 1 relato histórico; 151 desconhecidas | SM64 Coop Deluxe v1.5.1; sem nova reprodução nesta rodada. |
+| Primeiro boot pelo GetAll | 1 relato histórico; 151 desconhecidos | O mesmo relato anterior; sem novo primeiro boot. |
+| Gameplay pelo GetAll | 152 desconhecidos | Nenhuma sessão local de gameplay acrescentada. |
 
-Nesta continuação houve **zero instalação completa com mídia original, zero
-primeiro boot e zero sessão de gameplay com mídia original**.
-A única receita validated permanece SM64 Coop Deluxe v1.5.1, SHA-256
-54fb8ac09863fc500b532244070e9cbe5bc4a81aaff66530b4e711b97fb2a2f3.
-O relato anterior consta na [auditoria de 22/11](AUDITORIA-CATALOGO-2026-11-22.md);
-ele não foi reaprovado nem reproduzido por esta ativação.
+Nesta rodada houve **zero instalação com mídia original, zero compilação de
+jogo com essa mídia, zero primeiro boot e zero sessão de gameplay**.
+A compilação/execução de conversores e ferramentas com fixtures autorais
+pertence somente à dimensão sintética.
 
-A falha anterior de configuração nativa Windows do VandalHearts continua
-registrada no histórico. Ela não é transferida como resultado da nova rota
-WSL. Os recibos anteriores de conversão REDRIVER2 também não provam uma
-instalação completa com ambos os discos. Os resultados atuais só entram no
-eixo sintético quando há evidência atribuível vinculada à receita corrente.
+A única receita `validated` permanece SM64 Coop Deluxe v1.5.1, SHA-256
+`54fb8ac09863fc500b532244070e9cbe5bc4a81aaff66530b4e711b97fb2a2f3`.
+Seu relato na [auditoria de 22/11](AUDITORIA-CATALOGO-2026-11-22.md) continua
+histórico e não foi reaprovado por estes testes.
 
-## Ledger e reprodução
+## Resultados integrados
 
-O [ledger](installation-evidence.json) vincula cada alegação positiva à tag
-e ao SHA-256 exatos da receita. Os hashes dos arquivos de evidência são
-conferidos pelo gerador da [matriz JSON](validations/official-scope/catalog-coverage.json).
-Mudar a receita sem renovar essa vinculação torna a evidência positiva histórica.
-Fixtures, builds e testes de ferramenta nunca contam como mídia original,
-primeiro boot ou gameplay.
+A regressão C# terminou com exit code 0 e **2.525 linhas de verificações
+`PASS`**. O parser Desktop conferiu **162/162 receitas**, sem falhas.
+Passaram **86 testes Python GetAll** e **18 testes do catálogo**. O build
+do harness após o fallback terminou sem erros nem avisos.
 
-Existem **34 projetos com perfis fechados schema 9**.
-O alias legado preparation_only significa uses_closed_preparation_profiles;
-ele não implica automação manual ou incompleta. main_comparison:
-not_requested indica que a matriz não consultou nem alterou a branch pública.
+Os testes específicos incluem os seis kits GOW, quatro fontes GOW com/sem
+receita remota e recibos redirecionados rejeitados; três contratos upstream
+GOW; 40 checks PSP e seu preflight nativo; os três pacotes Dragon Ball,
+conversão AFS autoral e gitlinks; e 28 checks de kits Naruto, oito de
+ferramentas Clash e três do runtime Microsoft, além das políticas e
+verificações de identidade registradas nos logs.
 
-A regressão Desktop SDK 1.5.72 passou com 2372 checks; o build do harness
-terminou sem erros/avisos. O kit oficial Vandal passou 12 checks e o preflight
-Windows/WSL passou. Os recibos WSL e REDRIVER2 delimitam seus testes atuais.
-Os 82 testes Python passaram; o validador conferiu as 147 receitas com JSON
-Schema, LF estrito e os três documentos de catálogo. O parser Desktop aceitou
-147 receitas, com zero falhas. Esses checks não são somados como sessões de jogo. Resultados anteriores permanecem no
-[histórico de validação](validations/official-scope/README.md); eles não são
-apresentados como execução desta revisão.
+Esses resultados não são somados como instalações nem sessões de jogo.
+Os [logs e recibos](validations/catalog-additions-20261128/README.md)
+delimitam cada operação observada.
 
-~~~sh
-python -B scripts/validate_recipes.py --strict-lf --require-jsonschema --check-catalog ../catalog-scope-20261127/catalog.json
-python -B scripts/catalog_coverage.py --catalog ../catalog-scope-20261127/catalog.json --output docs/validations/official-scope/catalog-coverage.json
+## Matriz, preservação e reprodução
+
+O [ledger](installation-evidence.json) preserva os 137 registros anteriores
+e acrescenta 15 registros vinculados à tag e ao SHA-256 exatos das receitas.
+Evidência positiva que não corresponde a uma receita ativa passa a histórica
+na [matriz atual](validations/catalog-additions-20261128/catalog-coverage.json).
+
+A [cobertura SDK 1.5.72](validations/official-scope/coverage-sdk172-20261128.md)
+foi arquivada byte a byte antes desta atualização. A matriz e as provas
+históricas em `validations/official-scope/` permanecem intactas. Os novos
+logs foram copiados em UTF-8/LF com o caminho local substituído por
+`<WORKSPACE>`; os hashes originais e normalizados constam em
+[evidence-transfer.json](validations/catalog-additions-20261128/evidence-transfer.json).
+
+```sh
+python -B scripts/validate_recipes.py --strict-lf --require-jsonschema --check-catalog ../catalog-new-games-20261128/catalog.json
+python -B scripts/catalog_coverage.py --catalog ../catalog-new-games-20261128/catalog.json --output docs/validations/catalog-additions-20261128/catalog-coverage.json
 python -B -m unittest discover -s tests -v
-~~~
+python -B scripts/validate_ci.py
+python scripts/package_preview.py <commit-getall> f4fd64adc33f0ccf59a5a9b1b8444582699723bb 1.5.79 <saida.zip> --min-sdk 1.5.73
+```
 
-Com o catálogo já fixado, executar também python -B scripts/validate_ci.py. O monitor continua limitado às fontes
-oficiais e não promove contratos para validated automaticamente.
-Nenhum merge em main, release pública, version.json ou instalação corrente
-é modificado por esta ativação experimental.
+O empacotamento requer o commit GetAll final verificado. `main_comparison:
+not_requested` significa que a matriz não comparou nem alterou a branch
+pública. O monitor de releases continua sem promover receitas automaticamente.

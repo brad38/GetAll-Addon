@@ -1,0 +1,28 @@
+PASS Naruto naruto-rise-0.4.2-xbox-import official archive stages into the correct media flow
+PASS Naruto naruto-rise-0.4.2-xbox-import asks for its original medium
+PASS Naruto naruto-rise-0.4.2-xbox-import cancellation preserves package
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects invalid media without running a builder
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects altered package before asking for media
+PASS Naruto naruto-rise-0.4.2-xbox-import stops at package verification
+PASS Naruto naruto-rise-0.4.2-xbox-import negative cases leave no completed installation
+PASS Naruto broken-bond-0.2.0-xbox-import official archive stages into the correct media flow
+PASS Naruto broken-bond-0.2.0-xbox-import asks for its original medium
+PASS Naruto broken-bond-0.2.0-xbox-import cancellation preserves package
+PASS Naruto broken-bond-0.2.0-xbox-import rejects invalid media without running a builder
+PASS Naruto broken-bond-0.2.0-xbox-import rejects altered package before asking for media
+PASS Naruto broken-bond-0.2.0-xbox-import stops at package verification
+PASS Naruto broken-bond-0.2.0-xbox-import negative cases leave no completed installation
+PASS Naruto storm-generations-0.3.5-xbox-import official archive stages into the correct media flow
+PASS Naruto storm-generations-0.3.5-xbox-import asks for its original medium
+PASS Naruto storm-generations-0.3.5-xbox-import cancellation preserves package
+PASS Naruto storm-generations-0.3.5-xbox-import rejects invalid media without running a builder
+PASS Naruto storm-generations-0.3.5-xbox-import rejects altered package before asking for media
+PASS Naruto storm-generations-0.3.5-xbox-import stops at package verification
+PASS Naruto storm-generations-0.3.5-xbox-import negative cases leave no completed installation
+PASS Naruto clash-ninja2-1.7.2-prepare official archive stages into the correct media flow
+PASS Naruto clash-ninja2-1.7.2-prepare asks for its original medium
+PASS Naruto clash-ninja2-1.7.2-prepare cancellation preserves package
+PASS Naruto clash-ninja2-1.7.2-prepare rejects invalid media without running a builder
+PASS Naruto clash-ninja2-1.7.2-prepare rejects altered package before asking for media
+PASS Naruto clash-ninja2-1.7.2-prepare stops at package verification
+PASS Naruto clash-ninja2-1.7.2-prepare negative cases leave no completed installation

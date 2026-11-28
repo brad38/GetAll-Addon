@@ -1,0 +1,722 @@
+{
+  "repository": "mapleleafjack/ClashOfNinja-recomp",
+  "tag": "v1.7.2",
+  "asset": {
+    "name": "NarutoLauncher-Windows-x64-v1.7.2.zip",
+    "size": 3076127,
+    "digest": "sha256:95b16797a9b503e62f3e70480365aac5568a098de9bac50b342152d32b450212",
+    "browser_download_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/download/v1.7.2/NarutoLauncher-Windows-x64-v1.7.2.zip"
+  },
+  "files": [
+    {
+      "path": "gcn-recomp/.gitattributes",
+      "size": 291,
+      "sha256": "64365151003f090015f7862ea8f657ba97d60a414bc01816c59b0e97744edc2b"
+    },
+    {
+      "path": "gcn-recomp/.gitignore",
+      "size": 55,
+      "sha256": "26214e81ea3f1082c72e10d35af94d4f8cbbd55a6cbb7409342de1c98582c50f"
+    },
+    {
+      "path": "gcn-recomp/CLAUDE.md",
+      "size": 2330,
+      "sha256": "682b681773381321c164c4d8bfd1dbe634dee98cb1d2169674ffc4363817455c"
+    },
+    {
+      "path": "gcn-recomp/CMakeLists.txt",
+      "size": 41374,
+      "sha256": "f3d730b28e825b3827323a383172581291beed1d38f7bde301f02604facc7c33"
+    },
+    {
+      "path": "gcn-recomp/LICENSE",
+      "size": 1071,
+      "sha256": "ff3a0215ca3efc9ae6e7e8a6a834fe2108139947a17e295856ebc60f4eeb11c3"
+    },
+    {
+      "path": "gcn-recomp/README.md",
+      "size": 5364,
+      "sha256": "9aff767c878de01c4e30467226ef74251f2a42fd19441e090456364a8b1703da"
+    },
+    {
+      "path": "gcn-recomp/visionos/angle.h",
+      "size": 1432,
+      "sha256": "1790b922155eedde92ba521b619edc86be9f73d99be5ee4e2bb625980f58c46f"
+    },
+    {
+      "path": "gcn-recomp/visionos/angle.mm",
+      "size": 4502,
+      "sha256": "4c4de8be11eda26c6a8637395cd1bb07a96d2681b41bddf6e659bca0d6c3ff7e"
+    },
+    {
+      "path": "gcn-recomp/visionos/app.entitlements",
+      "size": 616,
+      "sha256": "072a696a1bdaeec02f060bab98ade0e0698e87237f0878b626b7bca97f551dfd"
+    },
+    {
+      "path": "gcn-recomp/visionos/App.swift",
+      "size": 7184,
+      "sha256": "a2a31e31b522a5d0f393a860b354530a62799fa5d5d56d8cc0cd10e38a4fc761"
+    },
+    {
+      "path": "gcn-recomp/visionos/audio_coreaudio.mm",
+      "size": 4747,
+      "sha256": "6a3fa9ff413feaa98f229b406b52263f69443a77ad4aebb197be712214de6782"
+    },
+    {
+      "path": "gcn-recomp/visionos/bridge.h",
+      "size": 771,
+      "sha256": "94f53743c17927245d3bc4086848d42bab7c868889994041a09ca5cefaf61875"
+    },
+    {
+      "path": "gcn-recomp/visionos/Info.plist.in",
+      "size": 2091,
+      "sha256": "c26e7e3ccef6b4c3ebcf9a1f15464a5c9b31b22c3eb037187e9f6fe52f2ef960"
+    },
+    {
+      "path": "gcn-recomp/visionos/visionos_main.mm",
+      "size": 9830,
+      "sha256": "bd45b1e9a192850884d583d72a04a067fc0d5b8518a56d2c3d3e8d491131a6e2"
+    },
+    {
+      "path": "gcn-recomp/visionos/vos_runtime.h",
+      "size": 1684,
+      "sha256": "c85d7f59e98d630837f17eaeb30ed73e2e54b39d74f34b698cd27edb3f902096"
+    },
+    {
+      "path": "gcn-recomp/visionos/xr_runtime.mm",
+      "size": 64503,
+      "sha256": "ecaf4efd77a1e38757be1cd2b2df2cd602eecd61dca23b8ac0f6dce7f5eedad3"
+    },
+    {
+      "path": "gcn-recomp/tools/build-angle-visionos.sh",
+      "size": 2885,
+      "sha256": "69751a63332f8febee16cdeaca76d7d6a1c7bfe31b944425d5add12392ff4259"
+    },
+    {
+      "path": "gcn-recomp/tools/check_generic.py",
+      "size": 3670,
+      "sha256": "52a3c308c842a9ac425b478257909b48fa7eb1722e5826e653a45bf160b5ba9f"
+    },
+    {
+      "path": "gcn-recomp/tools/contact.py",
+      "size": 2355,
+      "sha256": "8989cd1dcb601322ba31b61b8d502dfa5bf917ff966b53b56fb3e780f71c65cf"
+    },
+    {
+      "path": "gcn-recomp/tools/embed_shader_keys.cmake",
+      "size": 726,
+      "sha256": "d012c241cc61c8888286c53bebbff57fb41a62fc53a00cde67711884c26cef70"
+    },
+    {
+      "path": "gcn-recomp/tools/fetch_dtk.sh",
+      "size": 578,
+      "sha256": "af5bdf894c6ccf1c4f680b3f06b6657a6b9936b3eb2622c0e71e6f2eb73053e4"
+    },
+    {
+      "path": "gcn-recomp/tools/game_terms.txt",
+      "size": 1199,
+      "sha256": "680280c5642e4dc48f464311d6e85f23e16b36c030b8f54b2ed2ec24a0f9cae1"
+    },
+    {
+      "path": "gcn-recomp/tools/glprobe.c",
+      "size": 3151,
+      "sha256": "af7b69408a1bc411b5332a6b5f9194d3789db91f5826b551e8030f8b0d16b439"
+    },
+    {
+      "path": "gcn-recomp/tools/package-apk.ps1",
+      "size": 6158,
+      "sha256": "5bea21fefee730e60c19ea591db23185b763b814ebaf77c24cfdceeabedc0c36"
+    },
+    {
+      "path": "gcn-recomp/tools/profile_report.py",
+      "size": 3511,
+      "sha256": "e47ec7b90cda743eeaa55899fc89d807882cef09348b2d900c0e3889523a7e8a"
+    },
+    {
+      "path": "gcn-recomp/tools/shader_keys.cpp",
+      "size": 3645,
+      "sha256": "5c2f3ee6c3098d2d936e9937b4a62ba2020ffcc5689365aabdb344ce8b5cca19"
+    },
+    {
+      "path": "gcn-recomp/runtime/audio.cpp",
+      "size": 10642,
+      "sha256": "99fccb349be6cce96fb81680faf91417bc12665a9ec24858fe4a1d96a6221917"
+    },
+    {
+      "path": "gcn-recomp/runtime/audio_sdl.cpp",
+      "size": 1812,
+      "sha256": "2f92bcf06232e52136008b292c53cf5057526a5f4352928ede2afd7df4ddea53"
+    },
+    {
+      "path": "gcn-recomp/runtime/audio_stub.cpp",
+      "size": 476,
+      "sha256": "aba36f954a98a93b420a727dc80c678b59ecb462500ed2df46590749456f9043"
+    },
+    {
+      "path": "gcn-recomp/runtime/bench_main.cpp",
+      "size": 7037,
+      "sha256": "08d3eaa1d43f1bfe479e444de41ae68768ef199f9d3af0d3c788adf868e3d07c"
+    },
+    {
+      "path": "gcn-recomp/runtime/boot.cpp",
+      "size": 4377,
+      "sha256": "1c86617e2089b9538401acf21946cf232771db651321a9360674e16c3a27fb37"
+    },
+    {
+      "path": "gcn-recomp/runtime/boot.h",
+      "size": 1206,
+      "sha256": "16302966578dcaa446a567b7abf702ee34c7d4260fdb05057519cc50c14da100"
+    },
+    {
+      "path": "gcn-recomp/runtime/compat.h",
+      "size": 2293,
+      "sha256": "2a0ef023f90658b2325e8d01bd48ef83373575d238c635b331d0432c9a495760"
+    },
+    {
+      "path": "gcn-recomp/runtime/cpu.cpp",
+      "size": 26932,
+      "sha256": "3a85605edbfcd469da4e77912136c9b7a8010e716d985caeb62e04891d4e4721"
+    },
+    {
+      "path": "gcn-recomp/runtime/ffb.cpp",
+      "size": 11569,
+      "sha256": "73823d970781e73e0c746dea4c10da91ca11b71c7fe74d247097cd95f8ae38a2"
+    },
+    {
+      "path": "gcn-recomp/runtime/ffb.h",
+      "size": 2787,
+      "sha256": "a21276b83c17dffab2f3682afe829a292f2aa731ad122b760146173de17213b0"
+    },
+    {
+      "path": "gcn-recomp/runtime/gecko.cpp",
+      "size": 13997,
+      "sha256": "5d6ab0b801ad309c33335d118d18a478f2b75e0aa250a415349091e2f0027ab5"
+    },
+    {
+      "path": "gcn-recomp/runtime/gecko.h",
+      "size": 960,
+      "sha256": "9d251fcfb7014d66a09cabd750fbabb18bd4b2b9b16b84894da38ceab677461b"
+    },
+    {
+      "path": "gcn-recomp/runtime/heap_trace.cpp",
+      "size": 8571,
+      "sha256": "fa9aa8e125fa7c73b9421fd8c00b245daecbcfc6fcaea097976d4d4156dc07dd"
+    },
+    {
+      "path": "gcn-recomp/runtime/hle_os.cpp",
+      "size": 8706,
+      "sha256": "0304ead2523273c7c254d89ba41acc7b5ee6b4d3da434c20eb133be2ac6415aa"
+    },
+    {
+      "path": "gcn-recomp/runtime/host_profile.cpp",
+      "size": 4308,
+      "sha256": "1501e94f2d38df89bb98343044421686db1a2666307d6b8317b25981827d4a82"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_defaults.cpp",
+      "size": 510,
+      "sha256": "749e845b6c1dafc9fd3f22af40a87012e8d91d03be4b81bdfcfbcf1c1acbe713"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_defaults.h",
+      "size": 481,
+      "sha256": "f922b1a057ea88bde6b5d428a5956c9e99d286e6ad67fbedebd1bc2606836de8"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_log.cpp",
+      "size": 14715,
+      "sha256": "5502a9a51285cfea018ac83b334ba9bda0dcfa4ceeddea027fa08319367100ae"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_log.h",
+      "size": 4250,
+      "sha256": "77517841230afe9642baf61288c0780e1d18c13bee23a8526cef2f0492b9c9f6"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_map.cpp",
+      "size": 29656,
+      "sha256": "cee15951cb0fd90e915034bda4dbd05a3babfc4a865eb9aced36de8a7329b76a"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_map.h",
+      "size": 5976,
+      "sha256": "0d2a9035d2a53c2f0966e5be7b9f7fdd50f822615219b2d650b12e5e85c684d0"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_script.cpp",
+      "size": 3040,
+      "sha256": "f887aeaf4f947dbd054cecb633f8682caf82d74b53a000c6b733de8534be4e7f"
+    },
+    {
+      "path": "gcn-recomp/runtime/input_script.h",
+      "size": 926,
+      "sha256": "38e9baf2d68d52c144084b3d6deedbb584963e3c7d8f062408dc558d18ed2fc9"
+    },
+    {
+      "path": "gcn-recomp/runtime/ipl_font.cpp",
+      "size": 13125,
+      "sha256": "f01d5b9be4cfccf66318d46721c80efa00708f49b91fe0c16264b2ae97e4c892"
+    },
+    {
+      "path": "gcn-recomp/runtime/ipl_font.h",
+      "size": 1125,
+      "sha256": "e0a958eac5aa90ba01dab42854758a86dd9527a9cd740860084cef50bca3bb85"
+    },
+    {
+      "path": "gcn-recomp/runtime/main.cpp",
+      "size": 31823,
+      "sha256": "5c27ea893e1a6804001564e738a3a7e3b4786b5eb09dfd8d87b8996b0fee08ab"
+    },
+    {
+      "path": "gcn-recomp/runtime/mmu.cpp",
+      "size": 12888,
+      "sha256": "be7a00e5633be0249625508bab12e192cc69201048ab34da5cc983959c2eaab8"
+    },
+    {
+      "path": "gcn-recomp/runtime/mmu.h",
+      "size": 673,
+      "sha256": "10f3154979c70a07fe13c604117bccf34ea27e5842127cf298c861ca0335d237"
+    },
+    {
+      "path": "gcn-recomp/runtime/modules.cpp",
+      "size": 5646,
+      "sha256": "94ebcff95dca4447dd8d9d8882ab446dcdd5a7fff9269c1761064da3254b36b3"
+    },
+    {
+      "path": "gcn-recomp/runtime/modules.h",
+      "size": 304,
+      "sha256": "242736d453d3c8147f43e76d7e44380e8b4150143e98575fb6c164257f161297"
+    },
+    {
+      "path": "gcn-recomp/runtime/platform.cpp",
+      "size": 21548,
+      "sha256": "a6bd978e42fc197c877d0f66fa9f62fb72d62f15394e5fdc3574399925d060ca"
+    },
+    {
+      "path": "gcn-recomp/runtime/platform.h",
+      "size": 4694,
+      "sha256": "12a2e48880589ca2d75580e89739688f7e03650b52666f13db97d236dc7724a5"
+    },
+    {
+      "path": "gcn-recomp/runtime/png.cpp",
+      "size": 2533,
+      "sha256": "e66ab03ddc84ccdbf16ebeb9300781d361f45ee95724f5a19b95d250582954b3"
+    },
+    {
+      "path": "gcn-recomp/runtime/recomp.h",
+      "size": 18398,
+      "sha256": "5e844c8251ac68e8a7722b2fd4755c54516c5d0b4c00dfb6902a44d097bab077"
+    },
+    {
+      "path": "gcn-recomp/runtime/record.cpp",
+      "size": 13959,
+      "sha256": "66df3fa51a96d569d412d32f47cf2c2af60632c27ca7c8683e606df948defd7e"
+    },
+    {
+      "path": "gcn-recomp/runtime/record.h",
+      "size": 1258,
+      "sha256": "e421446b4827c25f94d5b2a4e1bbf28a5d0b887146b5db667860a1ffc7497706"
+    },
+    {
+      "path": "gcn-recomp/runtime/rels.cpp",
+      "size": 7834,
+      "sha256": "08b6017cd29fa625851be6a21a5011dad69e7760eca0b59776089e81b6d373df"
+    },
+    {
+      "path": "gcn-recomp/runtime/runtime.h",
+      "size": 11236,
+      "sha256": "7e62bdabfb07e213ec6e9c0e4f66a72a5057f610a71b7bc23ae0d3180db76458"
+    },
+    {
+      "path": "gcn-recomp/runtime/step.cpp",
+      "size": 6439,
+      "sha256": "22cebd80582d17c35ea6936f430e77e43752f73fa78ac49b9ac8ccb2942310b1"
+    },
+    {
+      "path": "gcn-recomp/runtime/telemetry.cpp",
+      "size": 16668,
+      "sha256": "5598335da28218199a278a3dd3618309b9110e2bb1b302c8f8e96f2aac9b3a75"
+    },
+    {
+      "path": "gcn-recomp/runtime/telemetry.h",
+      "size": 4113,
+      "sha256": "1a4d0bb36d8ff0e6c9b0ad6def6d51245cf22d6a035d45ea74e9f5bb906a8434"
+    },
+    {
+      "path": "gcn-recomp/runtime/threads.cpp",
+      "size": 29338,
+      "sha256": "5e99c6239852bc99ddb007549924e56a968a8854c51ebc3da2da63491c8b8c56"
+    },
+    {
+      "path": "gcn-recomp/runtime/vr_config.cpp",
+      "size": 9086,
+      "sha256": "61ce1e4c92c5129ff0391067d2288dfecdfe8b7567986b592595331478c16bce"
+    },
+    {
+      "path": "gcn-recomp/runtime/vr_config.h",
+      "size": 9381,
+      "sha256": "7eed23cd3799d10a25a71d37fc8347c0e3c1529eca358a3c9853c74d6a26d6a9"
+    },
+    {
+      "path": "gcn-recomp/runtime/vr_game.h",
+      "size": 7613,
+      "sha256": "7a4d860299bf53fafed1149b102d6fbaa1ef07854a3dbdd583dbee606a8c5429"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/ai.cpp",
+      "size": 3319,
+      "sha256": "a2400b5cb03ccba1e1c5818da89724d6fb9ee60a069e4ea31b9052e9301a5e34"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/ax.cpp",
+      "size": 14169,
+      "sha256": "63029a979603217a3dc278856bf4f98aa57b28bd33401d1cdf8ca39f9a67597d"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/ax.h",
+      "size": 104,
+      "sha256": "6bb7bd0d0e4f650c9c489a815956569758f7604b19d58ce74a599eddc786acc7"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/di.cpp",
+      "size": 20203,
+      "sha256": "396395ef1920cf441a5189444b4dae6b71dff962e075b8cb5d1549d5e9127664"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/dsp.cpp",
+      "size": 13647,
+      "sha256": "cfda989635cd5e693a38cd32391c7c0c102857f259376128bdb075dfd999d517"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/dsp_hle.cpp",
+      "size": 5350,
+      "sha256": "a4eeedf7b61a59bf3e19abf79c5ad151ea0c1fded3681552521c0fb1d8c0a68b"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/dsp_hle.h",
+      "size": 223,
+      "sha256": "c581f7c32126fd382d6a1aea0137ef0c13e87e889f2cd12f0a981914686f6e65"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/dtk.h",
+      "size": 411,
+      "sha256": "4f8bb45a065b00e392a7beea0a7432e0ff1252a55346ee0a715a4c8c36df45d8"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/exi.cpp",
+      "size": 8593,
+      "sha256": "67db7f38c5b65b0cfd114c63e757a5b2015507410ccaf3d7f9c223245d925a54"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/jaudio.cpp",
+      "size": 33066,
+      "sha256": "ce111e733976ff57074646b2fa30b34f7579f9083226a495f3b79f7f0dc90cf1"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/jaudio.h",
+      "size": 479,
+      "sha256": "2c39dcfb1e4b5a1bb69d0ebf9a8bbc0665b46b96e8306df4367c73e39096c4da"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/memcard.cpp",
+      "size": 8548,
+      "sha256": "42be5d7a52ee30f93c06162ef2c02b28e94ab06377dac87226d9757e85c1aa25"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/memcard.h",
+      "size": 672,
+      "sha256": "791d48f5f71a139fb3f63ccfb70f792ee5c3e538c066b2dd3eaf3e55778f4bbf"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/mmio.cpp",
+      "size": 8379,
+      "sha256": "73f0ba4a381a54a6de20938a40fb639cc28bba1040d0dc3855479f77def1d745"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/pad.h",
+      "size": 754,
+      "sha256": "0cf0a48d49c658c6dddfa1ba834201e397936b0e630ad1f449d1148dc094d577"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/patch.cpp",
+      "size": 21478,
+      "sha256": "fd0ed44195010bd4f80c0d2242d5f24e80ee1ca489e0563fd703df6e26ce884b"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/patch.h",
+      "size": 3078,
+      "sha256": "b7f9af07ab2d7e2624cc7e0a14b28e0bc80d27bd112787fcc31c9b8894f311ba"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/si.cpp",
+      "size": 6412,
+      "sha256": "62c7c948a82187a8984de70eb517e91795d7f2179a26596a37d2cfbf08a73fe1"
+    },
+    {
+      "path": "gcn-recomp/runtime/hw/vi.cpp",
+      "size": 4132,
+      "sha256": "af05e458611ae67e15b275654e9871036d0eec468df8e79cd28688072f5770c7"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/cmd.cpp",
+      "size": 14323,
+      "sha256": "a3a89230f6bc517a901ecc34b8202f7c039d7d430764e069bec51649ed553d8f"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/fifo.cpp",
+      "size": 39483,
+      "sha256": "a5a0d91b59df7c2ef6068a212b830c60d2d2047aa7f085b99884b0d1cbf9f84c"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/gl.h",
+      "size": 3072,
+      "sha256": "bf29a45047a9b1d543ea3f30fe899124ef275f226b101c421fa686dae3d0db64"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/gl_load.cpp",
+      "size": 2664,
+      "sha256": "627086ab729878c8862982573848dbb6133c242411226076268fdf01e0b58a73"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/gl_msrtt.h",
+      "size": 1817,
+      "sha256": "a298d3d5dfd73ddf15a037c50871bfe3ab7944e0d72f2bf8a2c1f3604bc0183a"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/gx.h",
+      "size": 7624,
+      "sha256": "2882b527ce0598fea24dc5ff2c65bb30987bceb042ca38414cf0c373cc3f5683"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/render.h",
+      "size": 19175,
+      "sha256": "9b3201cdf015ab96758f3cbfdc256429741e82489a3f85a022cf223fa0bd66de"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/render_gl.cpp",
+      "size": 238680,
+      "sha256": "fe5bc173bcc702a4f101ac5b606464a8fb98345d097c7c0858b4f2201a9b8441"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/render_gl.h",
+      "size": 12748,
+      "sha256": "acc2c415e21e24f90b5f5ddf9a0ae3a44a8968004250579141d01cd45a697ce7"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/render_stub.cpp",
+      "size": 935,
+      "sha256": "797d14d0e726f9d475015faf56078ee22b727347f9985c0a97d0483c5717c043"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/shadergen.cpp",
+      "size": 52234,
+      "sha256": "262760c927d25716dae591b90dee7d1403ae2f20e9eec1c8694b3e7d9430bbd6"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/shadergen.h",
+      "size": 4531,
+      "sha256": "b37f56c710f70d491bb16e775603554dbb73f803844b4ee2f18af18cda6bbace"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/texture.cpp",
+      "size": 26449,
+      "sha256": "686b2291c4f8ed87b0982eac80f58e96abceac42e6a03fffe0860b986d23630c"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/texture.h",
+      "size": 1524,
+      "sha256": "37f76bba97b12a27ed10fbd3c4f687bfa68e9b02fa8a07e8d2c0fcc2696fdad5"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/xf.cpp",
+      "size": 94216,
+      "sha256": "da4f70418ba520a04e4eb976bff42ddfb1d3d0351cfa20af247cd90873ff3d6f"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad_es/src/gles2.c",
+      "size": 59600,
+      "sha256": "93ed377c5976b59ea68e92a0454800128e73f178161b6965dccac6b467cf8252"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad_es/include/KHR/khrplatform.h",
+      "size": 11131,
+      "sha256": "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad_es/include/glad/gles2.h",
+      "size": 125580,
+      "sha256": "86b8f787ca531344b73d1d09efb8982e8f8ea9efa676ea18a0856a3f2b8e3ca5"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad/src/gl.c",
+      "size": 58477,
+      "sha256": "421def813ec71345297c1a707a738cb2b01358ef8bf849f64ba45fad66277466"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad/include/KHR/khrplatform.h",
+      "size": 11131,
+      "sha256": "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83"
+    },
+    {
+      "path": "gcn-recomp/runtime/gx/glad/include/glad/gl.h",
+      "size": 110638,
+      "sha256": "90befb1c66d3677837b9bd6b58d8c9bf99a39807fe427b12a3ed74b06e57cfd2"
+    },
+    {
+      "path": "gcn-recomp/recomp/dol.py",
+      "size": 5504,
+      "sha256": "088dea247c697d4f8da84f4c1a113212bafffc305f5b46de53d859ee1935492f"
+    },
+    {
+      "path": "gcn-recomp/recomp/extract_dol.py",
+      "size": 1294,
+      "sha256": "dd97c6bb2e5fe757724fba7357da913a2e5cf73cf25a59aa2f8dd8733d666be9"
+    },
+    {
+      "path": "gcn-recomp/recomp/modspatch.py",
+      "size": 4789,
+      "sha256": "566ff6c71cfb68c21391eaeab4f2385d525d443b0ec914b3dba71f0723272e7d"
+    },
+    {
+      "path": "gcn-recomp/recomp/ppc.py",
+      "size": 30581,
+      "sha256": "d55f0c68e9218a82497004b8204cf28ab958488743a93e6a2212f53929f35e4f"
+    },
+    {
+      "path": "gcn-recomp/recomp/recomp.py",
+      "size": 24346,
+      "sha256": "ef27071390c2e2922a968ef23afa200194a1897394e18aa59d11a3dba3993b43"
+    },
+    {
+      "path": "gcn-recomp/recomp/rel.py",
+      "size": 13789,
+      "sha256": "e261580746eb39ea9535d02ba4d0f4f82a0477b374cf7bd79d2afa65a258d7e0"
+    },
+    {
+      "path": "gcn-recomp/openxr/xr_desktop.cpp",
+      "size": 8885,
+      "sha256": "b40f66947da9d424b314a35fde2c5738b25183dd48d6db5d77b2c1b44e3fac6b"
+    },
+    {
+      "path": "gcn-recomp/openxr/xr_desktop.h",
+      "size": 765,
+      "sha256": "b1afe8b1876a53dc000d7e1ca9d9cf6190a044db0982cf29909bec4b4d1cecda"
+    },
+    {
+      "path": "gcn-recomp/openxr/xr_frontend.cpp",
+      "size": 98048,
+      "sha256": "09f3067b05982e69a0b0bbedb8f2687df545d895bd4a83046e3cc5d24e147cb6"
+    },
+    {
+      "path": "gcn-recomp/openxr/xr_frontend.h",
+      "size": 4312,
+      "sha256": "1cf8cc3c9cbe3c60876a82822a79d5c2e596fcbd0268da90270618c06ef5b395"
+    },
+    {
+      "path": "gcn-recomp/docs/diagnostics.md",
+      "size": 51197,
+      "sha256": "6557e0978113ef71e7f40e0240aecc6e7e14ce24a716321457cf308c77d40026"
+    },
+    {
+      "path": "gcn-recomp/docs/graphics.md",
+      "size": 76869,
+      "sha256": "2669a37c5b19fbbabbb99397089e1ae01f37a0dfa7604180e64ba23bf0503da8"
+    },
+    {
+      "path": "gcn-recomp/docs/mmu.md",
+      "size": 3784,
+      "sha256": "b56243ff7e1d825062f01fbf76af9dc951d0db1e97f14487a47e7cbbe589255e"
+    },
+    {
+      "path": "gcn-recomp/docs/modules.md",
+      "size": 2736,
+      "sha256": "d4e1bdff24e4cf7600ccbd30869afa88ad3213b2f7a39bb958090a87321d5b02"
+    },
+    {
+      "path": "gcn-recomp/docs/rels.md",
+      "size": 3910,
+      "sha256": "233b2660c570cd78c98aa36cc2c74673b3d9e42ab3537347e567bdb419f1c772"
+    },
+    {
+      "path": "gcn-recomp/docs/visionos.md",
+      "size": 16901,
+      "sha256": "f8aa0af94db19368a30ad363afa0ca0a74e1c2100f5af04187f27859b96f9f8f"
+    },
+    {
+      "path": "gcn-recomp/android/AndroidManifest.xml.in",
+      "size": 2865,
+      "sha256": "4aa3265169ba7b9c31141fff2b65703e74ba9a66f42678f780167acc74e10b86"
+    },
+    {
+      "path": "gcn-recomp/android/audio_aaudio.cpp",
+      "size": 9429,
+      "sha256": "656b1ec5cb9d8da365cd5f19d2c9706f424af566b0fcd7071be94e6f821cfbed"
+    },
+    {
+      "path": "gcn-recomp/android/egl_main.cpp",
+      "size": 35834,
+      "sha256": "60847ea4fd495ef8169b183d13775f5a331add359c89ba4282e7fba4d48f3296"
+    },
+    {
+      "path": "gcn-recomp/android/openxr_main.cpp",
+      "size": 16658,
+      "sha256": "b75ea8de3665c3eb8f5f1ee5787afe131ea1af94e1643598a5c102181b3d1ea7"
+    },
+    {
+      "path": "gcn-recomp/.githooks/pre-commit",
+      "size": 401,
+      "sha256": "a1a022f12743b0586d037f8ef0bc14d8aea6bbe0f3d917f9dd7de9ed8a2189dc"
+    },
+    {
+      "path": "gcn-recomp/.claude/settings.json",
+      "size": 456,
+      "sha256": "f07894c5c5ccba2d72035f97393de8619d8f4d1aee667935ce76c8fa14f7518a"
+    },
+    {
+      "path": "licenses/Apache-2.0.txt",
+      "size": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "licenses/SDL2.txt",
+      "size": 902,
+      "sha256": "70346efb24a6550150129898440401410c562c86e672f51d4d8c5f10aeaa6d2e"
+    },
+    {
+      "path": "tools/extract_disc.py",
+      "size": 13094,
+      "sha256": "8f61c2f45a2a5c536b7d9fb9a631dd22fcac165cad75e2f647c881b39ea801d0"
+    },
+    {
+      "path": "tools/setup.sh",
+      "size": 4008,
+      "sha256": "2481fe42413f9b9bb25bb6e9772f883a9f7300eba686481d9a1000c9127dd47d"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1554,
+      "sha256": "474e26837c924b89f97b4f1c09574c71158c194171546e2b50912b18b1a2d4bf"
+    },
+    {
+      "path": "mods.json",
+      "size": 516,
+      "sha256": "8e11151aa2eeff4fe778e8fbe725dfddd9098fe32846720a43d0171439d74b29"
+    },
+    {
+      "path": "NarutoLauncher.exe",
+      "size": 5628416,
+      "sha256": "20c9d1204362a8383d19478d4480691322b365493ab20e548b72891b24e57486"
+    },
+    {
+      "path": "README.txt",
+      "size": 1679,
+      "sha256": "c72a6df9ff78208487f541561ec429b3e7c2ffe459009c6420c515a82eaac96a"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "size": 6416,
+      "sha256": "3eb74c8301101686308ebb3efc126115072a20bb6179bd444202383f0a051099"
+    }
+  ]
+}

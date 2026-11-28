@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "gow-ascension-pc-otavix",
+  "tag": "build-1202db2",
+  "source_url": "https://github.com/otavix010/gow-ascension-pc/commit/1202db2426704810adcb1226122583b4e3c4ce6b",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione seu disco decriptado BCUS98232, BCES01741 ou BCES01742. O gerador oficial obtém o update 1.04 da região correta e o firmware da Sony, verifica os hashes e compila o port. Escolha uma pasta sem espaços. Uma pasta original selecionada permanece no local e precisa continuar disponível.",
+  "build_profile": "gowa-otavix-1202db2-official",
+  "preparation_media": [
+    {
+      "id": "original-game",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Pasta ou ISO decriptada do disco de God of War: Ascension BCUS98232, BCES01741 ou BCES01742. O gerador obtém o update 1.04 da mesma região e o firmware oficial."
+    }
+  ]
+}

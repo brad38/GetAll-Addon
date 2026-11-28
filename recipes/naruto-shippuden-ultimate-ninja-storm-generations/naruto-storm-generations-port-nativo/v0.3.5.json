@@ -1,0 +1,26 @@
+{
+  "schema_version": 9,
+  "project_id": "naruto-storm-generations-port-nativo",
+  "tag": "v0.3.5",
+  "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
+  "operations": [],
+  "required_files": [
+    "Naruto Storm Generations - Port Nativo/NarutoStormGenerations.exe",
+    "Naruto Storm Generations - Port Nativo/libffmpeg.dll",
+    "Naruto Storm Generations - Port Nativo/LEIA-ME.txt",
+    "Naruto Storm Generations - Port Nativo/LICENSES.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua mídia original NTSC-U de Naruto Storm Generations. O All-Fix verifica o SHA-1 oficial do default.xex e importa a pasta completa. Na primeira abertura, use ESCOLHER PASTA no launcher oficial e selecione game nesta instalação.",
+  "build_profile": "storm-generations-0.3.5-xbox-import",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Naruto Storm Generations para Xbox 360, disco NTSC-U, Title ID 4E4D0842, Media ID 05438F06: ISO ou pasta completa com default.xex original."
+    }
+  ]
+}

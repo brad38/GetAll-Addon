@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_at": "2026-11-28",
-  "method": "Reviewed official contracts and exact source/recipe bindings, with individually attributed current synthetic/native-tool results and separate historical reports. No original-media install, boot or gameplay occurred in this resumed review.",
+  "method": "Preserved the 137 earlier project records and added 15 exact tag/recipe-hash bindings for SDK 1.5.73, with source review and project-attributable official-package/tool/fixture results. No original-media installation, game build, first boot or gameplay occurred in this round.",
   "projects": {
     "ghostship": {
       "reviewed_at": "2026-11-27",
@@ -7490,6 +7490,1037 @@
         "Implementation is a source review, not an executed install.",
         "External upstream gameplay belongs only to upstream_functional.",
         "Historical synthetic results are scoped to the recorded earlier SDK."
+      ]
+    },
+    "dbz-budokai-3-hd-collection": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v1.5.7.1",
+          "sha256": "b37412d1154d648e4ea464f6c2bab483bf3561057cdd7c6ce90d0892730425aa"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/dragonball-20261128/budokai3-kit.log",
+              "sha256": "1f62ef629fa7ffc61ca4057c1fd283293cab2179dbd3ef8fcb1dff2d0fceafe3",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for dbz-budokai-3-hd-collection. BT3 additionally checks absent-recipe fallback."
+            },
+            {
+              "path": "docs/validations/dragonball-20261128/results.json",
+              "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "bt3-recomp": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "build-e22a34b",
+          "sha256": "424d57a00c9d8bb7d376caf69b26e5d880608c3a02a3fa0abf1ac0dbad2ad5ab"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/dragonball-20261128/bt3-kit.log",
+              "sha256": "d295326d997110da915724e13e491487c5d151eab4f2ac1baecd8aa06621ea56",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for bt3-recomp. BT3 additionally checks absent-recipe fallback."
+            },
+            {
+              "path": "docs/validations/dragonball-20261128/results.json",
+              "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+            },
+            {
+              "path": "docs/validations/dragonball-20261128/official-afs.log",
+              "sha256": "705ccf79b75f6a499a0e1108d2321675a379fd10fa59ce80b2fd809a3c8a1314",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Unchanged upstream AFS converter compiled and processed authored fixtures; byte/index checks and cancellation passed. This is a tool test, not a retail-game build."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "tenkaichi3decomp": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.1.39.6",
+          "sha256": "b6ef9ae6b99379c011a831ae0b03a16b6cd59784197f53c5e99282a7b9128353"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/dragonball-20261128/tenkaichi-kit.log",
+              "sha256": "c31b8d5e71a4666c46117cf07305e501fb6bcaf9a29039579ba59adef2a71fde",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for tenkaichi3decomp. BT3 additionally checks absent-recipe fallback."
+            },
+            {
+              "path": "docs/validations/dragonball-20261128/results.json",
+              "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "god-of-war-pc-otavix": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "build-e8b4637",
+          "sha256": "1928fd383e08f825075955a05155eaffd1b6e93e7f9424a750a80123cc9701d6"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS god-of-war-pc-otavix: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow-native-pc-vnnc1": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.6.1",
+          "sha256": "a919ce6185053758a97c4dcaa6e8c7639f634fb5132803d216dea23507cb4cd8"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS gow-native-pc-vnnc1: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "tobiichi-port": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "build-471c831",
+          "sha256": "6bc9ba58482c151fde13edb926967bcf293946ac4eb9ef3c106c2dc188810b44"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS tobiichi-port: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+              "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Three separately named upstream probes; relevant row: tobiichi-real-stdin-wrapper. No original game build or boot."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow-ascension-pc-otavix": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "build-1202db2",
+          "sha256": "65c4d48c769de189c56af9215f744bea1d737901c043a1e21447eb421cae38cc"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS gow-ascension-pc-otavix: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow-ascension-recomp": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.2.0",
+          "sha256": "201448e84b0a3caa09230780ba083eccdfc69bd7e9ab3a2879a7664d302a8a9d"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS gow-ascension-recomp: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+              "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Three separately named upstream probes; relevant row: bc-official-python-rejects-wrong-disc. No original game build or boot."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow-psp-recomp-chains-of-olympus": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v1.6.0",
+          "sha256": "b4b94ea5b1d659bf642a16a4769303390cdb833ed3107de869777d3820e0a68d"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/gow-psp-20261128/contracts.log",
+              "sha256": "37c2ed7e31e6cd4db80bd6ab7120b37ea8c55dc585efa5b0a47988653069310e",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Forty checks across the two distinct USA profiles, including actual package staging, cancellation, invalid inputs, generated-image corruption, alternate executable and legacy-root rejection. No game executes."
+            },
+            {
+              "path": "docs/validations/gow-psp-20261128/contracts-result.json",
+              "sha256": "c9dfec20fe057ef606e45ed60c79c74cc87091bae6278518b74db7de80172b87",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Correct --gow-psp-contracts invocation exited 0; fixture checks do not establish original-media installation."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-psp-native-preflight.log",
+              "sha256": "acaa3257e8cb463b7dc26ea199687da57d8f48dbfd67c47593ac335b79438c1a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Official coo build preflight prepared the portable toolchain and native disc reader and rejected an authored invalid ISO; no original game build."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow-psp-recomp-ghost-of-sparta": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v1.6.0",
+          "sha256": "74455a88c84dbbb6756ae77d56b413a8e0f43d6692bbb07d9629d543d04ef529"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/gow-psp-20261128/contracts.log",
+              "sha256": "37c2ed7e31e6cd4db80bd6ab7120b37ea8c55dc585efa5b0a47988653069310e",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Forty checks across the two distinct USA profiles, including actual package staging, cancellation, invalid inputs, generated-image corruption, alternate executable and legacy-root rejection. No game executes."
+            },
+            {
+              "path": "docs/validations/gow-psp-20261128/contracts-result.json",
+              "sha256": "c9dfec20fe057ef606e45ed60c79c74cc87091bae6278518b74db7de80172b87",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Correct --gow-psp-contracts invocation exited 0; fixture checks do not establish original-media installation."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "gow2hd-windows": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "build-2da08f3",
+          "sha256": "227a6f13429225af7f2105b30650c03cb748c125edd7ed6f94cd41434fefa4d3"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+              "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_OFFICIAL_PASS gow2hd-windows: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+              "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+            },
+            {
+              "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+              "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Three separately named upstream probes; relevant row: gow2-official-dependency-contract. No original game build or boot."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "clashofninja-recomp-naruto2": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v1.7.2",
+          "sha256": "077858d782786af501d2acb01da3892b3e9657a8d36b0a1ae50db74f01e1823b"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+              "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Recipe-bound row clashofninja-recomp-naruto2: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official.log",
+              "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for clashofninja-recomp-naruto2 and its preparation profile."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-tools.log",
+              "sha256": "293ff2c346b63f55ef4e14997f5dab49c5041b9e7169bdb10ce12e855afe7d5b",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Eight checks: real private CMake/Ninja/g++/Python/dtk commands, official --make-project and altered-toolchain rejection; no game build."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "naruto-rise-recomp": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.4.2-beta",
+          "sha256": "d6509a41b5d4bdf1eac97e1ba65aa88b390c48710788752d85276b79ff55d69a"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+              "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Recipe-bound row naruto-rise-recomp: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official.log",
+              "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for naruto-rise-recomp and its preparation profile."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-microsoft.log",
+              "sha256": "487f38581fa02535619d3c74cf8800df372bea8af98bf744b486f04345431ec7",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Verified Microsoft CAB extraction retains the old three-DLL contract and supplies six pinned DLLs for Naruto; altered dot library rejected. No system installer executes."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "naruto-storm-generations-port-nativo": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.3.5",
+          "sha256": "907a6626ad234a35a80f8ad9329854093c04323698ba65823d180e5a2ff06ff3"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+              "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Recipe-bound row naruto-storm-generations-port-nativo: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official.log",
+              "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for naruto-storm-generations-port-nativo and its preparation profile."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
+      ]
+    },
+    "broken-bond-recomp": {
+      "reviewed_at": "2026-11-28",
+      "recipe_revisions": [
+        {
+          "tag": "v0.2.0-beta",
+          "sha256": "3eb1c96b393a6d56c8ecec4ab2c31dfe7fd2ef2b87d1b521a0f4a4166b185d11"
+        }
+      ],
+      "dimensions": {
+        "automated_installation_implemented": {
+          "status": "implemented",
+          "reason": "Closed official procedure implemented for the exact experimental recipe, with media verification and specific launch path; this is separate from end-to-end execution.",
+          "evidence": [
+            {
+              "path": "docs/validations/catalog-additions-20261128/implementation-review.json",
+              "sha256": "2191f23a8121e0377fe21c03be6e65bed6076d2076ec4325057ad874c833a5a7",
+              "scope": "getall",
+              "data_kind": "code_review",
+              "observed": "Project-specific entry binds the exact active recipe, source snapshots and official preparation/identity/transaction/recovery/launch dispatch. Implementation review does not claim a completed original-media installation."
+            }
+          ]
+        },
+        "synthetic_validation": {
+          "status": "passed",
+          "reason": "Project-attributable official-package, rejection or component/fixture tests passed, as scoped in the linked evidence.",
+          "evidence": [
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+              "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Recipe-bound row broken-bond-recomp: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-official.log",
+              "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for broken-bond-recomp and its preparation profile."
+            },
+            {
+              "path": "docs/validations/naruto-20261128/naruto-microsoft.log",
+              "sha256": "487f38581fa02535619d3c74cf8800df372bea8af98bf744b486f04345431ec7",
+              "scope": "getall",
+              "data_kind": "synthetic",
+              "observed": "Verified Microsoft CAB extraction retains the old three-DLL contract and supplies six pinned DLLs for Naruto; altered dot library rejected. No system installer executes."
+            }
+          ]
+        },
+        "original_media_installation": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "first_boot": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        },
+        "gameplay": {
+          "status": "unknown",
+          "evidence": [],
+          "reason": "No attributable GetAll result with original media was produced in this round for this dimension."
+        }
+      },
+      "limits": [
+        "No original-media installation or game build was performed in this round.",
+        "No first boot or gameplay was performed in this round.",
+        "Upstream functional evidence belongs to the catalog dimension, not to local GetAll execution.",
+        "Official tool execution and authored data fixtures are synthetic evidence only."
       ]
     }
   }

@@ -614,6 +614,10 @@ def validate_recipe_semantics(
                 ]
             }
         )
+        # Reviewed SDK 1.5.73 contracts are independent of the indexed recipe files.
+        addition_policy = json.loads(Path(__file__).with_name("catalog-addition-contracts.json").read_text(encoding="utf-8"))
+        additions = addition_policy["contracts"]
+        profiles.extend(item["recipe"] for item in additions)
         identities = {
             "redriver2-7.4-rc2-official-media": ("driver-2", "OpenDriver2/REDRIVER2"),
             "vandal-14552fff-official-wsl": ("vandal-hearts", "HalmyLyseas/VandalHearts-PcPort"),
@@ -656,10 +660,15 @@ def validate_recipe_semantics(
             "teamforever-sonic2-1.2.2": ("sonic-the-hedgehog-2-2013", "TeamForeverDev/Sonic2Absolute"),
             "teamforever-1.5.2-1.2.2-prepare": ("sonic-the-hedgehog-1-2-2013", "TeamForeverDev/Sonic1Forever"),
         }
+        identities.update({item["recipe"]["build_profile"]: (item["game_id"], item["repository"]) for item in additions})
         profile = next((p for p in profiles if p == recipe), None)
         if profile is None or recipe != profile:
             return errors + [f"{label}: v9 preparation profile is not approved"]
         game, repository = identities[profile["build_profile"]]
+        if any(item["recipe"]["build_profile"] == profile["build_profile"] for item in additions):
+            minimum = entry.get("min_sdk_version", "")
+            if not isinstance(minimum, str) or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", minimum) or tuple(map(int, minimum.split("."))) < (1, 5, 73):
+                errors.append(f"{label}: new catalog profile requires minimum SDK 1.5.73")
         if (entry.get("schema_version") != 9 or entry.get("status") not in {"experimental", "disabled"}
                 or entry.get("game_id") != game or entry.get("repository") != repository
                 or entry.get("project_id") != profile["project_id"] or entry.get("tag") != profile["tag"]

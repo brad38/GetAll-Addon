@@ -11,16 +11,29 @@ Repositório público de **receitas declarativas** para o motor nativo do AllFix
 ## Escopo revisado em 28/11/2026
 
 O GetAll automatiza **procedimentos oficiais** de projetos com gameplay
-comprovado. O catálogo de revisão contém **137 projetos em 108 jogos**; 11 IDs
-anteriores ficam em registro separado para reavaliação. O índice conserva
-**146 receitas: 134 ativas e 12 desativadas**, com 134 projetos de automação
-implementada e três impedimentos documentados.
+comprovado no upstream. O catálogo desta revisão contém **122 jogos e
+152 projetos elegíveis**; os 11 IDs anteriormente excluídos permanecem no
+registro de reavaliação. O índice contém **162 receitas: 151 experimentais,
+uma validada histórica e 10 desativadas**. Há uma receita ativa e uma rota
+de automação implementada para cada um dos 152 projetos.
 
-A [cobertura em seis dimensões](docs/INSTALLATION-COVERAGE.md) separa upstream
-funcional, implementação, testes sintéticos, instalação com mídia original,
-primeiro boot e gameplay. Os [contratos oficiais restaurados](docs/OFFICIAL-CONTRACT-RESTORATION-20261128.md)
-preservam as funções dos autores e mantêm os perfis antigos rejeitados.
-A revisão não acrescenta homologação nem execução com mídia original.
+A rodada acrescenta **15 integrações**: seis projetos God of War de PS2/PS3,
+duas edições God of War PSP, três Dragon Ball e quatro Naruto. As novas
+receitas exigem **SDK 1.5.73** e seguem experimentais. Pacotes, mídia admitida,
+fontes, dependências, preparação, recuperação e lançamento estão vinculados
+a contratos oficiais específicos.
+
+A [cobertura em seis dimensões](docs/INSTALLATION-COVERAGE.md) registra
+**69 resultados sintéticos atuais aprovados, 13 históricos e 70 desconhecidos**.
+Instalação com mídia original e primeiro boot mantêm um relato histórico
+cada; gameplay pelo GetAll permanece desconhecido nos 152 projetos.
+Nesta rodada não houve instalação com mídia original, compilação de jogo
+com essa mídia, primeiro boot ou sessão de gameplay.
+
+A [revisão e as evidências desta rodada](docs/validations/catalog-additions-20261128/README.md)
+registram os testes de pacotes reais, ferramentas oficiais e fixtures.
+Os [contratos restaurados anteriormente](docs/OFFICIAL-CONTRACT-RESTORATION-20261128.md)
+continuam preservados; nenhum perfil aposentado foi reativado.
 
 As métricas de rodadas antigas abaixo são históricas. Não existe meta
 obrigatória de manter 148 IDs.
@@ -39,16 +52,21 @@ As versões de SDK e protocolo são independentes: o addon v1.0.0 utiliza a API 
 
 ## Canal de desenvolvimento
 
-O ZIP público mantém seu destino legado. Esta revisão usa um complemento
-separado **1.5.76**, requer **SDK 1.5.70** e aponta para os commits revisados de
-receitas e catálogo. O pacote é declarativo; instruções e comando com os SHAs
-completos estão em [PREVIEW-SDK170.md](docs/PREVIEW-SDK170.md).
+O pacote público mantém seu destino legado. A versão de prévia desta rodada
+é **1.5.79**, com **SDK mínimo 1.5.73**. Os documentos desta revisão registram
+o trabalho e os testes locais; os SHAs finais e a distribuição do pacote
+devem ser registrados após os commits correspondentes. O addon continua
+declarativo e não inclui binários de jogos nem toolchains.
 
-Para outra revisão futura, use o mesmo comando com os commits verificados:
+Para gerar a prévia com os dois commits verificados:
 
 ```text
-python scripts/package_preview.py <commit-getall> <commit-catalogo> <versao-do-addon> <saida.zip> --min-sdk 1.5.70
+python scripts/package_preview.py <commit-getall> <commit-catalogo> 1.5.79 <saida.zip> --min-sdk 1.5.73
 ```
+
+A [revisão atual](docs/validations/catalog-additions-20261128/README.md) detalha
+os contratos e os limites dos testes. [PREVIEW-SDK170.md](docs/PREVIEW-SDK170.md)
+preserva as instruções e os pins daquela rodada histórica.
 
 Use commits publicados de `GetAll-Addon` e `AllFix-Repo` com SHAs completos. Valide o índice contra o mesmo catálogo antes de gerar o ZIP. A instalação do complemento não ativa o canal automaticamente. Ao ativá-lo em **Gerenciar**, a Loja usa os três documentos do SHA curado e identifica as receitas de desenvolvimento. Ao desativá-lo, volta a consultar a `main`. Para atualizar o complemento, aumente a versão e use novos SHAs. O índice pode exigir `min_sdk_version` por receita. O All-Fix mostra o requisito e bloqueia a receita quando o SDK é mais antigo.
 

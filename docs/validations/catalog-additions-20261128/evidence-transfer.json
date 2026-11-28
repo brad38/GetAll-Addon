@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "method": "Copies only. Original files remain unchanged. Hashes bind original bytes and normalized repository copies. Existing historical evidence files are not rewritten.",
+  "transfers": [
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/gow-official-final.log",
+      "original_sha256": "41e1ca35115e4e58ef832907dc8916a1d1b84bc4dce8360cb711994929940d92",
+      "original_bytes": 11310,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+      "normalized_sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+      "normalized_bytes": 5239,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/gow-policy-final.log",
+      "original_sha256": "9350aa262973f90366797ab2e991f0a719d540c50f8732512d37327d5d4e40b1",
+      "original_bytes": 52,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+      "normalized_sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+      "normalized_bytes": 24,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/csharp-full-regression.log",
+      "original_sha256": "700d9b9489edbe1799cf27ca7468edca70543e712ab7f857b00eca138185fbbb",
+      "original_bytes": 400382,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/csharp-full-regression.log",
+      "normalized_sha256": "7daf78e2f1795099a725f9fb1b774c67c68d209f713d990b687411a37d266081",
+      "normalized_bytes": 195207,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/getall-parser.json",
+      "original_sha256": "fe2658ffe46d229fadffa03f9f15df1a97e281d421712476bb0edff0d84288f1",
+      "original_bytes": 56790,
+      "source_encoding": "utf-8-sig",
+      "path": "docs/validations/catalog-additions-20261128/getall-parser.json",
+      "normalized_sha256": "4664b8d739b8da5ce7f7d8263fdcc98cab3f75f04913af44f1c9b7ecf995dd42",
+      "normalized_bytes": 54841,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/getall-tests.log",
+      "original_sha256": "fe61a28d02637d00b8b365fd390f45412222197e4b8bd45b4f8ff987fa683120",
+      "original_bytes": 29200,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/getall-tests.log",
+      "normalized_sha256": "8e5f4d4c202204f6ca7e039c279ae35e1ee61b21e50ef7d5c16b25956a4631e7",
+      "normalized_bytes": 14413,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/catalog-tests.log",
+      "original_sha256": "3718f0826e218134064d95f59a2c0aacdf6137108256c047b816a8da3f1651d0",
+      "original_bytes": 6760,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/catalog-tests.log",
+      "normalized_sha256": "6cdc3aa38547db08fc3bf3250866d11cb721f1ad9db50c85bdfbe27f8b7e35e7",
+      "normalized_bytes": 3328,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/catalog-validator.log",
+      "original_sha256": "9a0bdd86c73045e8aefbc149547d2d33aef959bf5d09e69790c8275b6ba00beb",
+      "original_bytes": 190,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/catalog-validator.log",
+      "normalized_sha256": "c689ee450c18f477c2e1b30d0ea9bbc22d210e4b06c6bc459551a40ac40c2fef",
+      "normalized_bytes": 96,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/build-fallback.log",
+      "original_sha256": "b749ef5c4df687794760b9aa35e433615e02fd504206137e9c0995105e262c90",
+      "original_bytes": 932,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/build-fallback.log",
+      "normalized_sha256": "48f2e4d4a58fb8ff1470b3e22665c72542a84b576ade7b67966bc0aa0a78e7af",
+      "normalized_bytes": 425,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/gow/upstream-contracts-results.json",
+      "original_sha256": "0d21480bbc8e12c0707273571e4f74b6eb116c10d12dcd8a1eb3a6bc6821662b",
+      "original_bytes": 1624,
+      "source_encoding": "utf-8-sig",
+      "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+      "normalized_sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+      "normalized_bytes": 1575,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/gow-psp/native-preflight.log",
+      "original_sha256": "3cc28288960ac9875338fb391b82c5e55ab7df39cf698d5f0c63eeecee840995",
+      "original_bytes": 60,
+      "source_encoding": "utf-16",
+      "path": "docs/validations/catalog-additions-20261128/gow-psp-native-preflight.log",
+      "normalized_sha256": "acaa3257e8cb463b7dc26ea199687da57d8f48dbfd67c47593ac335b79438c1a",
+      "normalized_bytes": 28,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF",
+        "workspace prefix replaced by <WORKSPACE>"
+      ],
+      "content_semantics_changed": false
+    },
+    {
+      "source": "<WORKSPACE>/evidence-r18/catalog-additions-20261128/naruto-final/official/naruto-official-staging.json",
+      "original_sha256": "8a434f998dfcc2be60c1696f355c2db732b2d8eff1eafc77467b87970b683c8a",
+      "original_bytes": 2360,
+      "source_encoding": "utf-8",
+      "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+      "normalized_sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+      "normalized_bytes": 2311,
+      "normalization": [
+        "UTF-8 without BOM",
+        "LF"
+      ],
+      "content_semantics_changed": false
+    }
+  ],
+  "archived_coverage": {
+    "source_path": "docs/INSTALLATION-COVERAGE.md",
+    "path": "docs/validations/official-scope/coverage-sdk172-20261128.md",
+    "sha256": "26df49c91d328931646b64a6ef9e8e54b79cf09457819c493bd836233a657d02",
+    "bytes": 7092,
+    "method": "byte-for-byte copy before updating current coverage"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "repository": "jorjbarbosa/broken-bond-recomp",
+  "tag": "v0.2.0-beta",
+  "asset": {
+    "name": "broken-bond-recomp-win-amd64.zip",
+    "size": 64201503,
+    "digest": "sha256:39d17750c86315978c04f7757176e61038b57d1bdb8a41ba9b35f20304a7dd2c",
+    "browser_download_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/download/v0.2.0-beta/broken-bond-recomp-win-amd64.zip"
+  },
+  "files": [
+    {
+      "path": "defaults/broken_bond.toml",
+      "size": 963,
+      "sha256": "b51ad95ea7f301635ef28315c4001130f199ceeab05018c832d37d535b3a4e79"
+    },
+    {
+      "path": "licenses/aes_128.txt",
+      "size": 1064,
+      "sha256": "756965be50afde53fe51d47da4fe180f82fdfaa5e72ed591d84d05df5bef4e3c"
+    },
+    {
+      "path": "licenses/broken-bond-recomp.txt",
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "licenses/cli11.txt",
+      "size": 1611,
+      "sha256": "551084a174f9cf71cb520c69f88271d4b2e8b61f5af2f5e18eab74397b0cac8a"
+    },
+    {
+      "path": "licenses/d3d12memoryallocator.txt",
+      "size": 3932,
+      "sha256": "c884430536226d76bf9d4a54b88584f7c26d3dbecb79dd215def4f0ebdcf4e57"
+    },
+    {
+      "path": "licenses/des.txt",
+      "size": 1081,
+      "sha256": "61445c2be57daec4b5a09a7e21ef05376406f2163c4a7c7b663c409664c17857"
+    },
+    {
+      "path": "licenses/directx-shader-compiler.txt",
+      "size": 3351,
+      "sha256": "49d19a136a77bc5802a366b94120caab58a0e4be587c3530cf3d57aa587aa528"
+    },
+    {
+      "path": "licenses/disruptorplus.txt",
+      "size": 1099,
+      "sha256": "3b1d371a512d69330e8cc371bc63aa0ed849209f3c2b6f1a75ab19efcc7ad8a3"
+    },
+    {
+      "path": "licenses/ffmpeg.txt",
+      "size": 27028,
+      "sha256": "92a759ec0febde4750821736bbde642a3b835c0604fc81bee62f9e428f86981f"
+    },
+    {
+      "path": "licenses/fmt.txt",
+      "size": 1458,
+      "sha256": "25b5db04aa6070c12ac518b91cbd0a59725c050ecb091456e6ebc3d3eeb369cf"
+    },
+    {
+      "path": "licenses/freetype.txt",
+      "size": 6912,
+      "sha256": "308dca54b5aaa4a6ba0880621fe3bcf287956821aa948430263062a8333625c0"
+    },
+    {
+      "path": "licenses/imgui.txt",
+      "size": 1104,
+      "sha256": "55e058cc5899e6077a819ad1005d6d1f4528f65ae100795c9692f9fa6525a8ce"
+    },
+    {
+      "path": "licenses/libmspack.txt",
+      "size": 26934,
+      "sha256": "885a03f54b157961236f46843e79972abfcd6890b6cbb368bc7eca328ff95a12"
+    },
+    {
+      "path": "licenses/nlohmann-json.txt",
+      "size": 1096,
+      "sha256": "92044f194f6002ab3b14752bac836e757fafb1caaaf1e9a99791ebfae90085fa"
+    },
+    {
+      "path": "licenses/o1heap.txt",
+      "size": 1092,
+      "sha256": "5ce68de7ce0f15f934746a70ead3cf9999ed902443554648801e4230638c503a"
+    },
+    {
+      "path": "licenses/pe-image.txt",
+      "size": 208,
+      "sha256": "15fb3e7d86c23a60cf79585417ed9c93aaba9db702b1c0e53f57c2922693f6e4"
+    },
+    {
+      "path": "licenses/plume.txt",
+      "size": 1104,
+      "sha256": "1ab676d4bb9370ae9b8c00887289dc9bdf532af6d588a192836ab0ffa3a10aa8"
+    },
+    {
+      "path": "licenses/README.txt",
+      "size": 6842,
+      "sha256": "52b7856dea438da9668b5d460638aa592bd56923b2fdb2b9f2721dc88bb1b87e"
+    },
+    {
+      "path": "licenses/renderdoc.txt",
+      "size": 1330,
+      "sha256": "20d41faf7ddaf72e044fafd26ca3df51ac709eeeeeabd75f8feb5916b87474e1"
+    },
+    {
+      "path": "licenses/rexglue-sdk.txt",
+      "size": 1659,
+      "sha256": "8e065be1da2ff9a16b1f063d4636d8b67e6a654bb90583ea4332e66ac421bb18"
+    },
+    {
+      "path": "licenses/rijndael.txt",
+      "size": 1155,
+      "sha256": "523d0b39ba26a082e3e28e15b72b3ed1f4e5ca7e277b35ac18bf5ff6a6306683"
+    },
+    {
+      "path": "licenses/rmlui-containers.txt",
+      "size": 2607,
+      "sha256": "d863c46bf2d89839000a61993568663187e897c2d4c40b98bab432f413a2f487"
+    },
+    {
+      "path": "licenses/rmlui.txt",
+      "size": 1194,
+      "sha256": "02c6fa90f6a2c1cf69124014fbaaf524affc71ebf76dd4176321bc50a5b0746c"
+    },
+    {
+      "path": "licenses/roboto-condensed.txt",
+      "size": 4394,
+      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    },
+    {
+      "path": "licenses/sdl3.txt",
+      "size": 902,
+      "sha256": "f4c406cd23df8e2ea3e8bb1af62f15cb6b2439e4e5385828cf90301baea4d944"
+    },
+    {
+      "path": "licenses/sentry-native.txt",
+      "size": 18023,
+      "sha256": "fcc1ef721d3dcab3928e38ef1241171d252abc84bcf20ff71cf74241503d751b"
+    },
+    {
+      "path": "licenses/sha256.txt",
+      "size": 1129,
+      "sha256": "3cb905893269417d353b6ffde3f2c4a49b609f0d53a490cdb0c2558ca9575044"
+    },
+    {
+      "path": "licenses/simde.txt",
+      "size": 1097,
+      "sha256": "83e48417dd53d380432ca08c1aabc35af5a8b8d4cac037f066510d0bcda8f2c0"
+    },
+    {
+      "path": "licenses/smol-v.txt",
+      "size": 2718,
+      "sha256": "2cb9178a123aab8bf4995c9839e15ba5877aed6b1edb9330ef6696f2b95464e2"
+    },
+    {
+      "path": "licenses/spdlog.txt",
+      "size": 1348,
+      "sha256": "d8cfaae20761042ac00dff862a1a9f31a437cbe337ea9aa8c13285222b7086c5"
+    },
+    {
+      "path": "licenses/stb.txt",
+      "size": 2707,
+      "sha256": "a6b1e5507d987a462032cd54a70fd4e0eae534ac8d7b7573162d6f4612884c9c"
+    },
+    {
+      "path": "licenses/tinysha1.txt",
+      "size": 1099,
+      "sha256": "bbf370952e18bc7846f1485284cb2b838bd094255c85eb665b21fe24f036ccc3"
+    },
+    {
+      "path": "licenses/tomlplusplus.txt",
+      "size": 1094,
+      "sha256": "529bc3900a9571e49db285b0df432397e70b881cc3bf48de6667ae74ff4b06d8"
+    },
+    {
+      "path": "licenses/utfcpp.txt",
+      "size": 1361,
+      "sha256": "beb8e42e9d6b4284e03304d05a81a0755200a965fc8d0a5e0aea1e84cf805d6e"
+    },
+    {
+      "path": "licenses/volk.txt",
+      "size": 1085,
+      "sha256": "caa98f7f688da6705bfa5ee5927f1154dc0648fa84f5e0629c86d2c20a514ecb"
+    },
+    {
+      "path": "licenses/vulkan-headers.txt",
+      "size": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "licenses/vulkan-memory-allocator.txt",
+      "size": 1118,
+      "sha256": "e5fc8b0b0357a75d63649c8f2552576aaa6941c361a013710bb53afc64d3a8aa"
+    },
+    {
+      "path": "licenses/xenosrecomp.txt",
+      "size": 1089,
+      "sha256": "bcb33ae2cbc6c0f2818712d806112e774e684fce01ce80573f92adf80b7487f4"
+    },
+    {
+      "path": "licenses/xxhash.txt",
+      "size": 1389,
+      "sha256": "6ffedbc0f7878612d2b23589f1ff2ab15633e1df7963a5d9fc750ec5500c7e7a"
+    },
+    {
+      "path": "licenses/zstd.txt",
+      "size": 1549,
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+    },
+    {
+      "path": "broken_bond.exe",
+      "size": 99328512,
+      "sha256": "06fd7dce42adaf223893e8359585a5d7ea8f4e2baa22b52a46754c15cf40f018"
+    },
+    {
+      "path": "broken_bond.version",
+      "size": 12,
+      "sha256": "7decbc3739349b6e5985f17a375802e55824186d84a3b854bb6256e2828da98d"
+    },
+    {
+      "path": "crashpad_handler.exe",
+      "size": 1159680,
+      "sha256": "ac3d7880b5899087f73edc69477bceec047cc04c3f4bb59acc2c5c578c29f921"
+    },
+    {
+      "path": "crashpad_wer.dll",
+      "size": 15360,
+      "sha256": "31ec2d2118ba4a23341c694d305bca313ef3b2603443331d68fd4dcf39b8fc6a"
+    },
+    {
+      "path": "README.txt",
+      "size": 3501,
+      "sha256": "e0bd09613ab3185f1fd27d1009db004200b49476338a8007f35fb2334dfe3d34"
+    },
+    {
+      "path": "rexruntime.dll",
+      "size": 10153984,
+      "sha256": "c9bb34274c0da680469a29b9ae1142ecc573d7b77193dbfcf6674914e09d876b"
+    },
+    {
+      "path": "sentry.dll",
+      "size": 851968,
+      "sha256": "57227bef26af0dcb2d8fc4dab83cb2b8e507b390de1adf3ee28c83e69cf73a3d"
+    }
+  ]
+}

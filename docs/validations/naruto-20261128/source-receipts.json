@@ -1,0 +1,155 @@
+[
+  {
+    "key": "clash",
+    "path": "launcher/src/main.cpp",
+    "size": 3772,
+    "sha256": "eca341ab110cf394de5022747d1ef664044bcd893eb0a4b73ccef3728f04f638",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/main.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/project.cpp",
+    "size": 14804,
+    "sha256": "77b28714d23b1b435f1454df96ea7a89ae7f5fabac6f4c54b42d16f9321b9f0e",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/project.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/project_templates.cpp",
+    "size": 13912,
+    "sha256": "d5ef5e0ca39d3eb3322cedcb8c2080b259ff257e81f22f90b41f0e19ccc8b1c8",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/project_templates.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/tools.cpp",
+    "size": 16197,
+    "sha256": "d2b81117bdaacbde8e3855718dd5db62276f093fbf753545c5a8db2d74249328",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/tools.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/tools_package.cpp",
+    "size": 13752,
+    "sha256": "b6b02a95351bcd165a71c757c1185a43135ff8d09e2c8f5c61d288a7d9b862dd",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/tools_package.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/catalog.cpp",
+    "size": 12693,
+    "sha256": "e15e11822e4404cc1debdf84812b0afa56a488a341ffda672db383b2b0a56cbb",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/catalog.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "launcher/src/disc.cpp",
+    "size": 21376,
+    "sha256": "a9bfffff484842bd38d26d142301abb0eb648e4ff7624c8f2df7431b6f341b1e",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/launcher/src/disc.cpp"
+  },
+  {
+    "key": "clash",
+    "path": "tools/setup.sh",
+    "size": 3907,
+    "sha256": "c08e38af9ef4cb89401460219ee9c0edf9068dea67ab46d184da6e36be856ff5",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/tools/setup.sh"
+  },
+  {
+    "key": "clash",
+    "path": "docs/BUILDING.md",
+    "size": 8484,
+    "sha256": "6f8eb73e3bf8bc8f6fa848883f002e3ca40bec55c4f300d72d005353223b711c",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/docs/BUILDING.md"
+  },
+  {
+    "key": "clash",
+    "path": "docs/LAUNCHER.md",
+    "size": 16291,
+    "sha256": "34c30774fc86cb327ebbe81cd5d2d8a2a728a0112c823b1bb6e4fdd1379e5398",
+    "url": "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/6f112e0292ed6ac010852c73803b7f134c51e686/docs/LAUNCHER.md"
+  },
+  {
+    "key": "rise",
+    "path": "app/src/game_files.cpp",
+    "size": 12091,
+    "sha256": "16fb428983ceab69d0640876aff8bf04a52bda888ba65be4738a251276ddd875",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/app/src/game_files.cpp"
+  },
+  {
+    "key": "rise",
+    "path": "app/src/game_files_manifest.inc",
+    "size": 7723,
+    "sha256": "435b974e2de7a12c818b2ec1c551064fd19d64ce5d89f8c4fe12150d06d949f3",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/app/src/game_files_manifest.inc"
+  },
+  {
+    "key": "rise",
+    "path": "app/src/launch_arguments.h",
+    "size": 1746,
+    "sha256": "110b9cb64408c1f2ebbbc971b2a86ec10c324c47679ca3ea31448f86101a2763",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/app/src/launch_arguments.h"
+  },
+  {
+    "key": "rise",
+    "path": "app/src/menu/setup_gate.cpp",
+    "size": 1332,
+    "sha256": "e7d557a4d1f1b43ce609b7e09f41be402baaa75bf84e7e03009af7c9159f6411",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/app/src/menu/setup_gate.cpp"
+  },
+  {
+    "key": "rise",
+    "path": "docs/configuration.md",
+    "size": 21431,
+    "sha256": "121b8beb81d10462db8a970d3d890450c59aed7422f1a911b24f85080c127099",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/docs/configuration.md"
+  },
+  {
+    "key": "rise",
+    "path": "docs/build-and-run.md",
+    "size": 18281,
+    "sha256": "3d211a9ac6bef377e0a637708011077fe104760b436d0c03992bf991440a0401",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/naruto-rise-recomp/421bd5500059cf2d00f37276949d51db767f76b8/docs/build-and-run.md"
+  },
+  {
+    "key": "bond",
+    "path": "launcher/src/game_files.cpp",
+    "size": 2124,
+    "sha256": "b8c6daedbcd3f1c85e51377a94c41a93a9f86a61a11b8a6a8d23b29aa7011e4b",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/broken-bond-recomp/9ba129837be8066658e27ed9089b90fdff9b6c37/launcher/src/game_files.cpp"
+  },
+  {
+    "key": "bond",
+    "path": "src/launch_arguments.h",
+    "size": 3437,
+    "sha256": "ea866df030cf4915a782ec7b08f9e90fed3cab162b2fe005da225faff385c10c",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/broken-bond-recomp/9ba129837be8066658e27ed9089b90fdff9b6c37/src/launch_arguments.h"
+  },
+  {
+    "key": "bond",
+    "path": "src/menu/setup_gate.cpp",
+    "size": 1334,
+    "sha256": "dd112ad73189d4e005edcd73d7c6da0d5dd3013c99f375fc7a9056185840003d",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/broken-bond-recomp/9ba129837be8066658e27ed9089b90fdff9b6c37/src/menu/setup_gate.cpp"
+  },
+  {
+    "key": "bond",
+    "path": "docs/configuration.md",
+    "size": 12813,
+    "sha256": "d2acc30418042669c1cd822d4d2be0fc9c1c18ef4aa1f57c5153941c79bcd567",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/broken-bond-recomp/9ba129837be8066658e27ed9089b90fdff9b6c37/docs/configuration.md"
+  },
+  {
+    "key": "bond",
+    "path": "docs/build-and-run.md",
+    "size": 21057,
+    "sha256": "391cf0e79a2e8a8e47e74a22bb9d85340308b255bf8fdfb6b6f1574078d09cce",
+    "url": "https://raw.githubusercontent.com/jorjbarbosa/broken-bond-recomp/9ba129837be8066658e27ed9089b90fdff9b6c37/docs/build-and-run.md"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Masterllgod/naruto-storm-generations-port-nativo/56722ead9fcd1220b918c26852c64f55857cb796/README.md",
+    "commit": "56722ead9fcd1220b918c26852c64f55857cb796",
+    "size": 13385,
+    "sha256": "1323ecb76434a0842c72f61f4d4933b9c143d8b16d4cd9ee9fcf64d53089b45e"
+  }
+]

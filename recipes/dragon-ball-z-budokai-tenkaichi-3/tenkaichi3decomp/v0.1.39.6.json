@@ -1,0 +1,27 @@
+{
+  "schema_version": 9,
+  "project_id": "tenkaichi3decomp",
+  "tag": "v0.1.39.6",
+  "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6",
+  "operations": [],
+  "required_files": [
+    "Tenkaichi3Decomp/Tenkaichi3Decomp-setup.exe",
+    "Tenkaichi3Decomp/Tenkaichi3Decomp.exe",
+    "Tenkaichi3Decomp/Tenkaichi3Decomp.dat",
+    "Tenkaichi3Decomp/SDL3.dll",
+    "Tenkaichi3Decomp/README.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO original americana de Dragon Ball Z: Budokai Tenkaichi 3 para PS2 (SLUS-21678). O instalador oficial verifica o disco, extrai os dados e executa seu teste interno. Ao concluir, use Jogar. Nenhum jogo está incluído.",
+  "build_profile": "tenkaichi3decomp-0.1.39.6-official-installer",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "ISO original americana de Budokai Tenkaichi 3 para PS2, SLUS-21678."
+    }
+  ]
+}

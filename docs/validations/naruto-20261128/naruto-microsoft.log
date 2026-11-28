@@ -1,0 +1,3 @@
+PASS Naruto Microsoft default extraction retains the existing three-library contract
+PASS Naruto Naruto Microsoft payload includes all six pinned imported libraries and verified licenses
+PASS Naruto Naruto launch validation rejects altered Microsoft dot library
