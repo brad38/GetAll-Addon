@@ -10,6 +10,7 @@ on:
       - work/official-install-scope-20261127
       - work/getall-release-index
       - work/getall-catalog-additions-20261128
+      - work/getall-release-updates-20261128
   workflow_dispatch:
 
 permissions:

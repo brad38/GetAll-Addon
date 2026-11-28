@@ -52,21 +52,27 @@ As versões de SDK e protocolo são independentes: o addon v1.0.0 utiliza a API 
 
 ## Canal de desenvolvimento
 
-O pacote público mantém seu destino legado. A versão de prévia desta rodada
-é **1.5.79**, com **SDK mínimo 1.5.73**. Os documentos desta revisão registram
-o trabalho e os testes locais; os SHAs finais e a distribuição do pacote
-devem ser registrados após os commits correspondentes. O addon continua
-declarativo e não inclui binários de jogos nem toolchains.
+A próxima entrega preparada é **GetAll 1.5.81**, mantendo o ID
+`allfix.install.universal.preview` e o **SDK mínimo 1.5.73** das receitas.
+O botão de atualização no card do complemento requer o Desktop com
+**SDK 1.5.74**. Essa diferença não aumenta o requisito das receitas existentes.
 
-Para gerar a prévia com os dois commits verificados:
+O empacotador acrescenta a origem de atualização nas GitHub Releases ao
+manifesto, preservando o pacote declarativo com apenas dois JSONs e os commits
+imutáveis de receitas e catálogo. A versão 1.5.81 está em preparação; esta
+alteração **não publica uma release nem afirma que ela já esteja disponível**.
+
+Depois de verificar o novo commit GetAll, gere o arquivo com o nome esperado:
 
 ```text
-python scripts/package_preview.py <commit-getall> <commit-catalogo> 1.5.79 <saida.zip> --min-sdk 1.5.73
+python scripts/package_preview.py <commit-getall-final> f4fd64adc33f0ccf59a5a9b1b8444582699723bb 1.5.81 GetAll-Addon-1.5.81.zip --min-sdk 1.5.73
 ```
 
-A [revisão atual](docs/validations/catalog-additions-20261128/README.md) detalha
-os contratos e os limites dos testes. [PREVIEW-SDK170.md](docs/PREVIEW-SDK170.md)
-preserva as instruções e os pins daquela rodada histórica.
+O [contrato de atualização do complemento](docs/ADDON-RELEASE-UPDATES.md)
+documenta a tag, o asset e a identidade necessários para a descoberta pelo
+Desktop. A [rodada anterior de novos jogos](docs/validations/catalog-additions-20261128/README.md)
+preserva os contratos e os testes das 15 integrações entregues em 1.5.79.
+[PREVIEW-SDK170.md](docs/PREVIEW-SDK170.md) preserva aquela rodada histórica.
 
 Use commits publicados de `GetAll-Addon` e `AllFix-Repo` com SHAs completos. Valide o índice contra o mesmo catálogo antes de gerar o ZIP. A instalação do complemento não ativa o canal automaticamente. Ao ativá-lo em **Gerenciar**, a Loja usa os três documentos do SHA curado e identifica as receitas de desenvolvimento. Ao desativá-lo, volta a consultar a `main`. Para atualizar o complemento, aumente a versão e use novos SHAs. O índice pode exigir `min_sdk_version` por receita. O All-Fix mostra o requisito e bloqueia a receita quando o SDK é mais antigo.
 

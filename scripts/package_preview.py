@@ -13,6 +13,7 @@ VERSION = re.compile(r"(?:0|[1-9][0-9]{0,7})(?:\.(?:0|[1-9][0-9]{0,7})){2}")
 REPOSITORY = "brad38/GetAll-Addon"
 PREVIEW_ID = "allfix.install.universal.preview"
 CAPABILITY = "installation.recipe.remote"
+UPDATE_ASSET_NAME = "GetAll-Addon-{version}.zip"
 OFFICIAL_SCOPE_MIN_SDK = (1, 5, 70)
 
 
@@ -34,6 +35,10 @@ def package(root: Path, revision: str, catalog: str, version: str, output: Path,
         "version": version, "api_version": "1.0", "entrypoint": "responses.json",
         "capabilities": [CAPABILITY], "permissions": [], "priority": 0,
         "min_sdk_version": min_sdk,
+        "update": {
+            "repository": REPOSITORY, "asset_name": UPDATE_ASSET_NAME,
+            "include_prereleases": True,
+        },
     }
     responses = {"responses": [{"capability": CAPABILITY, "match": {}, "result": {
         "repository": REPOSITORY, "ref": revision.lower(), "index_path": "index.json",

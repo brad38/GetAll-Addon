@@ -1,5 +1,32 @@
 # Checkpoint do GetAll-Addon
 
+## Atualização do complemento / GetAll 1.5.81 — 28/11/2026
+
+O empacotador declara a origem GitHub Releases no campo opcional `update`
+do manifesto: `brad38/GetAll-Addon`, asset
+`GetAll-Addon-{version}.zip` e inclusão de prereleases. O ID permanece
+`allfix.install.universal.preview`. O pacote mantém apenas dois JSONs,
+os pins imutáveis e SDK mínimo **1.5.73**; o botão de atualização pertence
+ao Desktop com **SDK 1.5.74**.
+
+A próxima entrega é **1.5.81**, superior ao pacote local 1.5.80. O catálogo
+permanece em `f4fd64adc33f0ccf59a5a9b1b8444582699723bb`; o pin GetAll será
+o commit final desta alteração após verificação. Índice, receitas e jogos
+não foram alterados. O trigger de validação inclui
+`work/getall-release-updates-20261128`.
+
+Passaram os **8 testes de empacotamento** e os **8 testes de seleção de
+canal/CI**, executados no ambiente de validação existente. Foram conferidos
+metadados, identidade entre versões, pins, dois JSONs, reprodutibilidade,
+compatibilidade dos manifestos antigos e recusa de metadados inválidos.
+Logs locais em `evidence-r18/addon-updates-20261128/getall/`.
+O pacote final ainda não foi gerado; nenhuma release pública foi publicada,
+e nenhum `version.json` público foi alterado.
+
+Veja [o contrato e a reprodução](ADDON-RELEASE-UPDATES.md).
+
+---
+
 ## Quinze integrações novas / SDK 1.5.73 — 28/11/2026
 
 A rodada acrescenta seis projetos God of War PS2/PS3, duas edições PSP,
