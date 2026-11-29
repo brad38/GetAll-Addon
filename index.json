@@ -1550,7 +1550,7 @@
       "tag": "build-d7ca2c0",
       "schema_version": 5,
       "path": "recipes/super-mario-64/sm64ex/build-d7ca2c0.json",
-      "sha256": "119029a6223a585df320481c7a5c947af883d4e1c6a694a7d427558fb1bef38d",
+      "sha256": "2a4306fa23d76e3a1720de7eba881b0d6d905d96b9cff039545ef54fe307ff53",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true
@@ -1562,7 +1562,7 @@
       "tag": "build-48da5c4",
       "schema_version": 5,
       "path": "recipes/super-mario-64/render96ex/build-48da5c4.json",
-      "sha256": "a42fb7b94f9aeb316e4ab10bd6e5e30d4dd68738fa5341a9766971d058d555a0",
+      "sha256": "05363a9cd808361ad2ce9b1956597503b810e8963c8534a5d3cbd54a0c2681e5",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true
@@ -1574,7 +1574,7 @@
       "tag": "build-20e618b",
       "schema_version": 5,
       "path": "recipes/super-mario-64/sm64rt/build-20e618b.json",
-      "sha256": "92a254a2bf45e12c4004a1668755efc6edd0651c5ef4ff302315b204cd73147b",
+      "sha256": "4e90ddff3f5cc140ba0e6d843dcbf9146cc39c558597090b9e90d79df57cf267",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true
@@ -1622,7 +1622,7 @@
       "tag": "build-451e06b",
       "schema_version": 5,
       "path": "recipes/mario-strikers-charged/strikers-wiicompiled/build-451e06b.json",
-      "sha256": "af64b4cc65732aa5efec7a8461732248a363067dd54a284dbce4f08d5d0ae43e",
+      "sha256": "15f3dd2d9992b3c68ee5393b8b967227538ad6604a1d9da694a097d90601c8d1",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true
@@ -1646,7 +1646,7 @@
       "tag": "build-e173ce4",
       "schema_version": 5,
       "path": "recipes/mario-kart-double-dash/mkdd-recomp/build-e173ce4.json",
-      "sha256": "113a82e515fae56573570abb1c61694fb6ff2d886e7ae21baee5bd0b7f10493e",
+      "sha256": "f52d5dc709e0d93e4bbd5698509ec8eea2079668e7c5175bbbb8f63b00f35ebb",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true
@@ -1727,6 +1727,18 @@
       "has_inputs": false,
       "has_manual_steps": true,
       "min_sdk_version": "1.5.13"
+    },
+    {
+      "game_id": "dr-mario-64",
+      "project_id": "drmario64-recomp",
+      "repository": "AngheloAlf/drmario64_recomp",
+      "tag": "build-7892264",
+      "schema_version": 5,
+      "path": "recipes/dr-mario-64/drmario64-recomp/build-7892264.json",
+      "sha256": "e938074c50c45f8e60442998dd1b0be8dcc9e6ebb45a34850b0385692fed7e7e",
+      "status": "experimental",
+      "has_inputs": false,
+      "has_manual_steps": true
     }
   ]
 }
