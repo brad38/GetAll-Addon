@@ -38,7 +38,11 @@ continuam preservados; nenhum perfil aposentado foi reativado.
 As métricas de rodadas antigas abaixo são históricas. Não existe meta
 obrigatória de manter 148 IDs.
 
-## GetAll-Addon v1.0.0 — instalar e usar
+## Canal público — GetAll-Addon
+
+O índice desta branch foi preparado para o canal público, com 162 receitas (151 experimentais, uma validação histórica e 10 desativadas). O pacote declarativo público 1.5.81 mantém o ID `allfix.install.universal`, consulta `main` e requer SDK 1.5.73. Sua distribuição como release depende da validação e publicação do ZIP. O pacote legado v1.0.0 continua disponível e consulta o mesmo índice; receitas incompatíveis com o SDK são bloqueadas pelo Desktop. Não há promoção automática de receitas experimentais para validated.
+
+## GetAll-Addon v1.0.0 — pacote legado e instruções de uso
 
 **Download oficial:** [GetAll-Addon.zip (Release v1.0.0)](https://github.com/brad38/GetAll-Addon/releases/tag/v1.0.0)
 
@@ -76,7 +80,7 @@ preserva os contratos e os testes das 15 integrações entregues em 1.5.79.
 
 Use commits publicados de `GetAll-Addon` e `AllFix-Repo` com SHAs completos. Valide o índice contra o mesmo catálogo antes de gerar o ZIP. A instalação do complemento não ativa o canal automaticamente. Ao ativá-lo em **Gerenciar**, a Loja usa os três documentos do SHA curado e identifica as receitas de desenvolvimento. Ao desativá-lo, volta a consultar a `main`. Para atualizar o complemento, aumente a versão e use novos SHAs. O índice pode exigir `min_sdk_version` por receita. O All-Fix mostra o requisito e bloqueia a receita quando o SDK é mais antigo.
 
-Os commits de desenvolvimento usam `channel: "preview"`. Um índice destinado à produção usa `channel: "public"` ou omite o campo no formato legado. A origem pública rejeita um índice marcado como preview.
+Os commits de desenvolvimento usam `channel: "preview"`. O índice público usa `channel: "public"` (ou omite o campo no formato legado). A origem pública rejeita um índice marcado como preview.
 
 ## Adicionar uma nova receita
 
