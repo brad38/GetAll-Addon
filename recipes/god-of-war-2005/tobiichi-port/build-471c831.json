@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "tobiichi-port",
+  "tag": "build-471c831",
+  "source_url": "https://github.com/YYOzcan/Tobiichi-Port/commit/471c83180a8df575cff4abd3fae6c043b5096925",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO SCUS-97399. O instalador oficial Tobiichi extrai, recompila, prepara Qt, executa a otimização inicial e cria os atalhos. Requer Python 3 com pip; as ferramentas Microsoft usam o aceite de termos do All-Fix. Nenhum jogo está incluído.",
+  "build_profile": "gow-tobiichi-471c831-official",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "ISO original americana de God of War PS2, SCUS-97399."
+    }
+  ]
+}

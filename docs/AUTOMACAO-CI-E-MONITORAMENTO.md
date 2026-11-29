@@ -1,61 +1,111 @@
-# Automação de CI e Monitoramento Upstream — GetAll-Addon
+# CI e monitoramento de instalações oficiais
 
-Este documento descreve os dois workflows de automação configurados no repositório, seus scripts locais e as garantias de segurança adotadas.
+Esta rotina valida a elegibilidade, a fidelidade do procedimento e as evidências
+sem usar uma meta numérica de projetos. O relatório vigente é
+[INSTALLATION-COVERAGE.md](INSTALLATION-COVERAGE.md).
 
-## 1. Validação automática em Pull Requests (`validate-recipes.yml`)
+## Validação em PR, push e execução manual
 
-- **Arquivo do workflow:** `.github/workflows/validate-recipes.yml`
-- **Script:** `scripts/validate_recipes.py`
-- **Testes:** `tests/test_validate_recipes.py`
-- **Gatilhos:** `pull_request` para `main`, `push` na `main` e `workflow_dispatch`.
-- **Permissões no GitHub Actions:** `contents: read` (somente leitura).
+O workflow `.github/workflows/validate-recipes.yml` usa
+`scripts/validate_ci.py`, `scripts/validate_recipes.py` e
+`scripts/catalog_coverage.py`. Executa a suíte de `tests/` e preserva o relatório
+textual de cobertura como artifact por 14 dias. As permissões são somente de
+leitura. Os gatilhos incluem PR, execução manual e push em main e nas branches
+de desenvolvimento declaradas, incluindo `work/official-install-scope-20261127`.
 
-### O que é verificado
+O canal `preview` usa o catálogo fixado em
+`b816345f811547cc04f6150faf16548c26b7409b`, com `eligibility.json` e
+`excluded-projects.json` desse mesmo commit. O canal público/legado mantém a
+origem pública. Índice preview é recusado em push, execução manual ou PR com
+destino main, antes de executar os validadores.
 
-1. Codificação UTF-8 sem BOM e finais de linha `LF` estritos em `index.json` e em todas as receitas (`recipes/**/*.json`).
-2. Validação formal por **JSON Schema Draft 2020-12** (`jsonschema`) contra os contratos de `schemas/`:
-   - `remote-recipe-index-v1.schema.json`
-   - `installation-recipe-v1.schema.json` até `installation-recipe-v4.schema.json`
-3. Correspondência exata de **SHA-256** entre `index.json` e os bytes UTF-8 publicados de cada receita.
-4. Unicidade de `(project_id, tag)` e `path`, além da ausência de arquivos JSON órfãos em `recipes/`.
-5. Consistência de `schema_version`, `project_id`, `tag`, `source_url`, `has_inputs` e `has_manual_steps`.
-6. Segurança de caminhos do **SDK 1.2.0** (sem `..`, barras invertidas `\`, caminhos absolutos, espaços ou nomes reservados do Windows, com suporte ao `+` no interior de segmentos).
-7. Integridade semântica de `operations` (`copy`, `move`, `copy_input`, `import_input`, `import_input_set`), `inputs` e `first_run_files`.
-8. Conferência cruzada de `game_id`, `project_id` e `repository` com o catálogo oficial `brad38/AllFix-Repo`.
+A validação verifica UTF-8/LF, schemas, hashes das receitas, identidade, caminhos,
+operações, mídia e contratos fechados do SDK. Todo ID ativo do catálogo deve
+ter avaliação funcional concreta, procedimento oficial e revisão de
+proveniência. Uma receita de um projeto excluído só é aceita como histórico
+`disabled` com a identidade/repositório arquivados. Órfãos ativos falham.
+Receitas desativadas exigem motivo, data e referência. A política de integridade
+impede reativar os contratos retirados apenas apagando seus motivos.
 
-### Execução local
+O relatório separa upstream funcional, implementação da automação, teste
+sintético, instalação com mídia original, primeiro boot e gameplay. Evidência
+local exige arquivo e SHA-256; alegações positivas exigem tag e SHA-256 exatos
+da receita. Mudança de receita deixa a evidência anterior como histórica.
+Teste sintético e gameplay upstream não preenchem mídia/boot/gameplay GetAll.
+O status legado `validated` não se transforma sozinho em prova de execução.
 
 ```bash
-python scripts/validate_recipes.py --check-git-blobs --check-catalog
+python scripts/validate_ci.py
 python -m unittest discover -s tests -v
 ```
 
-## 2. Monitoramento diário (`upstream-watch.yml`)
+Para conferir o checkout local do catálogo revisado:
 
-- **Arquivo do workflow:** `.github/workflows/upstream-watch.yml`
-- **Script:** `scripts/upstream_watch.py`
-- **Testes:** `tests/test_upstream_watch.py`
-- **Gatilhos:** agendamento diário (`cron: "0 9 * * *"`, 09:00 UTC / 06:00 BRT) e execução manual (`workflow_dispatch`).
-- **Permissões no GitHub Actions:** `contents: write` e `pull-requests: write` (mínimo necessário para criar a branch `automation/upstream-watch` e abrir o Pull Request).
+```bash
+python scripts/validate_recipes.py --strict-lf --require-jsonschema --check-git-blobs --check-catalog ../catalog-scope/catalog.json
+python scripts/catalog_coverage.py --catalog ../catalog-scope/catalog.json --output catalog-coverage-report.json
+```
 
-### Como funciona
+## Monitoramento diário e descobertas
 
-1. Consulta `catalog.json` no repositório oficial `brad38/AllFix-Repo` e compara com a matriz auditada em `docs/AUDITORIA-CATALOGO-2026-11-22.md` e `docs/RODADA-B-2026-11-23.md`.
-2. Consulta a API oficial de Releases do GitHub para os repositórios mapeados (respeitando `GITHUB_TOKEN` sem expor credenciais e tratando projetos `D` já documentados com repositório 404).
-3. Quando encontra uma nova release estável:
-   - Baixa o `.zip` oficial Windows em pasta temporária (limite de 250 MiB), calcula seu **SHA-256 real** e lê **somente o diretório central do ZIP** (`zipfile.ZipFile.infolist()`), **nunca extraindo ou executando binários**.
-   - **Receitas `validated` ou com `inputs`/`operations`:** nunca são modificadas nem promovidas automaticamente; a nova release é registrada como pendência técnica no relatório para teste funcional manual.
-   - **Receitas `experimental` com `manual_steps` (`operations: []`, `inputs: []`):** apenas se todos os `required_files` e `launch_file` forem localizados no ZIP e passarem na gramática de caminhos do SDK 1.2.0, uma nova receita `experimental` é gerada em novo arquivo preservando todas as entradas anteriores em `index.json`.
-   - **Qualquer incompatibilidade (espaços no nome do executável, arquivo ausente, ausência de ZIP Windows):** nenhuma receita inválida é criada; o bloqueio técnico é registrado em `docs/MONITORAMENTO-UPSTREAM.md`.
-4. Antes de publicar qualquer commit, executa `validate_recipes.py` e toda a suíte `unittest`.
-5. Se não houver novidades acionáveis, ou se o mesmo `fingerprint` de novidades já constar em `docs/MONITORAMENTO-UPSTREAM.md` ou em um PR aberto da branch `automation/upstream-watch`, nenhuma alteração nem Pull Request duplicado é criado.
-6. Não executa merge automático: todos os PRs ficam aguardando revisão humana.
+O workflow `.github/workflows/upstream-watch.yml` usa
+`scripts/upstream_watch.py`. O agendamento existente é diário às 09:00 UTC;
+`workflow_dispatch` permite uma revisão manual. Não foi criada uma segunda
+rotina de agendamento. GitHub executa o agendamento da branch padrão; a nova
+prévia pode ser verificada por dispatch na sua branch até ser aprovada a
+integração posterior. Este trabalho não faz merge em main.
 
-### Permissão necessária no GitHub para criação automática de PRs
+A consulta lê o catálogo e seus registros do mesmo commit selecionado pelo
+canal. A matriz de 22/11 é usada apenas como histórico de tags, nunca como
+lista fixa de 119 projetos nem como critério de elegibilidade.
 
-Para que o GitHub Actions consiga abrir o Pull Request na execução diária, verifique no repositório `brad38/GetAll-Addon`:
+Projetos ativos elegíveis podem receber uma proposta de versão. Para geração
+automática, todas as receitas existentes desse projeto devem ser v3,
+experimentais, com etapas manuais explícitas e sem operações/inputs. Contratos
+estendidos, suspensões de integridade, versões disabled/draft e receitas
+homologadas exigem revisão. A rotina jamais reativa variantes retiradas ou
+promove automaticamente uma receita a validated.
 
-1. **Settings → Actions → General → Workflow permissions**.
-2. Marque **"Allow GitHub Actions to create and approve pull requests"** e salve.
+Candidatos sem evidência e projetos do registro de exclusões podem gerar notas
+de reavaliação quando aparece uma release nova. Esse caminho não baixa builds,
+não cria receita ativa, não muda classificação, não altera o catálogo e não
+substitui `added_at` pela data da pesquisa. Uma release sozinha não prova jogo
+funcional. A reentrada exige análise de gameplay e procedimento oficial.
 
-*(A permissão padrão de workflow do repositório pode permanecer restrita em leitura, pois o `upstream-watch.yml` declara explicitamente `contents: write` e `pull-requests: write` apenas no próprio workflow.)*
+O mesmo workflow usa `--discover-candidates` para consultar a busca de
+repositórios do GitHub em três consultas limitadas a 20 resultados cada, com
+atividade nos últimos 45 dias. Remove duplicatas e repositórios já no catálogo,
+no índice ou no arquivo de exclusões. O relatório lista esses achados como
+candidatos à revisão e registra consultas incompletas. A descoberta externa
+não baixa arquivos nem cria receitas ou PRs por si só; seus resultados ficam no
+artifact do workflow. A admissão requer verificação humana do jogo funcional,
+das fontes e do procedimento oficial.
+
+A inspeção de ZIP para uma proposta elegível usa pasta temporária, limite de
+250 MiB, SHA-256 calculado e leitura da lista de membros. Não extrai nem executa
+binários. O pacote temporário é descartado; o relatório mantém tamanho, hash,
+URLs e observações. As receitas e evidências antigas são preservadas.
+
+A branch de automação e a base da PR derivam da branch em que o workflow foi
+iniciado. Revisões diferentes usam branches separadas. A prévia nunca tem main
+como base. Atualizações na branch de automação usam push normal, sem force;
+validação e testes precedem a publicação da proposta. Fingerprints suprimem
+relatórios repetidos. Não existe merge automático.
+
+O workflow mantém `contents: write` e `pull-requests: write` para propostas.
+A criação de PR depende da permissão do repositório para o GitHub Actions.
+O código do workflow foi revisado; a existência dessa permissão e uma execução
+hospedada bem-sucedida precisam ser verificadas separadamente na integração.
+
+## Pacote da prévia
+
+[PREVIEW-SDK170.md](PREVIEW-SDK170.md) contém o comando com commits fixos para
+addon **1.5.75** e SDK **1.5.70**. O empacotador aceita somente SHAs completos,
+índice preview e versões canônicas `x.y.z`. Índices com a política
+`official_upstream_only` exigem no mínimo SDK 1.5.70. O padrão legado do
+empacotador não é suficiente para esta revisão.
+
+O ZIP contém apenas `addon.json` e `responses.json`. Não incorpora runtime,
+launcher, ROM, ISO, fonte do jogo ou ferramenta binária. O pacote universal
+público continua preservado; instalar a prévia não muda automaticamente a
+ativação do canal nem constitui uma release pública.

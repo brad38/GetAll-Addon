@@ -1,0 +1,307 @@
+{
+  "repository": "jorjbarbosa/naruto-rise-recomp",
+  "tag": "v0.4.2-beta",
+  "asset": {
+    "name": "naruto-rise-recomp-win-amd64.zip",
+    "size": 53428102,
+    "digest": "sha256:197f61e10f5a28a2b9c0fca6dfc73ab0dfdff4748c2971c423ccd4e1ee87dfaf",
+    "browser_download_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/download/v0.4.2-beta/naruto-rise-recomp-win-amd64.zip"
+  },
+  "files": [
+    {
+      "path": "defaults/narutorise.toml",
+      "size": 5452,
+      "sha256": "08571a1e671ec68d4e5f390d787d0238cd9217dbdf18ce60ea605050c0884608"
+    },
+    {
+      "path": "defaults/mods/pt-br/mod.toml",
+      "size": 122,
+      "sha256": "f6475e4e5ee65c0ef4f3c063e46d326a779b0832a37a417c4bae2c3d0440a205"
+    },
+    {
+      "path": "defaults/mods/pt-br/texts.json",
+      "size": 298610,
+      "sha256": "45c193bcac3a211230abae2c59e12746c92824b949bb5bae1458e77a4460cee0"
+    },
+    {
+      "path": "licenses/aes_128.txt",
+      "size": 1064,
+      "sha256": "756965be50afde53fe51d47da4fe180f82fdfaa5e72ed591d84d05df5bef4e3c"
+    },
+    {
+      "path": "licenses/cli11.txt",
+      "size": 1611,
+      "sha256": "551084a174f9cf71cb520c69f88271d4b2e8b61f5af2f5e18eab74397b0cac8a"
+    },
+    {
+      "path": "licenses/d3d12memoryallocator.txt",
+      "size": 3932,
+      "sha256": "c884430536226d76bf9d4a54b88584f7c26d3dbecb79dd215def4f0ebdcf4e57"
+    },
+    {
+      "path": "licenses/des.txt",
+      "size": 1081,
+      "sha256": "61445c2be57daec4b5a09a7e21ef05376406f2163c4a7c7b663c409664c17857"
+    },
+    {
+      "path": "licenses/directx-shader-compiler.txt",
+      "size": 3351,
+      "sha256": "49d19a136a77bc5802a366b94120caab58a0e4be587c3530cf3d57aa587aa528"
+    },
+    {
+      "path": "licenses/disruptorplus.txt",
+      "size": 1099,
+      "sha256": "3b1d371a512d69330e8cc371bc63aa0ed849209f3c2b6f1a75ab19efcc7ad8a3"
+    },
+    {
+      "path": "licenses/dxbc-checksum.txt",
+      "size": 3903,
+      "sha256": "38067b1c8f1c3454c8d438a095566f4ccaa08f592da9ddde894a24ac0f16551a"
+    },
+    {
+      "path": "licenses/ffmpeg.txt",
+      "size": 27028,
+      "sha256": "92a759ec0febde4750821736bbde642a3b835c0604fc81bee62f9e428f86981f"
+    },
+    {
+      "path": "licenses/fidelityfx.txt",
+      "size": 1136,
+      "sha256": "c93d509cd69d50698796c9c3274247352736ef122a3197ace2010f0978e21aa6"
+    },
+    {
+      "path": "licenses/fmt.txt",
+      "size": 1458,
+      "sha256": "25b5db04aa6070c12ac518b91cbd0a59725c050ecb091456e6ebc3d3eeb369cf"
+    },
+    {
+      "path": "licenses/freetype.txt",
+      "size": 6912,
+      "sha256": "308dca54b5aaa4a6ba0880621fe3bcf287956821aa948430263062a8333625c0"
+    },
+    {
+      "path": "licenses/imgui.txt",
+      "size": 1104,
+      "sha256": "55e058cc5899e6077a819ad1005d6d1f4528f65ae100795c9692f9fa6525a8ce"
+    },
+    {
+      "path": "licenses/libmspack.txt",
+      "size": 26934,
+      "sha256": "885a03f54b157961236f46843e79972abfcd6890b6cbb368bc7eca328ff95a12"
+    },
+    {
+      "path": "licenses/naruto-rise-recomp.txt",
+      "size": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "licenses/nlohmann-json.txt",
+      "size": 1096,
+      "sha256": "92044f194f6002ab3b14752bac836e757fafb1caaaf1e9a99791ebfae90085fa"
+    },
+    {
+      "path": "licenses/o1heap.txt",
+      "size": 1092,
+      "sha256": "5ce68de7ce0f15f934746a70ead3cf9999ed902443554648801e4230638c503a"
+    },
+    {
+      "path": "licenses/pe-image.txt",
+      "size": 208,
+      "sha256": "15fb3e7d86c23a60cf79585417ed9c93aaba9db702b1c0e53f57c2922693f6e4"
+    },
+    {
+      "path": "licenses/plume.txt",
+      "size": 1104,
+      "sha256": "1ab676d4bb9370ae9b8c00887289dc9bdf532af6d588a192836ab0ffa3a10aa8"
+    },
+    {
+      "path": "licenses/README.txt",
+      "size": 6885,
+      "sha256": "2abff271bc64399011d37e365b39ae84018882d7fb39b2178c45aee96419f8d7"
+    },
+    {
+      "path": "licenses/renderdoc.txt",
+      "size": 1330,
+      "sha256": "20d41faf7ddaf72e044fafd26ca3df51ac709eeeeeabd75f8feb5916b87474e1"
+    },
+    {
+      "path": "licenses/rexglue-sdk.txt",
+      "size": 1659,
+      "sha256": "8e065be1da2ff9a16b1f063d4636d8b67e6a654bb90583ea4332e66ac421bb18"
+    },
+    {
+      "path": "licenses/rijndael.txt",
+      "size": 1155,
+      "sha256": "523d0b39ba26a082e3e28e15b72b3ed1f4e5ca7e277b35ac18bf5ff6a6306683"
+    },
+    {
+      "path": "licenses/rmlui-containers.txt",
+      "size": 2607,
+      "sha256": "d863c46bf2d89839000a61993568663187e897c2d4c40b98bab432f413a2f487"
+    },
+    {
+      "path": "licenses/rmlui.txt",
+      "size": 1194,
+      "sha256": "02c6fa90f6a2c1cf69124014fbaaf524affc71ebf76dd4176321bc50a5b0746c"
+    },
+    {
+      "path": "licenses/roboto-condensed.txt",
+      "size": 4487,
+      "sha256": "7d96701533d059cfd4191a85ecfd159e262527abd737eae6d9fb533844c70410"
+    },
+    {
+      "path": "licenses/sdl3.txt",
+      "size": 902,
+      "sha256": "f4c406cd23df8e2ea3e8bb1af62f15cb6b2439e4e5385828cf90301baea4d944"
+    },
+    {
+      "path": "licenses/sha256.txt",
+      "size": 1129,
+      "sha256": "3cb905893269417d353b6ffde3f2c4a49b609f0d53a490cdb0c2558ca9575044"
+    },
+    {
+      "path": "licenses/simde.txt",
+      "size": 1097,
+      "sha256": "83e48417dd53d380432ca08c1aabc35af5a8b8d4cac037f066510d0bcda8f2c0"
+    },
+    {
+      "path": "licenses/smol-v.txt",
+      "size": 2718,
+      "sha256": "2cb9178a123aab8bf4995c9839e15ba5877aed6b1edb9330ef6696f2b95464e2"
+    },
+    {
+      "path": "licenses/spdlog.txt",
+      "size": 1348,
+      "sha256": "d8cfaae20761042ac00dff862a1a9f31a437cbe337ea9aa8c13285222b7086c5"
+    },
+    {
+      "path": "licenses/stb.txt",
+      "size": 2707,
+      "sha256": "a6b1e5507d987a462032cd54a70fd4e0eae534ac8d7b7573162d6f4612884c9c"
+    },
+    {
+      "path": "licenses/tinysha1.txt",
+      "size": 1099,
+      "sha256": "bbf370952e18bc7846f1485284cb2b838bd094255c85eb665b21fe24f036ccc3"
+    },
+    {
+      "path": "licenses/tomlplusplus.txt",
+      "size": 1094,
+      "sha256": "529bc3900a9571e49db285b0df432397e70b881cc3bf48de6667ae74ff4b06d8"
+    },
+    {
+      "path": "licenses/utfcpp.txt",
+      "size": 1361,
+      "sha256": "beb8e42e9d6b4284e03304d05a81a0755200a965fc8d0a5e0aea1e84cf805d6e"
+    },
+    {
+      "path": "licenses/volk.txt",
+      "size": 1085,
+      "sha256": "caa98f7f688da6705bfa5ee5927f1154dc0648fa84f5e0629c86d2c20a514ecb"
+    },
+    {
+      "path": "licenses/vulkan-headers.txt",
+      "size": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "licenses/vulkan-memory-allocator.txt",
+      "size": 1118,
+      "sha256": "e5fc8b0b0357a75d63649c8f2552576aaa6941c361a013710bb53afc64d3a8aa"
+    },
+    {
+      "path": "licenses/xenosrecomp.txt",
+      "size": 1110,
+      "sha256": "7fd801bac4a25e8d8bcdaa5a025f02ea245fd4c039b513ab4fc11cb5a0cfd3f7"
+    },
+    {
+      "path": "licenses/xxhash.txt",
+      "size": 1389,
+      "sha256": "6ffedbc0f7878612d2b23589f1ff2ab15633e1df7963a5d9fc750ec5500c7e7a"
+    },
+    {
+      "path": "licenses/zstd.txt",
+      "size": 1549,
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+    },
+    {
+      "path": "shader_cache/555307E5.rtv.d3d12.xpso",
+      "size": 257052,
+      "sha256": "605b36da9907e9e2452abb9d17ecba767a8b5145789ef11f371befc14c3672cf"
+    },
+    {
+      "path": "shader_cache/555307E5.xsh",
+      "size": 1034600,
+      "sha256": "e668e5940daf9ca0293d5a7f5a2f5817c6fe0104620c0ba8f47d9e051bc9a2b9"
+    },
+    {
+      "path": "amd_fidelityfx_dx12.dll",
+      "size": 5414912,
+      "sha256": "f5a80d16552a4ac01ff8e34a6c135e5bb4b1b1829fef5fc18fa8db2013c41454"
+    },
+    {
+      "path": "crashpad_handler.exe",
+      "size": 1158144,
+      "sha256": "b7556c907b6f7474ad8e4cf580c88e1aa00fdf8a88ba568717cf3ee353a6df9f"
+    },
+    {
+      "path": "crashpad_wer.dll",
+      "size": 15872,
+      "sha256": "4254b0c48cf7035cfcacc4fc5d7ba2b615bafde1e9118d722a58570341de0482"
+    },
+    {
+      "path": "narutorise_ai2c.dll",
+      "size": 16677888,
+      "sha256": "6f60799b90e769fb6f71b881546e8a83bcaf07cc0b8ef41eef671ec0f379f0fe"
+    },
+    {
+      "path": "narutorise_ai2c1.dll",
+      "size": 16847360,
+      "sha256": "08b840b4ee9f299ff625a187b7c3123f149093a7d0ca4a5fe297bbaab2edaeb2"
+    },
+    {
+      "path": "narutorise_ai2c2.dll",
+      "size": 17202176,
+      "sha256": "3023fc77b9c7b894f689ff60e43c9e3746d70eda9f88948208febdbba848d929"
+    },
+    {
+      "path": "narutorise_ai2c3.dll",
+      "size": 17144832,
+      "sha256": "5d6066798fc92b211c4b33fab685cfcd46f8ea2b7436d37575142fd73fe8f43c"
+    },
+    {
+      "path": "narutorise.exe",
+      "size": 56449536,
+      "sha256": "3c5bc1543a890c9289d1fa55b3c39fb02eaa7a5f47c677483859a2de9ea507a3"
+    },
+    {
+      "path": "narutorise.version",
+      "size": 12,
+      "sha256": "a69a76f3f6b80213c67acb54f34a2cf63da2372ca99cf6f74b6c5157bd819539"
+    },
+    {
+      "path": "README.txt",
+      "size": 2655,
+      "sha256": "dc3bf1600ffd3822440d4db2e8cf378c77aa13d28b3f09d265240d7b629a7f8f"
+    },
+    {
+      "path": "rexgpu-xenos.dll",
+      "size": 2776576,
+      "sha256": "8e6ed636ab53941dceec7c05f290b342960ced286e6ac7efc2318ab124081f3d"
+    },
+    {
+      "path": "rexruntime.dll",
+      "size": 10227712,
+      "sha256": "acfe1a90a35f58db6862d73079c6b172ca2f8dc50f8d6690621dd3c1d7771ec1"
+    },
+    {
+      "path": "sentry-notices.txt",
+      "size": 18023,
+      "sha256": "fcc1ef721d3dcab3928e38ef1241171d252abc84bcf20ff71cf74241503d751b"
+    },
+    {
+      "path": "sentry.dll",
+      "size": 851456,
+      "sha256": "2b2e604fe2cc9968ac7032a0d218c97f03f51ebeb0215976be8581d0c63adefb"
+    }
+  ]
+}

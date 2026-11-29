@@ -20,9 +20,10 @@ import sys
 import tempfile
 import urllib.error
 import urllib.request
+from urllib.parse import urlencode
 import zipfile
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -31,8 +32,9 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 import validate_recipes  # noqa: E402
+from catalog_scope import assessments, excluded_identities, is_eligible, load_scope  # noqa: E402
+from validate_ci import select_catalog  # noqa: E402
 
-CATALOG_URL = "https://raw.githubusercontent.com/brad38/AllFix-Repo/main/catalog.json"
 GITHUB_API_BASE = "https://api.github.com"
 MAX_ZIP_BYTES = 250 * 1024 * 1024  # 250 MiB cap for safe CI inspection
 HTTP_TIMEOUT = 25
@@ -143,6 +145,48 @@ def fetch_json(url: str, headers: dict[str, str] | None = None) -> tuple[Any, di
         resp_headers = {k.lower(): v for k, v in resp.headers.items()}
         data = json.loads(resp.read().decode("utf-8"))
         return data, resp_headers
+
+
+def discover_candidate_repositories(known_repositories, headers, *, fetcher=None):
+    """Find public GitHub leads for human review without inspecting or admitting them."""
+    fetcher = fetcher or fetch_json
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=45)).date().isoformat()
+    queries = ('recomp in:name', '"recompiled" in:name,description', 'topic:static-recompilation')
+    known = {repo.lower() for repo in known_repositories if repo}
+    candidates = {}
+    errors = []
+    for query in queries:
+        params = urlencode({
+            "q": f"{query} archived:false is:public pushed:>={cutoff}",
+            "sort": "updated", "order": "desc", "per_page": 20,
+        })
+        try:
+            data, _ = fetcher(f"{GITHUB_API_BASE}/search/repositories?{params}", headers)
+        except urllib.error.HTTPError as exc:
+            errors.append({"repository": "GitHub Search", "error": f"HTTP {exc.code}, query: {query}"})
+            if exc.code in (403, 429):
+                break
+            continue
+        except (OSError, ValueError) as exc:
+            errors.append({"repository": "GitHub Search", "error": f"{type(exc).__name__}, query: {query}"})
+            continue
+        if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+            errors.append({"repository": "GitHub Search", "error": f"Invalid response, query: {query}"})
+            continue
+        if data.get("incomplete_results"):
+            errors.append({"repository": "GitHub Search", "error": f"Incomplete results, query: {query}"})
+        for item in data["items"]:
+            if not isinstance(item, dict) or item.get("archived") or item.get("private") or item.get("fork"):
+                continue
+            repo = item.get("full_name")
+            if not isinstance(repo, str) or not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", repo):
+                continue
+            if repo.endswith(("/.", "/..")) or repo.lower() in known:
+                continue
+            candidates.setdefault(repo.lower(), {
+                "repository": repo, "url": f"https://github.com/{repo}", "status": "review_required"
+            })
+    return [candidates[key] for key in sorted(candidates)], errors
 
 
 def load_existing_report_fingerprint(repo_root: Path) -> str | None:
@@ -391,6 +435,29 @@ def sanitize_tag_filename(tag: str) -> str:
     return cleaned
 
 
+def read_store_release_index(catalog_source: str) -> dict[str, Any]:
+    """Reuse Store collection for matching public and explicit preview channels."""
+    prefix = "https://raw.githubusercontent.com/brad38/AllFix-Repo/"
+    if not catalog_source.startswith(prefix) or not catalog_source.endswith("/catalog.json"):
+        return {}
+    ref = catalog_source[len(prefix):-len("/catalog.json")]
+    if ref == "main":
+        url = prefix + "main/releases.json"
+        expected = None
+    elif re.fullmatch(r"[a-f0-9]{40}", ref):
+        url = prefix + f"main/release-previews/{ref}/releases.json"
+        expected = ref
+    else:
+        return {}
+    try:
+        value, _ = fetch_json(url)
+        if value.get("schema_version") == 1 and value.get("catalog_ref") == expected:
+            return value
+    except (OSError, ValueError, AttributeError):
+        pass  # Migration and excluded sources continue to use the authenticated monitor.
+    return {}
+
+
 def run_upstream_watch(
     repo_root: Path,
     *,
@@ -398,8 +465,12 @@ def run_upstream_watch(
     apply_updates: bool = False,
     inspect_assets: bool = False,
     catalog_data: dict[str, Any] | None = None,
+    eligibility_data: dict[str, Any] | None = None,
+    exclusions_data: dict[str, Any] | None = None,
+    catalog_source: str | None = None,
     releases_fetcher: Any = None,
     asset_inspector: Any = None,
+    discover_candidates: bool = False,
 ) -> dict[str, Any]:
     """Compare catalog and GitHub releases against current repository state."""
     index_path = repo_root / "index.json"
@@ -408,11 +479,36 @@ def run_upstream_watch(
     baseline = load_audit_baseline(repo_root)
 
     if catalog_data is None:
-        catalog_data, _ = fetch_json(CATALOG_URL)
+        catalog_source = catalog_source or select_catalog(index_data, os.environ)
+        catalog_data, loaded_eligibility, loaded_exclusions = load_scope(catalog_source)
+        eligibility_data = eligibility_data if eligibility_data is not None else loaded_eligibility
+        exclusions_data = exclusions_data if exclusions_data is not None else loaded_exclusions
+    decisions = assessments(eligibility_data)
+    excluded_records = assessments(exclusions_data)
+    exclusions = excluded_identities(exclusions_data)
+    policy_projects = set()
+    if index_data.get("execution_policy") == "official_upstream_only":
+        policy = json.loads((repo_root / "docs" / "official-install-policy.json").read_text(encoding="utf-8"))
+        policy_projects = {item["project_id"] for item in policy["blocked_recipes"]}
 
     headers = get_github_headers()
     if releases_fetcher is None:
+        store = read_store_release_index(str(catalog_source)) if catalog_source else {}
+        store_repos = store.get("repositories", {})
+        store_projects = store.get("projects", {})
+        matching_sources = {
+            project.get("source", {}).get("github_repository", "").lower()
+            for game in catalog_data.get("games", [])
+            for project in game.get("projects", [])
+            if project.get("source", {}).get("provider") == "github"
+            and project.get("source", {}).get("github_repository")
+            and store_projects.get(f"{game.get('id')}/{project.get('id')}") ==
+                project["source"]["github_repository"].lower()
+        }
         def releases_fetcher(repo: str) -> list[dict[str, Any]]:
+            row = store_repos.get(repo.lower(), {})
+            if repo.lower() in matching_sources and row.get("state") == "ok" and isinstance(row.get("releases"), list):
+                return row["releases"]
             url = f"{GITHUB_API_BASE}/repos/{repo}/releases?per_page=10"
             data, resp_headers = fetch_json(url, headers=headers)
             remaining = resp_headers.get("x-ratelimit-remaining")
@@ -443,6 +539,7 @@ def run_upstream_watch(
                 "provider": src.get("provider"),
                 "repository": src.get("github_repository"),
                 "url": src.get("url"),
+                "eligible": is_eligible(decisions.get(pid)),
             }
 
     # 1. Detect new projects in AllFix-Repo not in the 119-project baseline
@@ -473,9 +570,20 @@ def run_upstream_watch(
         if repo.startswith("gitlab:"):
             # GitHub release watcher does not query gitlab: repositories
             continue
-        repos_to_check.setdefault(repo, []).append(
-            {"kind": "indexed", "project_id": pid, "entries": entries}
-        )
+        pinfo = catalog_projects.get(pid)
+        if pid in excluded_records:
+            reason = "Excluded project: new releases require a fresh gameplay/provenance review before catalog admission"
+        elif not pinfo or not pinfo["eligible"]:
+            reason = "Candidate/unreviewed project: README, release or build alone cannot establish gameplay eligibility"
+        elif str(pinfo.get("repository") or "").lower() != repo.lower():
+            reason = "Catalog repository changed; official identity and procedure need explicit review"
+        else:
+            reason = None
+        repos_to_check.setdefault(repo, []).append({
+            "kind": "review_only" if reason else "indexed", "project_id": pid,
+            "entries": entries, "reason": reason,
+            "class": "EXCLUDED" if pid in excluded_records else "CANDIDATE",
+        })
 
     if scope in {"ab", "all"}:
         for pid, pinfo in catalog_projects.items():
@@ -487,19 +595,43 @@ def run_upstream_watch(
             if scope == "ab" and cls not in {"A", "B", "NEW"}:
                 continue
             repos_to_check.setdefault(pinfo["repository"], []).append(
-                {"kind": "catalog", "project_id": pid, "info": pinfo, "class": cls}
+                {"kind": "catalog" if pinfo["eligible"] else "review_only",
+                 "project_id": pid, "info": pinfo, "class": cls,
+                 "reason": "Candidate requires specific gameplay evidence and official installation review before admission"}
             )
     elif new_catalog_projects:
         for pinfo in new_catalog_projects:
             if pinfo.get("provider") == "github" and pinfo.get("repository"):
                 repos_to_check.setdefault(pinfo["repository"], []).append(
-                    {"kind": "catalog", "project_id": pinfo["project_id"], "info": pinfo, "class": "NEW"}
+                    {"kind": "catalog" if pinfo["eligible"] else "review_only",
+                     "project_id": pinfo["project_id"], "info": pinfo, "class": "NEW",
+                     "reason": "Candidate requires specific gameplay evidence and official installation review before admission"}
                 )
+
+    # Archived identities remain discoverable without ever becoming installable.
+    if scope == "all":
+        for pid, record in excluded_records.items():
+            if pid in indexed_by_project:
+                continue
+            src = record.get("project", {}).get("source", {})
+            repo = src.get("github_repository")
+            if src.get("provider") == "github" and repo:
+                repos_to_check.setdefault(repo, []).append({
+                    "kind": "review_only", "project_id": pid, "class": "EXCLUDED",
+                    "reason": "Excluded project: new releases require a fresh gameplay/provenance review before catalog admission",
+                })
 
     updated_recipes: list[dict[str, Any]] = []
     pending_reviews: list[dict[str, Any]] = []
     api_errors: list[dict[str, str]] = []
     checked_repos = 0
+    candidates = []
+    if discover_candidates:
+        known = [p["repository"] for p in catalog_projects.values()]
+        known.extend(exclusions.values())
+        known.extend(entry.get("repository") for entry in index_entries)
+        candidates, discovery_errors = discover_candidate_repositories(known, headers)
+        api_errors.extend(discovery_errors)
 
     for repo, targets in sorted(repos_to_check.items()):
         checked_repos += 1
@@ -519,10 +651,23 @@ def run_upstream_watch(
 
         for target in targets:
             pid = target["project_id"]
+            if target["kind"] == "review_only":
+                known = {e["tag"] for e in target.get("entries", [])} or baseline.known_tags.get(pid, set())
+                latest_rel = select_newer_catalog_release(releases, known, is_new_project=not known)
+                if latest_rel:
+                    pending_reviews.append({
+                        "project_id": pid, "class": target.get("class", "CANDIDATE"),
+                        "repository": repo, "current_tags": sorted(known),
+                        "latest_tag": latest_rel.get("tag_name"), "reason": target["reason"],
+                        "release_url": latest_rel.get("html_url", ""),
+                        "review_only": True, "eligible_for_automatic_update": False,
+                    })
+                continue
             if target["kind"] == "indexed":
                 entries = target["entries"]
                 current_tags = {e["tag"] for e in entries}
-                # Use the newest entry as base template
+                # Retain the existing template order for compatible manual recipes;
+                # eligibility below is checked across every version, not list order.
                 base_entry = entries[-1]
                 allow_pre = any(
                     any(tok in t.lower() for tok in ("alpha", "beta", "rc", "pre", "dev", "test"))
@@ -535,8 +680,41 @@ def run_upstream_watch(
                 if not latest_tag or latest_tag in current_tags:
                     continue
 
-                base_recipe_path = repo_root / base_entry["path"]
-                base_recipe = json.loads(base_recipe_path.read_text(encoding="utf-8"))
+                project_recipes = [
+                    json.loads((repo_root / entry["path"]).read_text(encoding="utf-8"))
+                    for entry in entries
+                ]
+                base_recipe = project_recipes[-1]
+
+                # The generated document below is a v3 manual-step recipe. Never
+                # downgrade a newer contract or reactivate a disabled/draft recipe.
+                # In particular, v8 Java launchers and v9 preparation/build profiles
+                # cannot be copied by checking ZIP filenames alone.
+                review_reason = None
+                if pid in policy_projects or any(e.get("disabled_reason") for e in entries):
+                    review_reason = "Source-integrity suspension requires a reviewed official replacement; an upstream release cannot reactivate it"
+                elif any(e.get("status") == "validated" for e in entries):
+                    review_reason = "Validated recipe requires functional verification with original media"
+                elif any(e.get("status") != "experimental" for e in entries):
+                    review_reason = "Disabled or draft recipe requires explicit review before a new version"
+                elif any(e.get("schema_version") != 3 for e in entries) or any(r.get("schema_version") != 3 for r in project_recipes):
+                    review_reason = "Recipe contract is not v3; preserve its launcher, prerequisites and preparation/build profiles through manual review"
+                elif any(r.get("inputs") or r.get("operations") for r in project_recipes):
+                    review_reason = "ROM/input operations require functional verification with original media"
+                elif any(not isinstance(r.get("manual_steps"), str) or not r["manual_steps"].strip() for r in project_recipes):
+                    review_reason = "Automatic updates require a v3 recipe with explicit manual steps"
+                if review_reason:
+                    pending_reviews.append(
+                        {
+                            "project_id": pid,
+                            "current_tags": sorted(current_tags),
+                            "latest_tag": latest_tag,
+                            "reason": review_reason,
+                            "release_url": latest_rel.get("html_url", ""),
+                        }
+                    )
+                    continue
+
                 zip_asset = select_windows_zip_asset(latest_rel.get("assets", []))
 
                 if not zip_asset:
@@ -571,32 +749,6 @@ def run_upstream_watch(
                             }
                         )
                         continue
-
-                # Policy: never auto-update validated or input-requiring recipes without human ROM verification;
-                # only stage experimental v3 manual-step recipes when ZIP layout & SDK paths pass 100%.
-                has_inputs = bool(base_recipe.get("inputs"))
-                has_ops = bool(base_recipe.get("operations"))
-                is_validated = any(e.get("status") == "validated" for e in entries)
-
-                if is_validated or has_inputs or has_ops:
-                    reason = (
-                        "Existing recipe uses validated status or ROM/input operations requiring functional verification with original media"
-                    )
-                    item: dict[str, Any] = {
-                        "project_id": pid,
-                        "current_tags": sorted(current_tags),
-                        "latest_tag": latest_tag,
-                        "asset": zip_asset["name"],
-                        "reason": reason,
-                        "release_url": latest_rel.get("html_url", ""),
-                    }
-                    if inspection:
-                        item["zip_sha256"] = inspection.sha256
-                        item["zip_size"] = inspection.size_bytes
-                        if inspection.invalid_sdk_paths:
-                            item["sdk_path_warnings"] = inspection.invalid_sdk_paths[:5]
-                    pending_reviews.append(item)
-                    continue
 
                 if not inspection:
                     pending_reviews.append(
@@ -788,7 +940,7 @@ def run_upstream_watch(
             "new_projects": [p["project_id"] for p in new_catalog_projects],
             "metadata": metadata_changes,
             "pending": [
-                (p["project_id"], p.get("latest_tag")) for p in pending_reviews
+                (p["project_id"], p.get("latest_tag"), p.get("reason")) for p in pending_reviews
             ],
         },
         sort_keys=True,
@@ -806,6 +958,10 @@ def run_upstream_watch(
         "scope": scope,
         "checked_repositories": checked_repos,
         "catalog_project_count": len(catalog_projects),
+        "reviewed_eligible_project_count": sum(p["eligible"] for p in catalog_projects.values()),
+        "excluded_project_count": len(excluded_records),
+        "catalog_mutations": False,
+        "eligibility_mutations": False,
         "indexed_recipe_count": len(index_entries),
         "has_actionable_changes": has_actionable_changes and not already_reported,
         "already_reported": already_reported,
@@ -814,6 +970,8 @@ def run_upstream_watch(
         "new_catalog_projects": new_catalog_projects,
         "metadata_changes": metadata_changes,
         "pending_reviews": pending_reviews,
+        "discovery_requested": discover_candidates,
+        "discovery_candidates": candidates,
         "api_errors": api_errors,
     }
 
@@ -850,6 +1008,14 @@ def render_markdown_report(result: dict[str, Any]) -> str:
                 f"| `{p['game_id']}` | `{p['project_id']}` | `{p.get('repository') or '—'}` | `{p.get('provider') or '—'}` |"
             )
         lines.append("")
+
+    if result.get("discovery_requested"):
+        lines.extend(["## Candidatos externos aguardando revisão", ""])
+        if result["discovery_candidates"]:
+            lines.extend(f"- [`{c['repository']}`]({c['url']})" for c in result["discovery_candidates"])
+        else:
+            lines.append("Nenhum candidato adicional nas consultas executadas.")
+        lines.extend(["", "A inclusão depende de procedência, instalação oficial e evidência específica de gameplay.", ""])
 
     if result["metadata_changes"]:
         lines.append("## Divergências de repositório com o catálogo")
@@ -923,13 +1089,23 @@ def main() -> int:
         default=None,
         help="Optional local catalog.json path for offline runs",
     )
+    parser.add_argument("--eligibility-file", type=Path, help="Eligibility registry from the same catalog revision")
+    parser.add_argument("--excluded-projects-file", type=Path, help="Preserved exclusions, monitored only for review")
+    parser.add_argument("--discover-candidates", action="store_true",
+                        help="Report external GitHub candidates for human review")
     parser.add_argument("--json-out", type=Path, default=None)
     parser.add_argument("--report-out", type=Path, default=None)
     args = parser.parse_args()
 
     catalog_data = None
+    eligibility_data = None
+    exclusions_data = None
     if args.catalog_file is not None:
-        catalog_data = json.loads(args.catalog_file.read_text(encoding="utf-8"))
+        catalog_data, eligibility_data, exclusions_data = load_scope(
+            args.catalog_file, eligibility_source=args.eligibility_file,
+            exclusions_source=args.excluded_projects_file)
+    elif args.eligibility_file or args.excluded_projects_file:
+        parser.error("Registry file overrides require --catalog-file to keep revisions aligned")
 
     result = run_upstream_watch(
         args.repo_root.resolve(),
@@ -937,6 +1113,9 @@ def main() -> int:
         apply_updates=args.apply_updates,
         inspect_assets=args.inspect_assets,
         catalog_data=catalog_data,
+        eligibility_data=eligibility_data,
+        exclusions_data=exclusions_data,
+        discover_candidates=args.discover_candidates,
     )
     report_md = render_markdown_report(result)
 

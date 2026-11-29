@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "project_id": "rygt-gt7",
+  "tag": "rygt-2026-11-23",
+  "source_url": "https://github.com/RyGT-Team/RyGT/releases/tag/rygt-2026-11-23",
+  "operations": [],
+  "required_files": [
+    "RyGT-ci-889c5a7e/RyGTLauncher.exe",
+    "RyGT-ci-889c5a7e/converter/ryty.exe",
+    "RyGT-ci-889c5a7e/README.txt",
+    "RyGT-ci-889c5a7e/BUILD_INFO.txt",
+    "RyGT-ci-889c5a7e/SHA256SUMS.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Use Retomar e selecione sua pasta original de Gran Turismo 7 PS4 CUSA24769 versão 01.00, os módulos e as fontes do seu próprio firmware PS4. O GetAll prepara o jogo automaticamente com as ferramentas privadas do projeto. Ao concluir, use Jogar e mantenha os originais selecionados no mesmo local. Nenhum jogo ou firmware está incluído.",
+  "build_profile": "rygt-2026-11-23-prepare",
+  "preparation_media": [
+    {
+      "id": "original-game",
+      "kind": "directory",
+      "extensions": [],
+      "version": "PS4 CUSA24769"
+    }
+  ]
+}

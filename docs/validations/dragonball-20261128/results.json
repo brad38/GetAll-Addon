@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "date": "2026-11-28",
+  "profile_tests": {
+    "policy": 0,
+    "tenkaichi-kit": 0,
+    "budokai3-kit": 0
+  },
+  "bt3_kit_and_absent_getall_fallback_exit": 0,
+  "official_afs_exit": 0,
+  "git_step_exits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "git_submodules_verified": 30,
+  "owned_git_metadata_removed": true,
+  "original_media_used": false,
+  "game_built": false,
+  "game_started": false,
+  "gameplay_verified": false,
+  "all_passed": true
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "CMakeLists.txt",
+    "size": 1032,
+    "sha256": "22344b6acca0d8f6bcfca09c73df257c0d465741e2b50fc14538f74325558397"
+  },
+  {
+    "path": "recomp/hle.txt",
+    "size": 135,
+    "sha256": "529851879d2c53ea6e0f9d60e6d1fef037ff83feaa036f5185817bec415bd3af"
+  },
+  {
+    "path": "recomp/idle.txt",
+    "size": 321,
+    "sha256": "6bdf35c6b15f60ce8f368b6dcb0e1fc1607107d7a323fc098b30a37579318129"
+  },
+  {
+    "path": "recomp/names.txt",
+    "size": 73,
+    "sha256": "2aa3ddd57232948bc2d2d02a16c2b947c8aeb5b90291dd7257305ffa5af98eec"
+  },
+  {
+    "path": "recomp/patches.txt",
+    "size": 55,
+    "sha256": "0a952a30a5f849d2d9be1e2fde8773c5caac45bd52c71cdedba38f10c383d37b"
+  },
+  {
+    "path": "recomp/special_calls.txt",
+    "size": 282,
+    "sha256": "8c1f1ca5a7bd1e746a8bc2d09f95d970324a52b9068e06b5b7786a4a1b310086"
+  }
+]

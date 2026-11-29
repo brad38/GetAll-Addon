@@ -1,0 +1,17 @@
+{
+  "schema_version": 5,
+  "project_id": "crash-team-racing-turbocharged",
+  "tag": "build-07d0c49",
+  "source_url": "https://github.com/CameronRedmore/Crash-Team-Racing-Turbocharged/commit/07d0c49f01d62dcb9887b455be27ce65728ee893",
+  "operations": [],
+  "required_files": [
+    "Crash Team Racing - Turbocharged.exe",
+    "assets/dualshock.png",
+    "assets/fonts/LuckiestGuy-Regular.ttf",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "inputs": [],
+  "launch_file": "Crash Team Racing - Turbocharged.exe",
+  "manual_steps": "O AllFix baixa e verifica as fontes oficiais fixadas, prepara LLVM-MinGW, CMake e Ninja privados e compila o executável Windows x86. Depois, selecione seu BIN original NTSC-U de Crash Team Racing (MODE2/2352); o validador nativo confirma a mídia antes de concluir a instalação e habilitar Jogar."
+}

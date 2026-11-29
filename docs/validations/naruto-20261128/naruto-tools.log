@@ -1,0 +1,8 @@
+PASS Naruto Clash CLI proof uses the pinned official launcher
+PASS Naruto Clash private tool works: cmake/bin/cmake.exe
+PASS Naruto Clash private tool works: ninja/ninja.exe
+PASS Naruto Clash private tool works: mingw64/bin/g++.exe
+PASS Naruto Clash private tool works: python/python.exe
+PASS Naruto Clash private tool works: dtk/dtk.exe
+PASS Naruto Clash official launcher creates the six pinned project files without a game or window
+PASS Naruto Clash refuses an unverified toolchain before extraction

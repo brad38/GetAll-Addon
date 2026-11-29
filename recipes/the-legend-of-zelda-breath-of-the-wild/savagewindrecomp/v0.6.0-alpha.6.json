@@ -1,0 +1,18 @@
+{
+  "schema_version": 5,
+  "project_id": "savagewindrecomp",
+  "tag": "v0.6.0-alpha.6",
+  "source_url": "https://github.com/revivedx/savagewindrecomp/releases/tag/v0.6.0-alpha.6",
+  "operations": [],
+  "required_files": [
+    "Savage Wind/savagewind.exe",
+    "Savage Wind/Savage Wind Configuration.exe",
+    "Savage Wind/SDL3.dll",
+    "Savage Wind/libshaderc_shared.dll",
+    "Savage Wind/recomplauncher.json",
+    "Savage Wind/zig/zig.exe"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua pasta original de Breath of the Wild para Nintendo Switch, versão 1.9.0, com ExeFS e RomFS completos. O All-Fix prepara uma cópia privada dos dados e recompila o jogo automaticamente. Ao concluir, use Jogar.",
+  "launch_file": "Savage Wind/savagewind.exe"
+}

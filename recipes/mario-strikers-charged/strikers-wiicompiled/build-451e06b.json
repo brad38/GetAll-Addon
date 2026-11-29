@@ -1,0 +1,13 @@
+{
+  "schema_version": 5,
+  "project_id": "strikers-wiicompiled",
+  "tag": "build-451e06b",
+  "source_url": "https://github.com/BlackAndBlue95/Strikers-WiiCompiled/commit/451e06bafe060da8d4110d0df7546e5ec64b6b3a",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua midia original de Mario Strikers Charged Wii USA Rev 1 (ISO, WBFS, RVZ ou pasta extraida). O motor confere DOL/FST e todos os recursos, prepara o SDK .NET privado, traduz, compila e configura a instalacao portatil. Nenhum jogo e distribuido."
+}

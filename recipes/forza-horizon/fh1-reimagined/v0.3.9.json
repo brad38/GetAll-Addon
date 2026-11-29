@@ -1,0 +1,29 @@
+{
+  "schema_version": 9,
+  "project_id": "fh1-reimagined",
+  "tag": "v0.3.9",
+  "source_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.3.9",
+  "operations": [],
+  "required_files": [
+    "forza-launcher.exe",
+    "README.txt",
+    "windows-build-manifest.json",
+    "project/forza-recomp/CMakeLists.txt",
+    "project/forza-recomp/forza_manifest.toml",
+    "licenses/ForzaHorizon1-ReImagined.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua mídia original de Forza Horizon para Xbox 360. O launcher oficial importa a mídia e compila o jogo com fontes e SDK oficiais. O download das ferramentas Microsoft exige aceite explícito dos termos. A atualização TU4 é opcional.",
+  "build_profile": "fh1-0.3.9-official-prepare",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso",
+        ".god"
+      ],
+      "version": "Xbox 360 original; Games on Demand ou pasta extraída"
+    }
+  ]
+}

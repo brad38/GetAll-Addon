@@ -1,0 +1,15 @@
+{
+  "name": "psp-contracts-corrected",
+  "started_utc": "2026-11-28T21:22:50.104141+00:00",
+  "exit_code": 0,
+  "command": [
+    "dotnet",
+    "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\harness\\AddonInfrastructure.dll",
+    "--gow-psp-contracts",
+    "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\gow-psp\\GoW_PSP_Launcher-v1.6.0.zip",
+    "C:\\Users\\bradg\\Downloads\\GetAll-R18\\getall-new-games-20261128"
+  ],
+  "log": "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\psp-contracts-corrected.log",
+  "pass_lines": 41,
+  "assertions_passed": 40
+}

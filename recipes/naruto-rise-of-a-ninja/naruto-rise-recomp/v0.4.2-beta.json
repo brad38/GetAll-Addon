@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "project_id": "naruto-rise-recomp",
+  "tag": "v0.4.2-beta",
+  "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
+  "operations": [],
+  "required_files": [
+    "narutorise.exe",
+    "defaults/narutorise.toml",
+    "README.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou pasta original completa de Naruto: Rise of a Ninja para Xbox 360. O All-Fix confere todos os arquivos pelo manifesto oficial e prepara o runtime portátil; configurações, saves e DLC permanecem no menu oficial.",
+  "build_profile": "naruto-rise-0.4.2-xbox-import",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Naruto: Rise of a Ninja para Xbox 360, disco USA/Europe US-2021: ISO ou pasta original completa."
+    }
+  ]
+}

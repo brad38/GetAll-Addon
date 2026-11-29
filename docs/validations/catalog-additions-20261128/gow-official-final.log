@@ -1,0 +1,31 @@
+GOW_CATALOG_POLICY_PASS
+GOW_CATALOG_OFFICIAL_PASS gow-native-pc-vnnc1
+[Store installation 79de1d9c-b8eb-451b-a7ca-af6dd7232227] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+[Store installation 39942539-0354-49cf-a802-3a0813facc0e] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+GOW_CATALOG_OFFICIAL_PASS tobiichi-port
+[Store installation c717f175-dfa1-4f92-a88a-1744feee1a07] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+[Store installation 7240aaec-eb81-4485-8c49-a0f0d3891037] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+GOW_CATALOG_OFFICIAL_PASS god-of-war-pc-otavix
+[Store installation 3e26f18b-9200-44ff-95e1-ecddddf87641] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+[Store installation 5da575af-a0d1-4315-bfb1-119b96805d5f] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+GOW_CATALOG_OFFICIAL_PASS gow-ascension-pc-otavix
+GOW_CATALOG_OFFICIAL_PASS gow-ascension-recomp
+[Store installation 24c0e8d7-962a-4b23-8faf-9ee1a9834bed] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+[Store installation 91664d54-f617-4a84-9340-123ee0d87e50] System.IO.InvalidDataException: O pacote nao corresponde ao perfil de preparacao aprovado.
+   at AllFix.Desktop.Services.PreparedToolProfile.ValidateReceipt(StoreDownloadReceipt receipt, String actualHash) in <WORKSPACE>\desktop-new-games-20261128\Services\PreparedToolProfiles.cs:line 24
+   at AllFix.Desktop.Services.GameInstallationService.Run(StoreDownloadReceipt receipt, String root, Boolean reinstall, Action`1 progress, CancellationToken token, Boolean createRoot) in <WORKSPACE>\desktop-new-games-20261128\Services\GameInstallationService.cs:line 153
+GOW_CATALOG_OFFICIAL_PASS gow2hd-windows

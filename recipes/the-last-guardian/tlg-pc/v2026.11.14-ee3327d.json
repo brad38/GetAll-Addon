@@ -1,0 +1,16 @@
+{
+  "schema_version": 5,
+  "project_id": "tlg-pc",
+  "tag": "v2026.11.14-ee3327d",
+  "source_url": "https://github.com/HayatoG/tlg_pc/releases/tag/v2026.11.14-ee3327d",
+  "operations": [],
+  "required_files": [
+    "tlg-windows-x86_64/The Last Guardian.exe",
+    "tlg-windows-x86_64/README-player.md",
+    "tlg-windows-x86_64/out/tlg-probe.exe",
+    "tlg-windows-x86_64/out/tlg-gpu-capabilities.exe"
+  ],
+  "inputs": [],
+  "manual_steps": "No SDK 1.5.52 ou superior, selecione a pasta original PS4 CUSA03627 (EUA) ou CUSA03745 (Europa) com atualização 01.03 aplicada. Mantenha a pasta no mesmo local para jogar. Firmware de áudio é opcional e deve vir do próprio console.",
+  "launch_file": "tlg-windows-x86_64/The Last Guardian.exe"
+}

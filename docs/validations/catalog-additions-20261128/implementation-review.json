@@ -1,0 +1,1118 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28",
+  "captured_at_utc": "2026-11-28T21:34:10.638429+00:00",
+  "sdk_version": "1.5.73",
+  "addon_version": "1.5.79",
+  "scope": "Fifteen new official installation integrations; source review and attributable synthetic/component results only.",
+  "repositories": {
+    "desktop": {
+      "base_commit": "b4c90a0d896d859bde19d8fbdf3b4a562f7891a4",
+      "snapshot": "reviewed working-tree bytes; source files may be uncommitted"
+    },
+    "getall": {
+      "base_commit": "3c5c2121a8220f0b6c6a4db295e6fd7e90d4fcd9",
+      "snapshot": "reviewed working-tree recipe bytes; final commit not recorded as complete"
+    },
+    "catalog": {
+      "commit": "f4fd64adc33f0ccf59a5a9b1b8444582699723bb",
+      "ci_url": "https://github.com/brad38/AllFix-Repo/actions/runs/46191841964",
+      "ci_result": "success",
+      "raw_documents_verified_by_root": 6
+    }
+  },
+  "index_sha256": "18c2ab8b4565099bd43cba66a40d35f8b3201aaff3596ad03e86a48dcb7972e9",
+  "previous_ledger_sha256": "ed4e53b0370049e3e35142a4a1b0d07a8427bd1e2ac461e5efb3d388b53762e6",
+  "archived_coverage_sha256": "26df49c91d328931646b64a6ef9e8e54b79cf09457819c493bd836233a657d02",
+  "previous_project_records_preserved": 137,
+  "new_project_records": 15,
+  "source_files": [
+    {
+      "repository": "Allfix",
+      "path": "AddonSdk/AllFix.Addons.Sdk.csproj",
+      "sha256": "9868520e2444942ecabee089cb245c71a21281dd3655d2145fc78f35677f4f96",
+      "bytes": 211
+    },
+    {
+      "repository": "Allfix",
+      "path": "AddonSdk/Contracts.cs",
+      "sha256": "722e13b81f59b1083e40ab708850fb40c8cd63ac249f4a58585feb707c8973bd",
+      "bytes": 4409
+    },
+    {
+      "repository": "Allfix",
+      "path": "MainWindow.StoreGameInstallation.cs",
+      "sha256": "7382f5daaf1ba91edfa9154072c4d96e7ecaf7d74398ba92d4bf7e8d0da31e06",
+      "bytes": 58506
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationBt3Import.cs",
+      "sha256": "676625260a9563b92d1554a97699694bf71ea858265f8ea2e3e7240a6db23bc7",
+      "bytes": 10196
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationBt3Official.cs",
+      "sha256": "bc655bfbb1bf04318e96736ddd991fc3b86dc8d0a3eeedf720592e95845d5740",
+      "bytes": 18563
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationBudokai3Official.cs",
+      "sha256": "f6c92cd990a0a467d4bf89e52ce9112c8f8e7f6c772932f31c0a27359dfe5c83",
+      "bytes": 10789
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationDkbBuild.cs",
+      "sha256": "d651bae7fdc91b5256a4a63129eef83ad4efe80a7cfece47a4b8315f7cea70b5",
+      "bytes": 25113
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationDragonBallLaunch.cs",
+      "sha256": "dadf7c9b3b9a6212ddf73e3293f81a2994aacb0689ef6bbd8e3d3bdb209be461",
+      "bytes": 5378
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationDragonBallProfiles.cs",
+      "sha256": "f5ce278756fd51dd7ac74effc9e3bfec139e0fdf29c387e633ca0a865c24c9d7",
+      "bytes": 5343
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationGowCatalogBuild.cs",
+      "sha256": "83750ca5b473de62f72bf9d64097c195609182fff19b53db72601be633039abd",
+      "bytes": 19267
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationGowCatalogLaunch.cs",
+      "sha256": "969af1b512477c32da16d7a9d8edcf479485dc62565006a9b34321a42ca1863e",
+      "bytes": 17555
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationGowCatalogMedia.cs",
+      "sha256": "61a12c934cb195d99db05ed3ac9bfd9b91b8fe5dd201ea411e0e5ad72b1f4da3",
+      "bytes": 8471
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationGowCatalogProfiles.cs",
+      "sha256": "0f65b728578ce3c0d1b734ad8b0a607d18c0549a862fc524e2fa388cb3459233",
+      "bytes": 9766
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationGowPsp.cs",
+      "sha256": "8c7cd10a5910519673f5353162dd6606f46039f8e09faed3c346e5f7731d3d8e",
+      "bytes": 16978
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationMarioNativeMsvc.cs",
+      "sha256": "1884cfa0c00eae58f4883ecd5bbdaea6de444cd6bb66b95069b241201bc4027c",
+      "bytes": 9451
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationNaruto.cs",
+      "sha256": "109a0dac4fcc5f3bbe22c31d59cadf218943045cee6cfbb57523db50c3e28ca0",
+      "bytes": 12893
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationNarutoClash.cs",
+      "sha256": "484757319844ea5d39325f442d19543743951d393bf591b5964061e98904a920",
+      "bytes": 13990
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationNarutoInventory.cs",
+      "sha256": "8c7c904f0e17247883dd6f23d8a4e2b147cd25f1e785df7e9e66bbaa97ffec1f",
+      "bytes": 19704
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationNarutoXbox.cs",
+      "sha256": "8fb4d5368df51ddfea84868cc436aa66b52c4dd874a9b3f3bdeb32a8dabf044f",
+      "bytes": 9842
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationOfficialSourceKit.cs",
+      "sha256": "b49da7f379fddbb0353e2c4a06c0cc427b82fab1c05a8ecad252c37057b5221c",
+      "bytes": 7171
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationPreparationResume.cs",
+      "sha256": "6dde982bc48f184c369db531cfd91ded28e50e5d132f3f307c2ebebe71f6ab01",
+      "bytes": 35885
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationRecovery.cs",
+      "sha256": "b6426c182ff2aa60834c983c43f77e8b0c16b2107bda8b1c0547aa18618b0844",
+      "bytes": 7363
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationService.cs",
+      "sha256": "c1d8e9fc2092748811d6a1695ee08594bb4e6df94458f7106afaa0c1d1639d22",
+      "bytes": 95244
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/GameInstallationTenkaichiOfficial.cs",
+      "sha256": "c5f83a51bc347f3979aa478780f1c4c5bae3c75d52d0964c827bfd8bb31dad1e",
+      "bytes": 8086
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/PreparedToolProfiles.cs",
+      "sha256": "c4aaaad348e45bffc7704b4a0fc2a7d8a0cb7e8685a4b61d142df603c1cdde7c",
+      "bytes": 35761
+    },
+    {
+      "repository": "Allfix",
+      "path": "Services/StoreTrustedExtraBuilds.cs",
+      "sha256": "0207a8c00f4481c9c4073ee3bccd66c72fb34cf9117995fbafe34a420e45f6e5",
+      "bytes": 20941
+    },
+    {
+      "repository": "Allfix",
+      "path": "Tests/AddonInfrastructure/DragonBallIntegration.cs",
+      "sha256": "eb08f6d4a268b15f2e83d73c06aaeb37b73aefd63b8599ef4658388a6cd043cd",
+      "bytes": 17338
+    },
+    {
+      "repository": "Allfix",
+      "path": "Tests/AddonInfrastructure/GowCatalogIntegration.cs",
+      "sha256": "d0ab3f7ca8110d4bc3d1c035a759afac869f6e1096225c9e10f7376b4aa7ae7b",
+      "bytes": 19373
+    },
+    {
+      "repository": "Allfix",
+      "path": "Tests/AddonInfrastructure/GowPspIntegration.cs",
+      "sha256": "a9ef07bf0e5898b7269caa14fc81fe33013e0d12607ae9bb277f40b22e4aba0a",
+      "bytes": 10042
+    },
+    {
+      "repository": "Allfix",
+      "path": "Tests/AddonInfrastructure/NarutoIntegration.cs",
+      "sha256": "3fed224ca22f5e958b29c225bba5c258640d45c140b05264f55efcfd42b94917",
+      "bytes": 17705
+    }
+  ],
+  "projects": [
+    {
+      "game_id": "dragon-ball-z-budokai-3-hd",
+      "project_id": "dbz-budokai-3-hd-collection",
+      "family": "dragonball",
+      "repository": "novapowers0/DBZ-Budokai-3-HD-Collection",
+      "tag": "v1.5.7.1",
+      "recipe_path": "recipes/dragon-ball-z-budokai-3-hd/dbz-budokai-3-hd-collection/v1.5.7.1.json",
+      "recipe_sha256": "b37412d1154d648e4ea464f6c2bab483bf3561057cdd7c6ce90d0892730425aa",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "budokai3hd-1.5.7.1-original-import",
+      "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1",
+      "implementation_sources": [
+        "Services/GameInstallationBt3Import.cs",
+        "Services/GameInstallationBt3Official.cs",
+        "Services/GameInstallationBudokai3Official.cs",
+        "Services/GameInstallationDragonBallLaunch.cs",
+        "Services/GameInstallationDragonBallProfiles.cs",
+        "Services/GameInstallationTenkaichiOfficial.cs",
+        "Tests/AddonInfrastructure/DragonBallIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/dragonball-20261128/budokai3-kit.log",
+          "sha256": "1f62ef629fa7ffc61ca4057c1fd283293cab2179dbd3ef8fcb1dff2d0fceafe3",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for dbz-budokai-3-hd-collection. BT3 additionally checks absent-recipe fallback."
+        },
+        {
+          "path": "docs/validations/dragonball-20261128/results.json",
+          "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "project_id": "bt3-recomp",
+      "family": "dragonball",
+      "repository": "z3xox/BT3-Recomp",
+      "tag": "build-e22a34b",
+      "recipe_path": "recipes/dragon-ball-z-budokai-tenkaichi-3/bt3-recomp/build-e22a34b.json",
+      "recipe_sha256": "424d57a00c9d8bb7d376caf69b26e5d880608c3a02a3fa0abf1ac0dbad2ad5ab",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "bt3-recomp-e22a34b-official-build",
+      "source_url": "https://github.com/z3xox/BT3-Recomp/commit/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc",
+      "implementation_sources": [
+        "Services/GameInstallationBt3Import.cs",
+        "Services/GameInstallationBt3Official.cs",
+        "Services/GameInstallationBudokai3Official.cs",
+        "Services/GameInstallationDragonBallLaunch.cs",
+        "Services/GameInstallationDragonBallProfiles.cs",
+        "Services/GameInstallationTenkaichiOfficial.cs",
+        "Tests/AddonInfrastructure/DragonBallIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/dragonball-20261128/bt3-kit.log",
+          "sha256": "d295326d997110da915724e13e491487c5d151eab4f2ac1baecd8aa06621ea56",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for bt3-recomp. BT3 additionally checks absent-recipe fallback."
+        },
+        {
+          "path": "docs/validations/dragonball-20261128/results.json",
+          "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+        },
+        {
+          "path": "docs/validations/dragonball-20261128/official-afs.log",
+          "sha256": "705ccf79b75f6a499a0e1108d2321675a379fd10fa59ce80b2fd809a3c8a1314",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Unchanged upstream AFS converter compiled and processed authored fixtures; byte/index checks and cancellation passed. This is a tool test, not a retail-game build."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "project_id": "tenkaichi3decomp",
+      "family": "dragonball",
+      "repository": "z3xox/Tenkaichi3Decomp",
+      "tag": "v0.1.39.6",
+      "recipe_path": "recipes/dragon-ball-z-budokai-tenkaichi-3/tenkaichi3decomp/v0.1.39.6.json",
+      "recipe_sha256": "b6ef9ae6b99379c011a831ae0b03a16b6cd59784197f53c5e99282a7b9128353",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "tenkaichi3decomp-0.1.39.6-official-installer",
+      "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6",
+      "implementation_sources": [
+        "Services/GameInstallationBt3Import.cs",
+        "Services/GameInstallationBt3Official.cs",
+        "Services/GameInstallationBudokai3Official.cs",
+        "Services/GameInstallationDragonBallLaunch.cs",
+        "Services/GameInstallationDragonBallProfiles.cs",
+        "Services/GameInstallationTenkaichiOfficial.cs",
+        "Tests/AddonInfrastructure/DragonBallIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/dragonball-20261128/tenkaichi-kit.log",
+          "sha256": "c31b8d5e71a4666c46117cf07305e501fb6bcaf9a29039579ba59adef2a71fde",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Exact real archive, recipe/receipt/manifest checks, invalid-media rejection and preservation for tenkaichi3decomp. BT3 additionally checks absent-recipe fallback."
+        },
+        {
+          "path": "docs/validations/dragonball-20261128/results.json",
+          "sha256": "52a4f253c420287302df7731496156d01d740bab4ffcb0ee3ffa78ca96012bb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "All recorded Dragon Ball component gates passed; no original-media game build, first boot or gameplay."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "project_id": "god-of-war-pc-otavix",
+      "family": "gow-ps2-ps3",
+      "repository": "otavix010/god-of-war-pc",
+      "tag": "build-e8b4637",
+      "recipe_path": "recipes/god-of-war-2005/god-of-war-pc-otavix/build-e8b4637.json",
+      "recipe_sha256": "1928fd383e08f825075955a05155eaffd1b6e93e7f9424a750a80123cc9701d6",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow-otavix-e8b4637-official",
+      "source_url": "https://github.com/otavix010/god-of-war-pc/commit/e8b46370ec196c27c459d06c0f01db8809bccf4b",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS god-of-war-pc-otavix: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "project_id": "gow-native-pc-vnnc1",
+      "family": "gow-ps2-ps3",
+      "repository": "Vnnc1/gow-native-pc",
+      "tag": "v0.6.1",
+      "recipe_path": "recipes/god-of-war-2005/gow-native-pc-vnnc1/v0.6.1.json",
+      "recipe_sha256": "a919ce6185053758a97c4dcaa6e8c7639f634fb5132803d216dea23507cb4cd8",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow-vnnc-0.6.1-official",
+      "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS gow-native-pc-vnnc1: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-2005",
+      "project_id": "tobiichi-port",
+      "family": "gow-ps2-ps3",
+      "repository": "YYOzcan/Tobiichi-Port",
+      "tag": "build-471c831",
+      "recipe_path": "recipes/god-of-war-2005/tobiichi-port/build-471c831.json",
+      "recipe_sha256": "6bc9ba58482c151fde13edb926967bcf293946ac4eb9ef3c106c2dc188810b44",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow-tobiichi-471c831-official",
+      "source_url": "https://github.com/YYOzcan/Tobiichi-Port/commit/471c83180a8df575cff4abd3fae6c043b5096925",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS tobiichi-port: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+          "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Three separately named upstream probes; relevant row: tobiichi-real-stdin-wrapper. No original game build or boot."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-ascension",
+      "project_id": "gow-ascension-pc-otavix",
+      "family": "gow-ps2-ps3",
+      "repository": "otavix010/gow-ascension-pc",
+      "tag": "build-1202db2",
+      "recipe_path": "recipes/god-of-war-ascension/gow-ascension-pc-otavix/build-1202db2.json",
+      "recipe_sha256": "65c4d48c769de189c56af9215f744bea1d737901c043a1e21447eb421cae38cc",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gowa-otavix-1202db2-official",
+      "source_url": "https://github.com/otavix010/gow-ascension-pc/commit/1202db2426704810adcb1226122583b4e3c4ce6b",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS gow-ascension-pc-otavix: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-ascension",
+      "project_id": "gow-ascension-recomp",
+      "family": "gow-ps2-ps3",
+      "repository": "bc160201983/GoW-Ascension-Recomp",
+      "tag": "v0.2.0",
+      "recipe_path": "recipes/god-of-war-ascension/gow-ascension-recomp/v0.2.0.json",
+      "recipe_sha256": "201448e84b0a3caa09230780ba083eccdfc69bd7e9ab3a2879a7664d302a8a9d",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gowa-bc-0.2.0-official",
+      "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS gow-ascension-recomp: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+          "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Three separately named upstream probes; relevant row: bc-official-python-rejects-wrong-disc. No original game build or boot."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-chains-of-olympus",
+      "project_id": "gow-psp-recomp-chains-of-olympus",
+      "family": "gow-psp",
+      "repository": "DrummingBird1/gow-psp-recomp",
+      "tag": "v1.6.0",
+      "recipe_path": "recipes/god-of-war-chains-of-olympus/gow-psp-recomp-chains-of-olympus/v1.6.0.json",
+      "recipe_sha256": "b4b94ea5b1d659bf642a16a4769303390cdb833ed3107de869777d3820e0a68d",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow-psp-coo-1.6.0-official",
+      "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+      "implementation_sources": [
+        "Services/GameInstallationGowPsp.cs",
+        "Tests/AddonInfrastructure/GowPspIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/gow-psp-20261128/contracts.log",
+          "sha256": "37c2ed7e31e6cd4db80bd6ab7120b37ea8c55dc585efa5b0a47988653069310e",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Forty checks across the two distinct USA profiles, including actual package staging, cancellation, invalid inputs, generated-image corruption, alternate executable and legacy-root rejection. No game executes."
+        },
+        {
+          "path": "docs/validations/gow-psp-20261128/contracts-result.json",
+          "sha256": "c9dfec20fe057ef606e45ed60c79c74cc87091bae6278518b74db7de80172b87",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Correct --gow-psp-contracts invocation exited 0; fixture checks do not establish original-media installation."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-psp-native-preflight.log",
+          "sha256": "acaa3257e8cb463b7dc26ea199687da57d8f48dbfd67c47593ac335b79438c1a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Official coo build preflight prepared the portable toolchain and native disc reader and rejected an authored invalid ISO; no original game build."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-ghost-of-sparta",
+      "project_id": "gow-psp-recomp-ghost-of-sparta",
+      "family": "gow-psp",
+      "repository": "DrummingBird1/gow-psp-recomp",
+      "tag": "v1.6.0",
+      "recipe_path": "recipes/god-of-war-ghost-of-sparta/gow-psp-recomp-ghost-of-sparta/v1.6.0.json",
+      "recipe_sha256": "74455a88c84dbbb6756ae77d56b413a8e0f43d6692bbb07d9629d543d04ef529",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow-psp-gos-1.6.0-official",
+      "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+      "implementation_sources": [
+        "Services/GameInstallationGowPsp.cs",
+        "Tests/AddonInfrastructure/GowPspIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/gow-psp-20261128/contracts.log",
+          "sha256": "37c2ed7e31e6cd4db80bd6ab7120b37ea8c55dc585efa5b0a47988653069310e",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Forty checks across the two distinct USA profiles, including actual package staging, cancellation, invalid inputs, generated-image corruption, alternate executable and legacy-root rejection. No game executes."
+        },
+        {
+          "path": "docs/validations/gow-psp-20261128/contracts-result.json",
+          "sha256": "c9dfec20fe057ef606e45ed60c79c74cc87091bae6278518b74db7de80172b87",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Correct --gow-psp-contracts invocation exited 0; fixture checks do not establish original-media installation."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "god-of-war-ii-hd",
+      "project_id": "gow2hd-windows",
+      "family": "gow-ps2-ps3",
+      "repository": "sethlikepie/Gow2HD-Windows",
+      "tag": "build-2da08f3",
+      "recipe_path": "recipes/god-of-war-ii-hd/gow2hd-windows/build-2da08f3.json",
+      "recipe_sha256": "227a6f13429225af7f2105b30650c03cb748c125edd7ed6f94cd41434fefa4d3",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "gow2hd-2da08f3-official",
+      "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/commit/2da08f3ccda5b7437d32db316171b75adba8a22c",
+      "implementation_sources": [
+        "Services/GameInstallationGowCatalogBuild.cs",
+        "Services/GameInstallationGowCatalogLaunch.cs",
+        "Services/GameInstallationGowCatalogMedia.cs",
+        "Services/GameInstallationGowCatalogProfiles.cs",
+        "Tests/AddonInfrastructure/GowCatalogIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-official-final.log",
+          "sha256": "67550bd8841b63a31f0a84493f316453bd171b2e362d163e901dacc1dbb80918",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_OFFICIAL_PASS gow2hd-windows: exact real official package and closed profile accepted; negative receipt cases rejected. The four source projects also exercise the route with and without a remote recipe."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-policy-final.log",
+          "sha256": "f79c2cd6bc1e2a290ef515108bae699229e625532e5a5636f40e02bb76305e6a",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "GOW_CATALOG_POLICY_PASS: family identity, arguments and contract guards passed."
+        },
+        {
+          "path": "docs/validations/catalog-additions-20261128/gow-upstream-contracts-results.json",
+          "sha256": "70956c32a0cb5aad80bbfdf38733a9129603fe992be5b1a23ab91ce769f4ebb2",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Three separately named upstream probes; relevant row: gow2-official-dependency-contract. No original game build or boot."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-clash-of-ninja-2",
+      "project_id": "clashofninja-recomp-naruto2",
+      "family": "naruto",
+      "repository": "mapleleafjack/ClashOfNinja-recomp",
+      "tag": "v1.7.2",
+      "recipe_path": "recipes/naruto-clash-of-ninja-2/clashofninja-recomp-naruto2/v1.7.2.json",
+      "recipe_sha256": "077858d782786af501d2acb01da3892b3e9657a8d36b0a1ae50db74f01e1823b",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "clash-ninja2-1.7.2-prepare",
+      "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
+      "implementation_sources": [
+        "Services/GameInstallationNaruto.cs",
+        "Services/GameInstallationNarutoClash.cs",
+        "Services/GameInstallationNarutoInventory.cs",
+        "Services/GameInstallationNarutoXbox.cs",
+        "Tests/AddonInfrastructure/NarutoIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+          "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Recipe-bound row clashofninja-recomp-naruto2: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official.log",
+          "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for clashofninja-recomp-naruto2 and its preparation profile."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-tools.log",
+          "sha256": "293ff2c346b63f55ef4e14997f5dab49c5041b9e7169bdb10ce12e855afe7d5b",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Eight checks: real private CMake/Ninja/g++/Python/dtk commands, official --make-project and altered-toolchain rejection; no game build."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-rise-of-a-ninja",
+      "project_id": "naruto-rise-recomp",
+      "family": "naruto",
+      "repository": "jorjbarbosa/naruto-rise-recomp",
+      "tag": "v0.4.2-beta",
+      "recipe_path": "recipes/naruto-rise-of-a-ninja/naruto-rise-recomp/v0.4.2-beta.json",
+      "recipe_sha256": "d6509a41b5d4bdf1eac97e1ba65aa88b390c48710788752d85276b79ff55d69a",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "naruto-rise-0.4.2-xbox-import",
+      "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
+      "implementation_sources": [
+        "Services/GameInstallationNaruto.cs",
+        "Services/GameInstallationNarutoClash.cs",
+        "Services/GameInstallationNarutoInventory.cs",
+        "Services/GameInstallationNarutoXbox.cs",
+        "Tests/AddonInfrastructure/NarutoIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+          "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Recipe-bound row naruto-rise-recomp: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official.log",
+          "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for naruto-rise-recomp and its preparation profile."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-microsoft.log",
+          "sha256": "487f38581fa02535619d3c74cf8800df372bea8af98bf744b486f04345431ec7",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Verified Microsoft CAB extraction retains the old three-DLL contract and supplies six pinned DLLs for Naruto; altered dot library rejected. No system installer executes."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-shippuden-ultimate-ninja-storm-generations",
+      "project_id": "naruto-storm-generations-port-nativo",
+      "family": "naruto",
+      "repository": "Masterllgod/naruto-storm-generations-port-nativo",
+      "tag": "v0.3.5",
+      "recipe_path": "recipes/naruto-shippuden-ultimate-ninja-storm-generations/naruto-storm-generations-port-nativo/v0.3.5.json",
+      "recipe_sha256": "907a6626ad234a35a80f8ad9329854093c04323698ba65823d180e5a2ff06ff3",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "storm-generations-0.3.5-xbox-import",
+      "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
+      "implementation_sources": [
+        "Services/GameInstallationNaruto.cs",
+        "Services/GameInstallationNarutoClash.cs",
+        "Services/GameInstallationNarutoInventory.cs",
+        "Services/GameInstallationNarutoXbox.cs",
+        "Tests/AddonInfrastructure/NarutoIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+          "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Recipe-bound row naruto-storm-generations-port-nativo: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official.log",
+          "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for naruto-storm-generations-port-nativo and its preparation profile."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    },
+    {
+      "game_id": "naruto-the-broken-bond",
+      "project_id": "broken-bond-recomp",
+      "family": "naruto",
+      "repository": "jorjbarbosa/broken-bond-recomp",
+      "tag": "v0.2.0-beta",
+      "recipe_path": "recipes/naruto-the-broken-bond/broken-bond-recomp/v0.2.0-beta.json",
+      "recipe_sha256": "3eb1c96b393a6d56c8ecec4ab2c31dfe7fd2ef2b87d1b521a0f4a4166b185d11",
+      "schema_version": 9,
+      "status": "experimental",
+      "minimum_sdk": "1.5.73",
+      "preparation_profile": "broken-bond-0.2.0-xbox-import",
+      "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
+      "implementation_sources": [
+        "Services/GameInstallationNaruto.cs",
+        "Services/GameInstallationNarutoClash.cs",
+        "Services/GameInstallationNarutoInventory.cs",
+        "Services/GameInstallationNarutoXbox.cs",
+        "Tests/AddonInfrastructure/NarutoIntegration.cs"
+      ],
+      "shared_sources": [
+        "AddonSdk/AllFix.Addons.Sdk.csproj",
+        "AddonSdk/Contracts.cs",
+        "MainWindow.StoreGameInstallation.cs",
+        "Services/PreparedToolProfiles.cs",
+        "Services/StoreTrustedExtraBuilds.cs",
+        "Services/GameInstallationService.cs",
+        "Services/GameInstallationPreparationResume.cs",
+        "Services/GameInstallationRecovery.cs",
+        "Services/GameInstallationOfficialSourceKit.cs",
+        "Services/GameInstallationDkbBuild.cs",
+        "Services/GameInstallationMarioNativeMsvc.cs"
+      ],
+      "synthetic_evidence": [
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official-staging.json",
+          "sha256": "2195f8c4abf61af643990770ec7cc4f84317489bf26d8c1f12d274b0eaa48e7f",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Recipe-bound row broken-bond-recomp: official archive staged; cancellation, invalid media and altered package rejected. Original-media installation, boot and gameplay explicitly not performed."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-official.log",
+          "sha256": "4323c4c919e033b063ae3aae91dd5d3503e910a80158f0d8ef2438f1257805a1",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Twenty-eight checks across the four pinned official Naruto packages; use the lines for broken-bond-recomp and its preparation profile."
+        },
+        {
+          "path": "docs/validations/naruto-20261128/naruto-microsoft.log",
+          "sha256": "487f38581fa02535619d3c74cf8800df372bea8af98bf744b486f04345431ec7",
+          "scope": "getall",
+          "data_kind": "synthetic",
+          "observed": "Verified Microsoft CAB extraction retains the old three-DLL contract and supplies six pinned DLLs for Naruto; altered dot library rejected. No system installer executes."
+        }
+      ],
+      "original_media_installation": "not_performed",
+      "first_boot": "not_performed",
+      "gameplay": "not_performed"
+    }
+  ],
+  "validation_summary": {
+    "csharp_full_regression_exit": 0,
+    "csharp_PASS_prefix_lines": 2525,
+    "parser_passed": 162,
+    "parser_failed": 0,
+    "python_getall_tests": 86,
+    "python_catalog_tests": 18,
+    "gow_upstream_probes_passed": 3,
+    "psp_contract_assertions": 40,
+    "naruto_official_assertions": 28,
+    "naruto_tools_assertions": 8,
+    "naruto_microsoft_assertions": 3,
+    "build_harness_errors": 0,
+    "build_harness_warnings": 0
+  },
+  "execution_limits": {
+    "original_media_supplied": false,
+    "game_built_with_original_media": false,
+    "original_media_installation_completed": false,
+    "first_boot_performed": false,
+    "gameplay_performed": false,
+    "tool_builds_and_authored_fixtures": "Recorded only as synthetic validation; do not promote recipes to validated."
+  },
+  "expected_dimension_counts": {
+    "automated_installation_implemented": {
+      "implemented": 152
+    },
+    "synthetic_validation": {
+      "passed": 69,
+      "historical": 13,
+      "unknown": 70
+    },
+    "original_media_installation": {
+      "historical": 1,
+      "unknown": 151
+    },
+    "first_boot": {
+      "historical": 1,
+      "unknown": 151
+    },
+    "gameplay": {
+      "unknown": 152
+    }
+  },
+  "evidence_transfer": {
+    "path": "docs/validations/catalog-additions-20261128/evidence-transfer.json",
+    "sha256": "bbfabb407bf18ccb8b5faec32c11161011459add240bdc92baace450fc83b5cf"
+  },
+  "delivery_state": {
+    "catalog": "committed, pushed, raw documents verified and CI passed",
+    "getall_commit": "not recorded as completed in this review",
+    "desktop_commit_and_delivery": "not recorded as completed in this review",
+    "addon_packaging_and_distribution": "not recorded as completed in this review"
+  }
+}

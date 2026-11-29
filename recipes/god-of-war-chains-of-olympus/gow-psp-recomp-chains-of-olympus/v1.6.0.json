@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "project_id": "gow-psp-recomp-chains-of-olympus",
+  "tag": "v1.6.0",
+  "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+  "operations": [],
+  "required_files": [
+    "GoW_PSP/GoWLauncher.exe",
+    "GoW_PSP/README.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou CHD original PSP USA UCUS98653. O AllFix verifica o launcher oficial 1.6.0, prepara as ferramentas portateis e executa o build oficial somente deste jogo. A midia e copiada sem alterar o original; jogos e saves ficam separados. As edicoes europeias ainda sao preview upstream e nao fazem parte deste perfil.",
+  "build_profile": "gow-psp-coo-1.6.0-official",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso",
+        ".chd"
+      ],
+      "version": "PSP USA UCUS98653"
+    }
+  ]
+}

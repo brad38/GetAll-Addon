@@ -5,6 +5,12 @@ on:
   push:
     branches:
       - main
+      - feat/marathon-xbox-media-import
+      - feat/sm64plus-handoff
+      - work/official-install-scope-20261127
+      - work/getall-release-index
+      - work/getall-catalog-additions-20261128
+      - work/getall-release-updates-20261128
   workflow_dispatch:
 
 permissions:
@@ -31,12 +37,14 @@ jobs:
         run: python -m pip install --upgrade pip jsonschema
 
       - name: Validate schemas, index.json, SHA-256 hashes and recipe contracts
-        run: |
-          python scripts/validate_recipes.py \
-            --strict-lf \
-            --require-jsonschema \
-            --check-git-blobs \
-            --check-catalog
+        run: python scripts/validate_ci.py
 
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
+
+      - name: Preserve coverage evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: installation-coverage
+          path: catalog-coverage-report.json
+          retention-days: 14

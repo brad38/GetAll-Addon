@@ -1,0 +1,16 @@
+PASS DRAGON BALL Tenkaichi uses the actual upstream unattended installer contract
+PASS DRAGON BALL BT3 keeps media validation, build, runtime assembly and release gate enabled
+PASS DRAGON BALL untrusted identity bypass and feature overrides cannot enter official build environment
+PASS DRAGON BALL authored or wrong-revision ELF is never accepted as original media
+PASS DRAGON BALL Budokai 3 recognizes only both exact official XEX identities and lengths
+PASS DRAGON BALL official baserom manifests include all 26 documented regional data entries
+PASS DRAGON BALL BT3 import reproduces the current official frontend's flat disc layout
+PASS DRAGON BALL all three original AFS containers are required
+PASS DRAGON BALL incomplete original AFS set is rejected
+PASS DRAGON BALL flat DATA/BIN path collisions are rejected before extraction
+PASS DRAGON BALL Windows code cannot be imported from original game-media paths
+PASS DRAGON BALL AFS extent overflow is rejected before native conversion
+PASS DRAGON BALL AFS entry-count overflow is rejected before allocation
+PASS DRAGON BALL source kits cannot masquerade as playable installations
+PASS DRAGON BALL failed launch validation publishes no process arguments
+DRAGONBALL_POLICY_PASS

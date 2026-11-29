@@ -1,0 +1,33 @@
+{
+  "schema_version": 9,
+  "project_id": "gow2hd-windows",
+  "tag": "build-2da08f3",
+  "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/commit/2da08f3ccda5b7437d32db316171b75adba8a22c",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua pasta ou PKG completo NPUA80491 v01.00 e sua licença RAP ou EBOOT.ELF. O build.py oficial baixa ferramentas verificadas e compila o jogo localmente. Se usar uma pasta, mantenha-a disponível para jogar. Nenhum jogo ou licença está incluído.",
+  "build_profile": "gow2hd-2da08f3-official",
+  "preparation_media": [
+    {
+      "id": "original-game",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".pkg"
+      ],
+      "version": "God of War II HD PS3 NPUA80491 v01.00: pasta com PARAM.SFO/USRDIR ou PKG completo UP9000-NPUA80491_00-GODOFWARIIHDUS00."
+    },
+    {
+      "id": "game-license",
+      "kind": "file",
+      "extensions": [
+        ".rap",
+        ".elf"
+      ],
+      "version": "Sua licença RAP de 16 bytes ou seu EBOOT.ELF decriptado da mesma edição NPUA80491 v01.00."
+    }
+  ]
+}

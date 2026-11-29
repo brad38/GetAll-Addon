@@ -1,0 +1,26 @@
+{
+  "schema_version": 9,
+  "project_id": "gow-native-pc-vnnc1",
+  "tag": "v0.6.1",
+  "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1",
+  "operations": [],
+  "required_files": [
+    "gow-native-pc/README.md",
+    "gow-native-pc/launcher/bin/gow-launcher.exe",
+    "gow-native-pc/tools/pipeline/build.ps1"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua mídia americana SCUS-97399. O All-Fix executa o pipeline oficial Vnnc1, incluindo as otimizações padrão e o launcher completo. Escolha uma raiz curta de instalação (por exemplo C:\\Jogos): o BuildRoot oficial aceita até 40 caracteres. Nenhum jogo está incluído.",
+  "build_profile": "gow-vnnc-0.6.1-official",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso",
+        ".chd"
+      ],
+      "version": "God of War PS2 americano SCUS-97399; a edição e o ELF são conferidos pelo importador oficial."
+    }
+  ]
+}

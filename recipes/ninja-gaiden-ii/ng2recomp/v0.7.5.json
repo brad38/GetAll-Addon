@@ -1,0 +1,17 @@
+{
+  "schema_version": 5,
+  "project_id": "ng2recomp",
+  "tag": "v0.7.5",
+  "source_url": "https://github.com/gamboozino/ng2recomp/releases/tag/v0.7.5",
+  "operations": [],
+  "required_files": [
+    "NinjaGaiden2/ng2.exe",
+    "NinjaGaiden2/ng2-avx2.exe",
+    "NinjaGaiden2/rexruntime.dll",
+    "NinjaGaiden2/SDL3.dll",
+    "NinjaGaiden2/README.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione a ISO ou pasta extraída de Ninja Gaiden II World (69F555CB, revisão 4) e o Title Update 3 World original ou seu default.xexp. O All-Fix compatível prepara a mídia e configura a inicialização. O instalador oficial continua disponível para Games on Demand. Para GoD segmentado, selecione a pasta que contém o cabeçalho e a pasta .data correspondente. No SDK 1.5.29, o seletor também aceita contêiner GoD de arquivo único (.god) no layout verificado.",
+  "launch_file": "NinjaGaiden2/ng2.exe"
+}

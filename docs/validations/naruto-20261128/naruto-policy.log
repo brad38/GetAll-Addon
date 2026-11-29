@@ -1,0 +1,39 @@
+PASS Naruto four distinct admitted Naruto projects
+PASS Naruto unadmitted Clash of Ninja editions have no profile
+PASS Naruto naruto-rise-0.4.2-xbox-import preparation and consent
+PASS Naruto naruto-rise-0.4.2-xbox-import media selector parity
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects different asset URL
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects other project
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects an empty package manifest
+PASS Naruto broken-bond-0.2.0-xbox-import preparation and consent
+PASS Naruto broken-bond-0.2.0-xbox-import media selector parity
+PASS Naruto broken-bond-0.2.0-xbox-import rejects different asset URL
+PASS Naruto broken-bond-0.2.0-xbox-import rejects other project
+PASS Naruto broken-bond-0.2.0-xbox-import rejects an empty package manifest
+PASS Naruto storm-generations-0.3.5-xbox-import preparation and consent
+PASS Naruto storm-generations-0.3.5-xbox-import media selector parity
+PASS Naruto storm-generations-0.3.5-xbox-import rejects different asset URL
+PASS Naruto storm-generations-0.3.5-xbox-import rejects other project
+PASS Naruto storm-generations-0.3.5-xbox-import rejects an empty package manifest
+PASS Naruto clash-ninja2-1.7.2-prepare preparation and consent
+PASS Naruto clash-ninja2-1.7.2-prepare media selector parity
+PASS Naruto clash-ninja2-1.7.2-prepare rejects different asset URL
+PASS Naruto clash-ninja2-1.7.2-prepare rejects other project
+PASS Naruto clash-ninja2-1.7.2-prepare rejects an empty package manifest
+PASS Naruto Rise uses all 102 files in the official US-2021 manifest
+PASS Naruto Rise rejects missing original console module
+PASS Naruto Rise rejects duplicate case-folded files
+PASS Naruto Bond rejects XEX-only developer folders
+PASS Naruto Storm rejects absent CPK and audio trees
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects matching IDs without the real executable checksum
+PASS Naruto naruto-rise-0.4.2-xbox-import rejects other title
+PASS Naruto broken-bond-0.2.0-xbox-import rejects matching IDs without the real executable checksum
+PASS Naruto broken-bond-0.2.0-xbox-import rejects other title
+PASS Naruto storm-generations-0.3.5-xbox-import rejects matching IDs without the real executable checksum
+PASS Naruto storm-generations-0.3.5-xbox-import rejects other title
+PASS Naruto XXH3-128 uses canonical high64/low64 byte order
+PASS Naruto Naruto media hash honors cancellation
+PASS Naruto Clash rejects path traversal before official extractor
+PASS Naruto Clash rejects Windows path traversal
+PASS Naruto Clash rejects file ranges beyond the image
+PASS Naruto Clash rejects another disc before fetching tools

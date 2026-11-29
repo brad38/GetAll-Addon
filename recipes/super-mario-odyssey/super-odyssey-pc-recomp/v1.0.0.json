@@ -1,0 +1,26 @@
+{
+  "schema_version": 9,
+  "project_id": "super-odyssey-pc-recomp",
+  "tag": "v1.0.0",
+  "source_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.0.0",
+  "operations": [],
+  "required_files": [
+    "Super Odyssey PC Recomp/SuperOdysseyRecomp.exe",
+    "Super Odyssey PC Recomp/README.md",
+    "Super Odyssey PC Recomp/recomplauncher.json",
+    "Super Odyssey PC Recomp/SDL3.dll",
+    "Super Odyssey PC Recomp/zig/zig.exe",
+    "Super Odyssey PC Recomp/odysseygen/python.exe"
+  ],
+  "inputs": [],
+  "manual_steps": "Use Retomar e selecione sua cópia original de Super Mario Odyssey 1.0.0 ou 1.4.1, com as pastas ExeFS e RomFS completas da mesma versão. O GetAll verifica os arquivos, empacota o RomFS e compila o jogo localmente com ferramentas privadas. Ao concluir, use Jogar. Requer AVX2, FMA e BMI2. Nenhum jogo está incluído.",
+  "build_profile": "odyssey-1.0.0-prepare",
+  "preparation_media": [
+    {
+      "id": "original-game",
+      "kind": "directory",
+      "extensions": [],
+      "version": "Switch 1.0.0 ou 1.4.1 (ExeFS/RomFS)"
+    }
+  ]
+}

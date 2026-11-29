@@ -1,0 +1,66 @@
+{
+  "reviewed_at": "2026-11-28",
+  "scope": "Current implementation status; original-media installation, first boot and gameplay remain separate gates.",
+  "active_implementation_blockers": 0,
+  "previous_report": {
+    "path": "remaining-official-blockers-before-final-two-20261128.json",
+    "sha256": "879bfb3995ed34ab0a498535bbd242fca1b741d201cd957443048ef5a75bde7f",
+    "retains": "All historical reasons, source pins and evidence hashes are preserved without rewriting the old findings."
+  },
+  "projects": [
+    {
+      "project_id": "strikersrecomp",
+      "decision": "implemented_experimental",
+      "resolution": "The previously completed official RecompCore route supersedes the earlier standalone/GXRuntime blocker. No new Strikers original-media test is claimed in this final-two review.",
+      "profile": "strikersrecomp-cd88f71-recompcore",
+      "evidence": [
+        "strikers-recompcore-headless-result-20261128.json"
+      ],
+      "original_media_installation": "unknown",
+      "first_boot": "unknown",
+      "gameplay": "unknown",
+      "evidence_sha256": {
+        "strikers-recompcore-headless-result-20261128.json": "3d794fe7fe0e8e827ea71a5c0b7a985d593b5ef24c1d96440b4b7c6764f73434"
+      }
+    },
+    {
+      "project_id": "vandalhearts-pcport",
+      "decision": "implemented_experimental",
+      "resolution": "Official unified US/JP Windows source build in Ubuntu/WSL with private verified cross-build dependencies, original discs and BIOS/KROM. The retired precompiled v2.1.0 payload remains unavailable.",
+      "profile": "vandal-14552fff-official-wsl",
+      "evidence": [
+        "vandal-official-wsl-20261128-result.json",
+        "vandal-official-wsl-20261128.md"
+      ],
+      "original_media_installation": "unknown",
+      "first_boot": "unknown",
+      "gameplay": "unknown",
+      "evidence_sha256": {
+        "vandal-official-wsl-20261128-result.json": "d569a40e9f338a128d0016a1d39938cbfa27fb3050ace837def5d6bd07c2ed01",
+        "vandal-official-wsl-20261128.md": "3b9df3b2da53d59eb0ea9af816cf6377ef05a70fb2ae1aff5354d77842eccdb1"
+      }
+    },
+    {
+      "project_id": "redriver2",
+      "decision": "implemented_experimental",
+      "resolution": "The origins of all 76 ancillary files are documented by upstream group/commit. The closed contract downloads the intact upstream package directly, preserves notices and uses both original discs plus private Java21/jPSXdec for local conversion. It neither mirrors these assets nor declares all of them MIT-licensed.",
+      "profile": "redriver2-7.4-rc2-official-media",
+      "evidence": [
+        "redriver2-provenance-20261128.json",
+        "redriver2-provenance-20261128.md",
+        "redriver2-official-integration-result-20261128.json"
+      ],
+      "original_media_installation": "unknown",
+      "first_boot": "unknown",
+      "gameplay": "unknown",
+      "evidence_sha256": {
+        "redriver2-provenance-20261128.json": "07f875b12dd19550c68cba8f592269753bca8c38c7b7163ec8c664ee14e92a84",
+        "redriver2-provenance-20261128.md": "3578f0d2927e74da7c8767de3e9485219e70a0a8391bf1463b09cb827c9c5150",
+        "redriver2-official-integration-result-20261128.json": "839f6c026e193501598e113884c6c95980fb5c5b7d606d37dd4382d6035f78ab"
+      }
+    }
+  ],
+  "new_original_media_installations": 0,
+  "new_first_boots": 0,
+  "new_gameplay_sessions": 0
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "pinyon-shift",
+  "tag": "v0.9.5",
+  "source_url": "https://github.com/arcanite24/pinyon-shift/releases/tag/v0.9.5",
+  "operations": [],
+  "required_files": [
+    "PinyonShiftLauncher.exe",
+    "pinyon-shift-source.zip"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou pasta original de Forza Horizon USA (MS-2505). O All-Fix executa a preparação oficial do Pinyon Shift, com verificação dos arquivos, download das ferramentas e compilação sem alterações de fonte. O uso das bibliotecas Microsoft exige aceite explícito dos termos. Ao concluir, use Jogar; configurações, shaders e DLCs seguem os procedimentos oficiais. Nenhum jogo está incluído.",
+  "build_profile": "pinyon-v0.9.5-official-installer",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Xbox 360 USA MS-2505 / 4D5309C9"
+    }
+  ]
+}

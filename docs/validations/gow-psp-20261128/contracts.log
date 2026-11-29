@@ -1,0 +1,41 @@
+GOW_PSP_PASS real official release size and hash
+GOW_PSP_PASS unknown profiles refused
+GOW_PSP_PASS distinct source discs
+GOW_PSP_PASS gow-psp-coo-1.6.0-official strict parser and dispatcher
+GOW_PSP_PASS cannot swap title under same repository and archive
+GOW_PSP_PASS no arbitrary commands
+GOW_PSP_PASS archive stages without claiming completed game
+GOW_PSP_PASS real archive exact file manifest
+GOW_PSP_PASS incomplete kit rejected
+GOW_PSP_PASS tampered launcher hash rejected
+GOW_PSP_PASS extra executable rejected
+GOW_PSP_PASS selection cancellation is effective and remains resumable
+GOW_PSP_PASS selection cancellation is effective and remains resumable
+GOW_PSP_PASS unsupported extension rejected
+GOW_PSP_PASS rejected media preserves bytes and cannot authorize tools
+GOW_PSP_PASS official configuration targets only the selected game
+GOW_PSP_PASS launch input guard accepts only recorded launcher and generated-image fixture
+GOW_PSP_PASS same-size generated-image corruption rejected before launch
+GOW_PSP_PASS unrecorded launcher-side DLL rejected
+GOW_PSP_PASS MSVC alternate cannot override the verified portable executable even if recorded
+GOW_PSP_PASS legacy configuration cannot redirect official launcher data root
+GOW_PSP_PASS gow-psp-gos-1.6.0-official strict parser and dispatcher
+GOW_PSP_PASS cannot swap title under same repository and archive
+GOW_PSP_PASS no arbitrary commands
+GOW_PSP_PASS archive stages without claiming completed game
+GOW_PSP_PASS real archive exact file manifest
+GOW_PSP_PASS incomplete kit rejected
+GOW_PSP_PASS tampered launcher hash rejected
+GOW_PSP_PASS extra executable rejected
+GOW_PSP_PASS selection cancellation is effective and remains resumable
+GOW_PSP_PASS selection cancellation is effective and remains resumable
+GOW_PSP_PASS unsupported extension rejected
+GOW_PSP_PASS rejected media preserves bytes and cannot authorize tools
+GOW_PSP_PASS official configuration targets only the selected game
+GOW_PSP_PASS launch input guard accepts only recorded launcher and generated-image fixture
+GOW_PSP_PASS same-size generated-image corruption rejected before launch
+GOW_PSP_PASS unrecorded launcher-side DLL rejected
+GOW_PSP_PASS MSVC alternate cannot override the verified portable executable even if recorded
+GOW_PSP_PASS legacy configuration cannot redirect official launcher data root
+GOW_PSP_PASS cancelled and invalid selections never create build staging
+GOW_PSP_CONTRACTS_PASS 40 (no original media or gameplay)

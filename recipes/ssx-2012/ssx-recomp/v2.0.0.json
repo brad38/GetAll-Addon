@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "ssx-recomp",
+  "tag": "v2.0.0",
+  "source_url": "https://github.com/AmarilloNL/ssx-recomp/releases/tag/v2.0.0",
+  "operations": [],
+  "required_files": [
+    "ssx-recomp.exe",
+    "recomplauncher.json"
+  ],
+  "inputs": [],
+  "manual_steps": "Use sua cópia original de SSX EA-2413 para Xbox 360. O All-Fix valida o XEX e prepara automaticamente o SDK e o compilador privados, preservando D3D12, Vulkan e FidelityFX. A atualização 0.0.3.2 é opcional.",
+  "build_profile": "ssx-2.0.0-prepare",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Xbox 360 EA-2413 USA/Europe/Australia"
+    }
+  ]
+}

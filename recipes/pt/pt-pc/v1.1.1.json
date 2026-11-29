@@ -1,0 +1,18 @@
+{
+  "schema_version": 5,
+  "project_id": "pt-pc",
+  "tag": "v1.1.1",
+  "source_url": "https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.1",
+  "operations": [],
+  "required_files": [
+    "pt-port-20261122-41edcc76/pt.exe",
+    "pt-port-20261122-41edcc76/README.md",
+    "pt-port-20261122-41edcc76/pt-files.json",
+    "pt-port-20261122-41edcc76/upscalers-build.json",
+    "pt-port-20261122-41edcc76/extras.pak",
+    "pt-port-20261122-41edcc76/extractor/PT.PkgExtract.exe"
+  ],
+  "inputs": [],
+  "manual_steps": "No All-Fix SDK 1.5.55 ou superior, use o ZIP portátil oficial e selecione a pasta extraída ou um fPKG criado a partir da sua cópia original de P.T. PS4 EUA (CUSA01127). O All-Fix importa os dados necessários. Para usar a pasta em versões anteriores, é necessário o SDK 1.5.54.",
+  "launch_file": "pt-port-20261122-41edcc76/pt.exe"
+}

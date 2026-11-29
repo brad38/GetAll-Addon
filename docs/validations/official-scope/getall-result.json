@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-28",
+  "catalog_commit": "3d86836676e9c7fa7359c32987c13fefc0a2ff8b",
+  "python_tests": {
+    "passed": 74,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "validator": {
+    "passed": true,
+    "command": "python scripts/validate_recipes.py --strict-lf --require-jsonschema --check-git-blobs --check-catalog ../catalog-scope/catalog.json",
+    "recipes": 145,
+    "statuses": {
+      "validated": 1,
+      "experimental": 122,
+      "disabled": 22
+    }
+  },
+  "coverage": {
+    "games": 108,
+    "projects": 137,
+    "development_covered": 123,
+    "missing": 14,
+    "dimension_counts": {
+      "upstream_functional": {
+        "evidenced": 137
+      },
+      "automated_installation_implemented": {
+        "implemented": 121,
+        "partial": 2,
+        "blocked": 14
+      },
+      "synthetic_validation": {
+        "unknown": 124,
+        "historical": 13
+      },
+      "original_media_installation": {
+        "unknown": 136,
+        "historical": 1
+      },
+      "first_boot": {
+        "unknown": 136,
+        "historical": 1
+      },
+      "gameplay": {
+        "unknown": 137
+      }
+    }
+  },
+  "limits": [
+    "No GetAll run with original game media was performed in this verification.",
+    "Historical tests are not treated as approval of the SDK 1.5.70 executable.",
+    "Hosted CI and remote push are separate integration steps."
+  ],
+  "artifacts": [
+    {
+      "path": "docs/installation-evidence.json",
+      "bytes": 289170,
+      "sha256": "c891b2e80b779f88e66d6efc2b064a449634f5e4cbbb0730d7e267767a6a3b0b"
+    },
+    {
+      "path": "docs/official-install-policy.json",
+      "bytes": 9191,
+      "sha256": "741d89ffd75028cbfa2be8fac3b70da53e09a8227097804375280db8e3d03502"
+    },
+    {
+      "path": "docs/INSTALLATION-COVERAGE.md",
+      "bytes": 7462,
+      "sha256": "662f435be4cd353835d2915a82d66165121736e188f10d8b9f7d4bd271799019"
+    },
+    {
+      "path": "docs/validations/official-scope/catalog-coverage.json",
+      "bytes": 466980,
+      "sha256": "ffbe994cc4404d07ea956bd1cd9927acf356d2826db68c8bd70e589a638d1d89"
+    },
+    {
+      "path": "docs/validations/official-scope/getall-tests.log",
+      "bytes": 11965,
+      "sha256": "3563797ff93682007228f6aff0a3f3f70a67d24e89f4805e805b4b7ef0fded15"
+    },
+    {
+      "path": "docs/validations/official-scope/getall-validation.log",
+      "bytes": 245,
+      "sha256": "351a327bb210567258b1ecf2c5eafe6249e9ec0b673069411a70292f4fd06035"
+    },
+    {
+      "path": "docs/validations/official-scope/preview-addon-1.5.75-preliminary.json",
+      "bytes": 1046,
+      "sha256": "1b9d84958ce828e30824ea2312cc4d66869c0ec2a40f9891a41f6392fec639a4"
+    },
+    {
+      "path": "docs/validations/official-scope/documentation-review.json",
+      "bytes": 2645,
+      "sha256": "a3dd072fb3e984643b62725042375b4608b8f19f4803e34758ecef836f50e6d2"
+    },
+    {
+      "path": "docs/PREVIEW-SDK170.md",
+      "bytes": 3393,
+      "sha256": "cc2ae7ad4dec2bc915b452f6c76ca8337317f2fe015908f7fcdccaaefde6ac84"
+    },
+    {
+      "path": "docs/validations/official-scope/installation-route-refresh.json",
+      "bytes": 2821,
+      "sha256": "e43ec5b0d90f10a5f8cc00ac83745ee2cc06afa3165d4df1574f21a76a4c2fd7"
+    },
+    {
+      "path": "docs/validations/official-scope/final-catalog-pin-tests.log",
+      "bytes": 2209,
+      "sha256": "6ddc094035d97652d5e2c0c0a804e81fbfff8f79a66f1c08fcaf3675cdb3f910"
+    }
+  ],
+  "additional_check": "Official-scope preview requires SDK >=1.5.70; preliminary deterministic addon proved locally; final source pin is generated after this commit.",
+  "final_catalog_pin_regression": {
+    "passed": 13,
+    "failed": 0,
+    "command": "python -m unittest tests.test_ci_validation tests.test_preview_package -v"
+  }
+}

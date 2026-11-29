@@ -1,0 +1,25 @@
+{
+  "schema_version": 9,
+  "project_id": "broken-bond-recomp",
+  "tag": "v0.2.0-beta",
+  "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
+  "operations": [],
+  "required_files": [
+    "broken_bond.exe",
+    "defaults/broken_bond.toml",
+    "README.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou pasta original completa de Naruto: The Broken Bond para Xbox 360. O All-Fix verifica a revisão oficial do default.xex, importa os dados e usa a entrada de mídia documentada pelo runtime portátil.",
+  "build_profile": "broken-bond-0.2.0-xbox-import",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Naruto: The Broken Bond para Xbox 360, Title ID 55530825, Media ID 09FFE047, versão 0.0.0.3: ISO ou pasta original completa."
+    }
+  ]
+}

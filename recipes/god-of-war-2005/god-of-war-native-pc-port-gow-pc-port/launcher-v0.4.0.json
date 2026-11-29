@@ -1,0 +1,29 @@
+{
+  "schema_version": 9,
+  "project_id": "god-of-war-native-pc-port-gow-pc-port",
+  "tag": "launcher-v0.4.0",
+  "source_url": "https://github.com/danielalves96/gow-pc-port/releases/tag/launcher-v0.4.0",
+  "operations": [],
+  "required_files": [
+    "God Of War - PC Launcher_0.4.0_x64-portable/God Of War - PC Launcher.exe",
+    "God Of War - PC Launcher_0.4.0_x64-portable/README.txt",
+    "God Of War - PC Launcher_0.4.0_x64-portable/kit/install.ps1",
+    "God Of War - PC Launcher_0.4.0_x64-portable/kit/bin/ps2_recomp.exe",
+    "God Of War - PC Launcher_0.4.0_x64-portable/kit/bin/ps2-tools.exe",
+    "God Of War - PC Launcher_0.4.0_x64-portable/kit/RustPortPS2/games/scus-97399/gow-port.toml"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO ou CHD original de God of War USA (SCUS-97399). O All-Fix verifica a mídia e executa o instalador oficial 0.4.0, com o compilador e as opções padrão do projeto. A primeira compilação pode demorar; ao concluir, use Jogar. Nenhum jogo está incluído.",
+  "build_profile": "gow-0.4.0-official-installer",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso",
+        ".chd"
+      ],
+      "version": "Disco original God of War USA (SCUS-97399), em ISO ou CHD."
+    }
+  ]
+}

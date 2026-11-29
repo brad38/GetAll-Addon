@@ -1,0 +1,274 @@
+[
+  {
+    "archive": "tenkaichi3-v0.1.39.6.zip",
+    "file": "Tenkaichi3Decomp/SDL3.dll",
+    "imports": [
+      "ADVAPI32.dll",
+      "GDI32.dll",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "OLEAUT32.dll",
+      "SETUPAPI.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "VERSION.dll",
+      "WINMM.dll",
+      "msvcrt.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "archive": "tenkaichi3-v0.1.39.6.zip",
+    "file": "Tenkaichi3Decomp/Tenkaichi3Decomp-setup.exe",
+    "imports": [
+      "KERNEL32.dll",
+      "SDL3.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "msvcrt.dll"
+    ]
+  },
+  {
+    "archive": "tenkaichi3-v0.1.39.6.zip",
+    "file": "Tenkaichi3Decomp/Tenkaichi3Decomp.exe",
+    "imports": [
+      "KERNEL32.dll",
+      "SDL3.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "WINHTTP.dll",
+      "WINMM.dll",
+      "WS2_32.dll",
+      "msvcrt.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "SPIRV-Tools-shared.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "TracyClient.dll",
+    "imports": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "USER32.dll",
+      "VCRUNTIME140.dll",
+      "WS2_32.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "dbghelp.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "amd_fidelityfx_dx12.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "dxgi.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "amd_fidelityfx_vk.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "vulkan-1.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "dbz3.exe",
+    "imports": [
+      "ADVAPI32.dll",
+      "COMDLG32.dll",
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "OLEAUT32.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "VERSION.dll",
+      "WINHTTP.dll",
+      "WINMM.dll",
+      "WS2_32.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "bcrypt.dll",
+      "dbghelp.dll",
+      "dxgi.dll",
+      "ole32.dll",
+      "rexruntime.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "msvcp140.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "msvcp140_atomic_wait.dll",
+    "imports": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "nvngx_dlss.dll",
+    "imports": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "USER32.dll",
+      "VERSION.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "rexgpu-xenos.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "USER32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "ole32.dll",
+      "rexruntime.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "rexruntime.dll",
+    "imports": [
+      "ADVAPI32.dll",
+      "GDI32.dll",
+      "HID.DLL",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "MSVCP140_ATOMIC_WAIT.dll",
+      "SETUPAPI.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "VERSION.dll",
+      "WINMM.dll",
+      "WS2_32.dll",
+      "amd_fidelityfx_dx12.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "bcrypt.dll",
+      "dxgi.dll",
+      "ole32.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "vcruntime140.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll"
+    ]
+  },
+  {
+    "archive": "dbz3hd-v1.5.7.1.zip",
+    "file": "vcruntime140_1.dll",
+    "imports": [
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll"
+    ]
+  }
+]

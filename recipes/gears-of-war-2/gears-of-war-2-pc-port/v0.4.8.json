@@ -1,0 +1,17 @@
+{
+  "schema_version": 5,
+  "project_id": "gears-of-war-2-pc-port",
+  "tag": "v0.4.8",
+  "source_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/releases/tag/v0.4.8",
+  "operations": [],
+  "required_files": [
+    "gow2-recomp-0.4.8-win64/gow2.exe",
+    "gow2-recomp-0.4.8-win64/rexgpu-xenos.dll",
+    "gow2-recomp-0.4.8-win64/rexruntime.dll",
+    "gow2-recomp-0.4.8-win64/gow2.default.toml",
+    "gow2-recomp-0.4.8-win64/QUICKSTART.txt"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione a ISO original de Gears of War 2, edição comercial americana de Xbox 360, ou uma pasta extraída com default.xex e GearGame. O All-Fix valida a edição e importa os recursos antes de habilitar Jogar.",
+  "launch_file": "gow2-recomp-0.4.8-win64/gow2.exe"
+}

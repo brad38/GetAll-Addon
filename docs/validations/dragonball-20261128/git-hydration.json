@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "step": 0,
+      "exit": 0,
+      "tail": [
+        "hint:",
+        "hint: \tgit branch -m <name>",
+        "hint:",
+        "hint: Disable this message with \"git config set advice.defaultBranchName false\"",
+        "Initialized empty Git repository in C:/Users/bradg/AppData/Local/Temp/a3g-v6mk6drs/g/"
+      ]
+    },
+    {
+      "step": 1,
+      "exit": 0,
+      "tail": []
+    },
+    {
+      "step": 2,
+      "exit": 0,
+      "tail": [
+        "From https://github.com/z3xox/BT3-Recomp",
+        " * branch            e22a34beb564e2d0f32bd60b02f0a95d9645ddcc -> FETCH_HEAD"
+      ]
+    },
+    {
+      "step": 3,
+      "exit": 0,
+      "tail": []
+    },
+    {
+      "step": 4,
+      "exit": 0,
+      "tail": []
+    },
+    {
+      "step": 5,
+      "exit": 0,
+      "tail": []
+    },
+    {
+      "step": 6,
+      "exit": 0,
+      "tail": [
+        " * branch            c9064e317699d2e495f36ba4f9ac037e88ee371a -> FETCH_HEAD",
+        "Submodule path 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/stb/stb': checked out 'c9064e317699d2e495f36ba4f9ac037e88ee371a'",
+        "From https://github.com/zeux/volk",
+        " * branch            47cddf7ed97b94118a08aacb548a411188e016cc -> FETCH_HEAD",
+        "Submodule path 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/volk': checked out '47cddf7ed97b94118a08aacb548a411188e016cc'"
+      ]
+    },
+    {
+      "step": 7,
+      "exit": 0,
+      "tail": [
+        "Entering 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-cross'",
+        "Entering 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-headers'",
+        "Entering 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-tools'",
+        "Entering 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/stb/stb'",
+        "Entering 'ps2xRuntime/third_party/parallel-gs/Granite/third_party/volk'"
+      ]
+    },
+    {
+      "step": 8,
+      "exit": 0,
+      "tail": []
+    },
+    {
+      "step": 9,
+      "exit": 0,
+      "tail": [
+        " 38681a30e09679191cc3957719eeee76024f6daf ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-cross (38681a3)",
+        " 00898b201b4153d7198c3e0134dbf953c83bbfd7 ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-headers (00898b2)",
+        " 556c7ca95c6a309278c6cee98129d573827a05b4 ps2xRuntime/third_party/parallel-gs/Granite/third_party/spirv-tools (556c7ca)",
+        " c9064e317699d2e495f36ba4f9ac037e88ee371a ps2xRuntime/third_party/parallel-gs/Granite/third_party/stb/stb (c9064e3)",
+        " 47cddf7ed97b94118a08aacb548a411188e016cc ps2xRuntime/third_party/parallel-gs/Granite/third_party/volk (47cddf7)"
+      ]
+    }
+  ],
+  "owned_metadata_removed": true
+}

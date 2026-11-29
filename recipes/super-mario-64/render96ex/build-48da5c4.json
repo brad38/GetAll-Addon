@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "render96ex",
+  "tag": "build-48da5c4",
+  "source_url": "https://github.com/Render96/Render96ex/commit/48da5c491c8abfb2f5192b59278c1c269411e533",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ROM original americana de Super Mario 64 em formato .z64, de 8 MiB. O All-Fix compila Render96ex pelo Makefile oficial intacto, com recursos externos e MSYS2 privado obtido sob demanda. Os packs oficiais de modelos e texturas são opcionais. Ao concluir, use Jogar. Nenhuma ROM está incluída.",
+  "build_profile": "render96ex-official-msys-48da5c4",
+  "preparation_media": [
+    {
+      "id": "original-rom",
+      "kind": "file",
+      "extensions": [
+        ".z64"
+      ],
+      "version": "ROM original americana de Super Mario 64 em formato .z64, de 8 MiB."
+    }
+  ]
+}

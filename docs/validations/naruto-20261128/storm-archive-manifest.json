@@ -1,0 +1,32 @@
+{
+  "repository": "Masterllgod/naruto-storm-generations-port-nativo",
+  "tag": "v0.3.5",
+  "asset": {
+    "name": "NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip",
+    "size": 13515301,
+    "digest": "sha256:49932226864c4ec82999e4354ad7d27a11293768152777e41a7724554b9fdfc0",
+    "browser_download_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/download/v0.3.5/NarutoStormGenerations-PortNativo-v0.3.5-windows-x64.zip"
+  },
+  "files": [
+    {
+      "path": "Naruto Storm Generations - Port Nativo/LEIA-ME.txt",
+      "size": 1208,
+      "sha256": "7c804d27806309a3f76328929c8a1b551168b98ce3396ec4ca8436e0ed85b554"
+    },
+    {
+      "path": "Naruto Storm Generations - Port Nativo/libffmpeg.dll",
+      "size": 922624,
+      "sha256": "7d75b9a4cdc670a8298b97f32d70309c0d432e9c8d83a221ee138608ed6f81ae"
+    },
+    {
+      "path": "Naruto Storm Generations - Port Nativo/LICENSES.txt",
+      "size": 97463,
+      "sha256": "8cf3653959208f210bd374e6781765a03c83e7ff5d8ce1d56999c96b667f7b70"
+    },
+    {
+      "path": "Naruto Storm Generations - Port Nativo/NarutoStormGenerations.exe",
+      "size": 39041536,
+      "sha256": "a597d07ebf2631a5b6993fc5bd45d798aa36ab6a9ca58db1118626981bb41fd9"
+    }
+  ]
+}

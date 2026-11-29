@@ -1,0 +1,26 @@
+{
+  "schema_version": 9,
+  "project_id": "gow-ascension-recomp",
+  "tag": "v0.2.0",
+  "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0",
+  "operations": [],
+  "required_files": [
+    "God of War Ascension Launcher.exe",
+    "runtime/python/python.exe",
+    "ascension-recomp/ascension/launcher/app/gamefiles.py",
+    "ascension-recomp/ascension/build/win/AscensionRecomp.exe"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua pasta ou ISO decriptada BCES01741/BCUS98232 v1.00. A preparação usa os módulos oficiais da release 0.2.0 e abre o launcher completo, preservando suas configurações. O jogo continua lendo a mídia original; não a mova após instalar.",
+  "build_profile": "gowa-bc-0.2.0-official",
+  "preparation_media": [
+    {
+      "id": "original-game",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "Pasta ou ISO decriptada do disco de God of War: Ascension BCES01741 ou BCUS98232, versão 1.00. Mantenha a mídia disponível para jogar."
+    }
+  ]
+}

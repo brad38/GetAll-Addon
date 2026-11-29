@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "bt3-recomp",
+  "tag": "build-e22a34b",
+  "source_url": "https://github.com/z3xox/BT3-Recomp/commit/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione a ISO original americana de Budokai Tenkaichi 3 para PS2 (SLUS-21678). O All-Fix verifica o disco, prepara as ferramentas e executa a compilação oficial com ClangCL. Depois importa os dados com o conversor do próprio projeto. A primeira instalação pode demorar. Nenhum jogo está incluído.",
+  "build_profile": "bt3-recomp-e22a34b-official-build",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "ISO original PS2 USA, Budokai Tenkaichi 3 (SLUS-21678)."
+    }
+  ]
+}

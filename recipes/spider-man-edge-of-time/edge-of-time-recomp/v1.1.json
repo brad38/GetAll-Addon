@@ -1,0 +1,38 @@
+{
+  "schema_version": 9,
+  "project_id": "edge-of-time-recomp",
+  "tag": "v1.1",
+  "source_url": "https://github.com/goliathret/EdgeOfTimeRecomp/releases/tag/v1.1",
+  "operations": [],
+  "required_files": [
+    "EdgeOfTimeRecomp-dis/EdgeOfTimeRecomp.exe",
+    "EdgeOfTimeRecomp-dis/dxcompiler.dll",
+    "EdgeOfTimeRecomp-dis/dxil.dll",
+    "EdgeOfTimeRecomp-dis/gamecontrollerdb.txt",
+    "EdgeOfTimeRecomp-dis/reeot_GameLogic.dll",
+    "EdgeOfTimeRecomp-dis/rexruntime.dll"
+  ],
+  "inputs": [],
+  "manual_steps": "Forneça a ISO e o Title Update da mesma edição para instalar Edge of Time.",
+  "build_profile": "edge-of-time-1.1-xbox-import",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "ISO original americana de Spider-Man: Edge of Time para Xbox 360."
+    },
+    {
+      "id": "title-update",
+      "kind": "file",
+      "extensions": [
+        "",
+        ".stfs",
+        ".tu"
+      ],
+      "version": "Title Update STFS da mesma edição da ISO. O arquivo pode não ter extensão."
+    }
+  ]
+}

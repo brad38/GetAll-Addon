@@ -1,0 +1,24 @@
+{
+  "schema_version": 9,
+  "project_id": "sm64rt",
+  "tag": "build-20e618b",
+  "source_url": "https://github.com/DarioSamo/sm64rt/commit/20e618b75ae4a6810bd92ac6a937cb167517aac5",
+  "operations": [],
+  "required_files": [
+    "source.zip",
+    "README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ROM original americana de Super Mario 64 em formato .z64, de 8 MiB. O All-Fix compila sm64rt pelo Makefile oficial intacto, mantendo RT64 e recursos externos. MSYS2 e bibliotecas oficiais são obtidos sob demanda. O jogo exige GPU compatível com DXR. Ao concluir, use Jogar. Nenhuma ROM está incluída.",
+  "build_profile": "sm64rt-official-msys-20e618b",
+  "preparation_media": [
+    {
+      "id": "original-rom",
+      "kind": "file",
+      "extensions": [
+        ".z64"
+      ],
+      "version": "ROM original americana de Super Mario 64 em formato .z64, de 8 MiB."
+    }
+  ]
+}

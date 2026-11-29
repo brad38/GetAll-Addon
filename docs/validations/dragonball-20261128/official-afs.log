@@ -1,0 +1,7 @@
+PASS DRAGON BALL official BT3 source archive hash and size verified
+PASS DRAGON BALL actual unmodified upstream converter writes current v3 index contract
+PASS DRAGON BALL official AFL names, duplicate disambiguation, payload bytes and padding rules are preserved
+PASS DRAGON BALL standalone converter leaves the original authored AFS untouched
+PASS DRAGON BALL cancellation prevents converter execution and original media removal
+PASS DRAGON BALL changing the official setup contract invalidates the source kit
+DRAGONBALL_OFFICIAL_AFS_PASS

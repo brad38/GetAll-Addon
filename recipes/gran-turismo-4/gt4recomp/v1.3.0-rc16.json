@@ -1,0 +1,18 @@
+{
+  "schema_version": 5,
+  "project_id": "gt4recomp",
+  "tag": "v1.3.0-rc16",
+  "source_url": "https://github.com/moesuito/gt4-staticrecomp/releases/tag/v1.3.0-rc16",
+  "operations": [],
+  "required_files": [
+    "GT4Recomp.exe",
+    "SDL3.dll",
+    "PORTABLE.txt",
+    "game/gt4.exe",
+    "game/gt4-spec2.exe",
+    "game/MANIFEST.json"
+  ],
+  "inputs": [],
+  "manual_steps": "Na prévia do All-Fix com o preparador portátil, selecione sua ISO original americana de Gran Turismo 4 ou Gran Turismo 4 Spec II 1.10. O GetAll valida e prepara a mídia, e Jogar abre o executável do título com CoreGS 2.0. Em versões anteriores, selecione a ISO no launcher oficial.",
+  "launch_file": "GT4Recomp.exe"
+}

@@ -1,0 +1,57 @@
+{
+  "recorded_at_utc": "2026-11-28T21:23:34.418454+00:00",
+  "harness_sha256": "2e18c72b0469ef445eff29077f8952dd29a0c0e3fd25f3c1aeeabc1f4c1241f8",
+  "sdk_sha256": "8b6cfd2e72e9a430740648f63ecd67829bc0a77ee8da6787394168bbc2191e4b",
+  "results": [
+    {
+      "name": "naruto-official",
+      "started_utc": "2026-11-28T21:22:28.100652+00:00",
+      "exit_code": 0,
+      "command": [
+        "dotnet",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\harness\\AddonInfrastructure.dll",
+        "--naruto-official",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\getall-new-games-20261128",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\naruto-new-games-cache",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\official"
+      ],
+      "log": "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\naruto-official.log",
+      "pass_lines": 28
+    },
+    {
+      "name": "naruto-tools",
+      "started_utc": "2026-11-28T21:22:31.796009+00:00",
+      "exit_code": 0,
+      "command": [
+        "dotnet",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\harness\\AddonInfrastructure.dll",
+        "--naruto-tools",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\naruto-new-games-cache",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\tools"
+      ],
+      "log": "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\naruto-tools.log",
+      "pass_lines": 8
+    },
+    {
+      "name": "naruto-microsoft",
+      "started_utc": "2026-11-28T21:22:46.309337+00:00",
+      "exit_code": 0,
+      "command": [
+        "dotnet",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\harness\\AddonInfrastructure.dll",
+        "--naruto-microsoft",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\console-cache\\vc-redist-x64-14.44.35211.exe",
+        "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\microsoft"
+      ],
+      "log": "C:\\Users\\bradg\\Downloads\\GetAll-R18\\evidence-r18\\catalog-additions-20261128\\naruto-final\\naruto-microsoft.log",
+      "pass_lines": 3
+    }
+  ],
+  "policy_assertions_passed": 39,
+  "policy_log": "naruto-policy.log",
+  "policy_run": "earlier integrated harness; policy source unchanged by subsequent fixture corrections",
+  "microsoft_import_export_groups": 43,
+  "original_media_installation": "not_performed",
+  "first_boot": "not_performed",
+  "gameplay": "not_performed"
+}

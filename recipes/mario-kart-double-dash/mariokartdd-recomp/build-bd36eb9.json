@@ -1,0 +1,30 @@
+{
+  "schema_version": 9,
+  "project_id": "mariokartdd-recomp",
+  "tag": "build-bd36eb9",
+  "source_url": "https://github.com/ethannicholas/mariokartdd-recomp/commit/bd36eb982ea58c6651584cc48264876d1aba9546",
+  "operations": [],
+  "required_files": [
+    "CMakeLists.txt",
+    "build.ps1",
+    "LICENSE",
+    "README.md",
+    "gcn-recomp/CMakeLists.txt",
+    "gcn-recomp/LICENSE",
+    "gcn-recomp/recomp/extract_dol.py",
+    "gcn-recomp/recomp/recomp.py"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione sua ISO original americana de Mario Kart: Double Dash!! (GM4E01). O All-Fix executa build.ps1 oficial com Clang, Visual Studio 2022 e o submódulo fixado pelo autor, preservando OpenXR e as opções do projeto. Ferramentas Microsoft ausentes exigem aceite explícito antes da instalação. Primeiro boot ainda não homologado.",
+  "build_profile": "mariokartdd-bd36eb9-official-msvc-clang",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file",
+      "extensions": [
+        ".iso"
+      ],
+      "version": "GameCube USA GM4E01; main.dol SHA-1 e389e50357d4a5076ab3d38672204658f411123d"
+    }
+  ]
+}

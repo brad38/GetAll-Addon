@@ -1,0 +1,30 @@
+{
+  "schema_version": 9,
+  "project_id": "dbz-budokai-3-hd-collection",
+  "tag": "v1.5.7.1",
+  "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1",
+  "operations": [],
+  "required_files": [
+    "dbz3.exe",
+    "rexruntime.dll",
+    "rexgpu-xenos.dll",
+    "nvngx_dlss.dll",
+    "NVIDIA_DLSS_LICENSE.txt",
+    "baserom.md",
+    "RELEASE_README.md"
+  ],
+  "inputs": [],
+  "manual_steps": "Selecione a ISO original de Dragon Ball Z: Budokai HD Collection para Xbox 360 ou sua pasta DBZ3 completa. O All-Fix identifica o executável de Budokai 3, verifica os dados da mesma região e prepara o launcher oficial. Aceita as edições americana e europeia. Nenhum jogo está incluído.",
+  "build_profile": "budokai3hd-1.5.7.1-original-import",
+  "preparation_media": [
+    {
+      "id": "original-disc",
+      "kind": "file_or_directory",
+      "extensions": [
+        ".iso",
+        ".xiso"
+      ],
+      "version": "Xbox 360: ISO completa de Budokai HD Collection ou pasta DBZ3 com executável e dados US/EU correspondentes."
+    }
+  ]
+}
