@@ -1,0 +1,82 @@
+name: Publish public GetAll addon
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-public-addon.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-public-addon
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install jsonschema
+      - run: python scripts/validate_ci.py
+      - run: python -m unittest discover -s tests -v
+  publish:
+    needs: validate
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package verified public addon
+        id: package
+        shell: python
+        run: |
+          import hashlib, json, os, re, zipfile
+          from pathlib import Path
+          root = Path("addons/allfix.install.universal")
+          index = json.loads(Path("index.json").read_text(encoding="utf-8"))
+          manifest = json.loads((root / "addon.json").read_text(encoding="utf-8"))
+          response = json.loads((root / "responses.json").read_text(encoding="utf-8"))
+          assert index["channel"] == "public"
+          assert index["execution_policy"] == "official_upstream_only"
+          assert manifest["id"] == "allfix.install.universal"
+          assert manifest["permissions"] == []
+          assert manifest["capabilities"] == ["installation.recipe.remote"]
+          assert response == {"responses": [{"capability": "installation.recipe.remote", "match": {}, "result": {"repository": "brad38/GetAll-Addon", "ref": "main", "index_path": "index.json"}}]}
+          version = manifest["version"]
+          assert re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version)
+          assert manifest["update"] == {"repository": "brad38/GetAll-Addon", "asset_name": "GetAll-Addon-{version}.zip", "include_prereleases": False}
+          filename = "GetAll-Addon-" + version + ".zip"
+          with zipfile.ZipFile(filename, "x") as archive:
+              for name in ("addon.json", "responses.json"):
+                  archive.writestr(zipfile.ZipInfo(name), (root / name).read_bytes())
+          with zipfile.ZipFile(filename) as archive:
+              assert archive.testzip() is None
+              assert set(archive.namelist()) == {"addon.json", "responses.json"}
+          digest = hashlib.sha256(Path(filename).read_bytes()).hexdigest()
+          Path("SHA256SUMS.txt").write_text(digest + "  " + filename + "\n", encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("version=" + version, file=out)
+              print("filename=" + filename, file=out)
+      - name: Publish stable release without overwriting an existing tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.package.outputs.version }}
+          PACKAGE: ${{ steps.package.outputs.filename }}
+        run: |
+          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite."
+            exit 1
+          fi
+          gh release create "v$VERSION" "$PACKAGE" SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "GetAll $VERSION" --notes "Complemento público declarativo. Índice de receitas na main. SDK mínimo conforme manifesto. Receitas experimentais continuam exigindo consentimento; esta publicação não equivale a homologação funcional."
