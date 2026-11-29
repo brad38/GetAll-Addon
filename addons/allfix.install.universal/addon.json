@@ -2,12 +2,18 @@
   "manifest_version": 1,
   "id": "allfix.install.universal",
   "name": "Receitas oficiais GetAll",
-  "version": "1.0.0",
+  "version": "1.5.81",
   "api_version": "1.0",
   "entrypoint": "responses.json",
   "capabilities": [
     "installation.recipe.remote"
   ],
   "permissions": [],
-  "priority": 0
+  "priority": 0,
+  "min_sdk_version": "1.5.73",
+  "update": {
+    "repository": "brad38/GetAll-Addon",
+    "asset_name": "GetAll-Addon-{version}.zip",
+    "include_prereleases": false
+  }
 }
