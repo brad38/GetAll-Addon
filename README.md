@@ -52,20 +52,19 @@ As versões de SDK e protocolo são independentes: o addon v1.0.0 utiliza a API 
 
 ## Canal de desenvolvimento
 
-A próxima entrega preparada é **GetAll 1.5.81**, mantendo o ID
-`allfix.install.universal.preview` e o **SDK mínimo 1.5.73** das receitas.
-O botão de atualização no card do complemento requer o Desktop com
-**SDK 1.5.74**. Essa diferença não aumenta o requisito das receitas existentes.
+A próxima entrega é **GetAll 1.5.82**. Ela mantém o ID
+`allfix.install.universal.preview` e requer o **SDK 1.9.1**, incluído no
+All-Fix Desktop 3.6.2. Veja os formatos no [checkpoint de mídia](docs/SWITCH-MEDIA-CHECKPOINT.md).
 
 O empacotador acrescenta a origem de atualização nas GitHub Releases ao
 manifesto, preservando o pacote declarativo com apenas dois JSONs e os commits
-imutáveis de receitas e catálogo. A versão 1.5.81 está em preparação; esta
-alteração **não publica uma release nem afirma que ela já esteja disponível**.
+imutáveis de receitas e catálogo. O Desktop descobre a atualização na release
+`v1.5.82` pelo asset `GetAll-Addon-1.5.82.zip`.
 
 Depois de verificar o novo commit GetAll, gere o arquivo com o nome esperado:
 
 ```text
-python scripts/package_preview.py <commit-getall-final> f4fd64adc33f0ccf59a5a9b1b8444582699723bb 1.5.81 GetAll-Addon-1.5.81.zip --min-sdk 1.5.73
+python scripts/package_preview.py <commit-getall-final> f4fd64adc33f0ccf59a5a9b1b8444582699723bb 1.5.82 GetAll-Addon-1.5.82.zip --min-sdk 1.9.1
 ```
 
 O [contrato de atualização do complemento](docs/ADDON-RELEASE-UPDATES.md)
