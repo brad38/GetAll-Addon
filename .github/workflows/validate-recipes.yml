@@ -11,6 +11,7 @@ on:
       - work/getall-release-index
       - work/getall-catalog-additions-20261128
       - work/getall-release-updates-20261128
+      - codex/switch-media-import
   workflow_dispatch:
 
 permissions:

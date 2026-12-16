@@ -1331,11 +1331,11 @@
       "tag": "v0.6.1",
       "schema_version": 9,
       "path": "recipes/the-legend-of-zelda-link-s-awakening/lasrecomp/v0.6.1.json",
-      "sha256": "d1b777c4145a52362d9a54ff8e6b61e195b9e52980eb0fbbe68464f543ae8652",
+      "sha256": "5d654b173b6a6ddcb273b8f75181894909a89726c33ec5e774aaaa5845519290",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true,
-      "min_sdk_version": "1.5.67"
+      "min_sdk_version": "1.9.1"
     },
     {
       "game_id": "gears-of-war-2",
@@ -1443,11 +1443,11 @@
       "tag": "v1.0.0",
       "schema_version": 9,
       "path": "recipes/super-mario-odyssey/super-odyssey-pc-recomp/v1.0.0.json",
-      "sha256": "5395a987b59808e57dd03ab2f3bfdcdf0627dcecca586e13331efcf067ef28c6",
+      "sha256": "75761b34e19b0bc8102e3aabf34accfbece32178e9e309d8ad17935c4e24f78d",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true,
-      "min_sdk_version": "1.5.67"
+      "min_sdk_version": "1.9.1"
     },
     {
       "game_id": "donkey-kong-bananza",
@@ -1456,11 +1456,11 @@
       "tag": "v0.5.1",
       "schema_version": 9,
       "path": "recipes/donkey-kong-bananza/dkb-pc-recomp/v0.5.1.json",
-      "sha256": "81184ca5179c811e83d9e89334eb2ec3c27650564c26cb0041775c75b7a6c2ad",
+      "sha256": "8babd6b350f42922e717e5da8993a71467c455d5be5068c3b34417e704e2c1d4",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true,
-      "min_sdk_version": "1.5.67"
+      "min_sdk_version": "1.9.1"
     },
     {
       "game_id": "mario-kart-world",
@@ -1469,11 +1469,11 @@
       "tag": "v0.1.18",
       "schema_version": 9,
       "path": "recipes/mario-kart-world/mkw-recomp/v0.1.18.json",
-      "sha256": "10fcf81a125218c068c2a8a50b764a61e87da977fab75222ffc4ddd819cf42d6",
+      "sha256": "4754882edf588090467beb82bca78cb2a768788041340dcfb25905ef72a07f38",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true,
-      "min_sdk_version": "1.5.10"
+      "min_sdk_version": "1.9.1"
     },
     {
       "game_id": "pt",

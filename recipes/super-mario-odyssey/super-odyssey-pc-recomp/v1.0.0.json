@@ -13,14 +13,17 @@
     "Super Odyssey PC Recomp/odysseygen/python.exe"
   ],
   "inputs": [],
-  "manual_steps": "Use Retomar e selecione sua cópia original de Super Mario Odyssey 1.0.0 ou 1.4.1, com as pastas ExeFS e RomFS completas da mesma versão. O GetAll verifica os arquivos, empacota o RomFS e compila o jogo localmente com ferramentas privadas. Ao concluir, use Jogar. Requer AVX2, FMA e BMI2. Nenhum jogo está incluído.",
+  "manual_steps": "Selecione a mídia original de Super Mario Odyssey 1.0.0 ou 1.4.1 em NSP, XCI ou pasta ExeFS/RomFS. Para arquivos, o All-Fix pede as chaves locais e prepara a mídia antes da compilação. Requer AVX2, FMA e BMI2.",
   "build_profile": "odyssey-1.0.0-prepare",
   "preparation_media": [
     {
       "id": "original-game",
-      "kind": "directory",
-      "extensions": [],
-      "version": "Switch 1.0.0 ou 1.4.1 (ExeFS/RomFS)"
+      "kind": "file_or_directory",
+      "extensions": [
+        ".nsp",
+        ".xci"
+      ],
+      "version": "Switch 1.0.0 ou 1.4.1 (NSP, XCI ou pasta ExeFS/RomFS)"
     }
   ]
 }

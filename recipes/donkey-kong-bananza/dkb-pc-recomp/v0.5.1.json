@@ -19,11 +19,11 @@
   "preparation_media": [
     {
       "id": "original-game",
-      "kind": "file",
+      "kind": "file_or_directory",
       "extensions": [
         ".nup"
       ],
-      "version": "Switch 2 1.0.0 ou 3.2.0; alternativa: pasta ExeFS/RomFS"
+      "version": "Donkey Kong Bananza 1.0.0 / 3.2.0: NUP ou pasta ExeFS/RomFS"
     }
   ]
 }

@@ -14,14 +14,24 @@
     "mkw-recomp/setup/src/tools/build/build.py"
   ],
   "inputs": [],
-  "manual_steps": "Kit oficial preparado. Forneca sua propria copia de Mario Kart World Switch 2, versao 1.0.0 ou 1.8.0, na interface oficial de configuracao. O jogo e compilado localmente e ferramentas adicionais podem ser necessarias. O All-Fix nao executa automaticamente o launcher nem compiladores.",
+  "manual_steps": "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
   "build_profile": "mkw-0.1.18-prepare",
   "preparation_media": [
     {
       "id": "original-game",
-      "kind": "directory",
-      "extensions": [],
-      "version": "Switch 2 1.0.0 ou 1.8.0 (ExeFS/RomFS)"
+      "kind": "file_or_directory",
+      "extensions": [
+        ".nup"
+      ],
+      "version": "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão ou pasta ExeFS/RomFS)"
+    },
+    {
+      "id": "shader-spec",
+      "kind": "file",
+      "extensions": [
+        ".json"
+      ],
+      "version": "Especificacao SM86 instructions.json obtida legitimamente; nao distribua material NVIDIA sem permissao"
     }
   ]
 }

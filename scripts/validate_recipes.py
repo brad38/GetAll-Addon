@@ -618,6 +618,30 @@ def validate_recipe_semantics(
         addition_policy = json.loads(Path(__file__).with_name("catalog-addition-contracts.json").read_text(encoding="utf-8"))
         additions = addition_policy["contracts"]
         profiles.extend(item["recipe"] for item in additions)
+        switch_imports = {
+            "odyssey-1.0.0-prepare": (
+                "Selecione a mídia original de Super Mario Odyssey 1.0.0 ou 1.4.1 em NSP, XCI ou pasta ExeFS/RomFS. Para arquivos, o All-Fix pede as chaves locais e prepara a mídia antes da compilação. Requer AVX2, FMA e BMI2.",
+                "Switch 1.0.0 ou 1.4.1 (NSP, XCI ou pasta ExeFS/RomFS)", [".nsp", ".xci"]),
+            "las-0.6.1-prepare": (
+                "Selecione a mídia original de Link's Awakening 1.0.0, 1.0.1 ou 1.1.0 em NSP, XCI ou pasta ExeFS/RomFS. Para arquivos, o All-Fix pede as chaves locais e prepara a mídia antes da compilação.",
+                "Switch 1.0.0, 1.0.1 ou 1.1.0 (NSP, XCI ou pasta ExeFS/RomFS)", [".nsp", ".xci"]),
+            "mkw-0.1.18-prepare": (
+                "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
+                "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão ou pasta ExeFS/RomFS)", [".nup"]),
+            "dkb-0.5.1-44ba6b1-prepare": (
+                updated_instructions["dkb-0.5.1-44ba6b1-prepare"],
+                "Donkey Kong Bananza 1.0.0 / 3.2.0: NUP ou pasta ExeFS/RomFS", [".nup"]),
+        }
+        switch_variants = []
+        for build_profile, (manual, version, extensions) in switch_imports.items():
+            original = next(item for item in profiles if item["build_profile"] == build_profile)
+            media = [{"id": "original-game", "kind": "file_or_directory", "extensions": extensions, "version": version}]
+            if build_profile == "mkw-0.1.18-prepare":
+                media.append({"id": "shader-spec", "kind": "file", "extensions": [".json"],
+                              "version": "Especificacao SM86 instructions.json obtida legitimamente; nao distribua material NVIDIA sem permissao"})
+            switch_variants.append({**original, "manual_steps": manual or original["manual_steps"],
+                                    "preparation_media": media})
+        profiles.extend(switch_variants)
         identities = {
             "redriver2-7.4-rc2-official-media": ("driver-2", "OpenDriver2/REDRIVER2"),
             "vandal-14552fff-official-wsl": ("vandal-hearts", "HalmyLyseas/VandalHearts-PcPort"),
@@ -664,6 +688,10 @@ def validate_recipe_semantics(
         profile = next((p for p in profiles if p == recipe), None)
         if profile is None or recipe != profile:
             return errors + [f"{label}: v9 preparation profile is not approved"]
+        if recipe in switch_variants:
+            minimum = entry.get("min_sdk_version", "")
+            if not isinstance(minimum, str) or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", minimum) or tuple(map(int, minimum.split("."))) < (1, 9, 1):
+                errors.append(f"{label}: Switch file selection requires minimum SDK 1.9.1")
         game, repository = identities[profile["build_profile"]]
         if any(item["recipe"]["build_profile"] == profile["build_profile"] for item in additions):
             minimum = entry.get("min_sdk_version", "")

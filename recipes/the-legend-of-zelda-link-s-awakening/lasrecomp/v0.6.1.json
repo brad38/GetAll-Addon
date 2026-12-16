@@ -13,14 +13,17 @@
     "LAS Recomp/gamelib-src/gamelib_entry.c"
   ],
   "inputs": [],
-  "manual_steps": "Use Retomar e selecione sua cópia original de Link's Awakening para Nintendo Switch, versão 1.0.0, 1.0.1 ou 1.1.0, com as pastas ExeFS e RomFS completas. O GetAll verifica os arquivos, prepara as ferramentas privadas e compila a biblioteca localmente. Ao concluir, use Jogar. Nenhum jogo está incluído.",
+  "manual_steps": "Selecione a mídia original de Link's Awakening 1.0.0, 1.0.1 ou 1.1.0 em NSP, XCI ou pasta ExeFS/RomFS. Para arquivos, o All-Fix pede as chaves locais e prepara a mídia antes da compilação.",
   "build_profile": "las-0.6.1-prepare",
   "preparation_media": [
     {
       "id": "original-game",
-      "kind": "directory",
-      "extensions": [],
-      "version": "Switch 1.0.0, 1.0.1 ou 1.1.0 (ExeFS/RomFS)"
+      "kind": "file_or_directory",
+      "extensions": [
+        ".nsp",
+        ".xci"
+      ],
+      "version": "Switch 1.0.0, 1.0.1 ou 1.1.0 (NSP, XCI ou pasta ExeFS/RomFS)"
     }
   ]
 }
