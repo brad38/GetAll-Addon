@@ -7,7 +7,7 @@ As receitas experimentais de Super Mario Odyssey, Link's Awakening, Donkey Kong 
 | Super Odyssey PC Recomp v1.0.0 | NSP, XCI ou pasta ExeFS/RomFS do jogo 1.0.0 ou 1.4.1 |
 | LAS Recomp v0.6.1 | NSP, XCI ou pasta ExeFS/RomFS do jogo 1.0.0, 1.0.1 ou 1.1.0 |
 | DKB Recomp v0.5.1 | NUP ou pasta ExeFS/RomFS do jogo 1.0.0 ou 3.2.0, pelo fluxo existente do kit fixado |
-| MKW Recomp v0.1.18 | NUP sem compressão ou pasta ExeFS/RomFS do jogo 1.0.0 ou 1.8.0, com a especificação SM86 local |
+| MKW Recomp v0.1.18 | NUP sem compressão, NX ou pasta ExeFS/RomFS do jogo 1.0.0 ou 1.8.0, com a especificação SM86 local |
 
 TotK mantém seu leitor oficial de NSP, XCI, NSZ e XCZ. Hookshot mantém NUP, NX e pasta extraída para v131072, build e0f3ccfa. Savage Wind continua adiado para a integração completa. A variante MKW CLI retirada pela auditoria permanece desabilitada.
 

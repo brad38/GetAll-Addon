@@ -2036,16 +2036,17 @@
           "mkw-recomp/setup/src/tools/build/build.py"
         ],
         "inputs": [],
-        "manual_steps": "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
+        "manual_steps": "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão, NX ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
         "build_profile": "mkw-0.1.18-prepare",
         "preparation_media": [
           {
             "id": "original-game",
             "kind": "file_or_directory",
             "extensions": [
-              ".nup"
+              ".nup",
+              ".nx"
             ],
-            "version": "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão ou pasta ExeFS/RomFS)"
+            "version": "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão, NX ou pasta ExeFS/RomFS)"
           },
           {
             "id": "shader-spec",

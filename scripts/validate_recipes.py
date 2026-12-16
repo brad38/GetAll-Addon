@@ -626,8 +626,8 @@ def validate_recipe_semantics(
                 "Selecione a mídia original de Link's Awakening 1.0.0, 1.0.1 ou 1.1.0 em NSP, XCI ou pasta ExeFS/RomFS. Para arquivos, o All-Fix pede as chaves locais e prepara a mídia antes da compilação.",
                 "Switch 1.0.0, 1.0.1 ou 1.1.0 (NSP, XCI ou pasta ExeFS/RomFS)", [".nsp", ".xci"]),
             "mkw-0.1.18-prepare": (
-                "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
-                "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão ou pasta ExeFS/RomFS)", [".nup"]),
+                "Selecione a mídia original de Mario Kart World 1.0.0 ou 1.8.0 em NUP sem compressão, NX ou pasta ExeFS/RomFS e a especificação SM86 local. O fluxo oficial mantém o RomFS no local selecionado.",
+                "Switch 2 1.0.0 ou 1.8.0 (NUP sem compressão, NX ou pasta ExeFS/RomFS)", [".nup", ".nx"]),
             "dkb-0.5.1-44ba6b1-prepare": (
                 updated_instructions["dkb-0.5.1-44ba6b1-prepare"],
                 "Donkey Kong Bananza 1.0.0 / 3.2.0: NUP ou pasta ExeFS/RomFS", [".nup"]),

@@ -1469,7 +1469,7 @@
       "tag": "v0.1.18",
       "schema_version": 9,
       "path": "recipes/mario-kart-world/mkw-recomp/v0.1.18.json",
-      "sha256": "4754882edf588090467beb82bca78cb2a768788041340dcfb25905ef72a07f38",
+      "sha256": "e63de0844eb03489a234ee9dfc73d6d95b52de72a83f50844504463ce49ab79b",
       "status": "experimental",
       "has_inputs": false,
       "has_manual_steps": true,
